@@ -1,0 +1,111 @@
+
+=== Rebuilding n2_m1_listening_task_0_1 ===
+  Skipping n2_m1_listening_task_0_1, already exists.
+
+=== Rebuilding n2_m1_listening_task_0_2 ===
+  Skipping n2_m1_listening_task_0_2, already exists.
+
+=== Rebuilding n2_m1_listening_task_0_3 ===
+  Skipping n2_m1_listening_task_0_3, already exists.
+
+=== Rebuilding n2_m1_listening_task_3_1 ===
+  Skipping n2_m1_listening_task_3_1, already exists.
+
+=== Rebuilding n2_m1_listening_task_3_2 ===
+  Skipping n2_m1_listening_task_3_2, already exists.
+
+=== Rebuilding n2_m1_listening_point_0_1 ===
+  Skipping n2_m1_listening_point_0_1, already exists.
+
+=== Rebuilding n2_m1_listening_point_0_2 ===
+  Skipping n2_m1_listening_point_0_2, already exists.
+
+=== Rebuilding n2_m1_listening_point_0_3 ===
+  Skipping n2_m1_listening_point_0_3, already exists.
+
+=== Rebuilding n2_m1_listening_point_3_1 ===
+  Skipping n2_m1_listening_point_3_1, already exists.
+
+=== Rebuilding n2_m1_listening_point_3_2 ===
+  Skipping n2_m1_listening_point_3_2, already exists.
+
+=== Rebuilding n2_m1_listening_point_3_3 ===
+  Skipping n2_m1_listening_point_3_3, already exists.
+
+=== Rebuilding n2_m1_listening_summary_0_1 ===
+  Skipping n2_m1_listening_summary_0_1, already exists.
+
+=== Rebuilding n2_m1_listening_summary_0_2 ===
+  Skipping n2_m1_listening_summary_0_2, already exists.
+
+=== Rebuilding n2_m1_listening_summary_0_3 ===
+  Skipping n2_m1_listening_summary_0_3, already exists.
+
+=== Rebuilding n2_m1_listening_summary_3_1 ===
+  Skipping n2_m1_listening_summary_3_1, already exists.
+
+=== Rebuilding n2_m1_listening_summary_3_2 ===
+  Skipping n2_m1_listening_summary_3_2, already exists.
+
+=== Rebuilding n2_m1_listening_quick_0_1 ===
+  Skipping n2_m1_listening_quick_0_1, already exists.
+
+=== Rebuilding n2_m1_listening_quick_0_2 ===
+  Skipping n2_m1_listening_quick_0_2, already exists.
+
+=== Rebuilding n2_m1_listening_quick_0_3 ===
+  Skipping n2_m1_listening_quick_0_3, already exists.
+
+=== Rebuilding n2_m1_listening_quick_3_1 ===
+  Skipping n2_m1_listening_quick_3_1, already exists.
+
+=== Rebuilding n2_m1_listening_quick_3_2 ===
+  Skipping n2_m1_listening_quick_3_2, already exists.
+
+=== Rebuilding n2_m1_listening_quick_3_3 ===
+  Skipping n2_m1_listening_quick_3_3, already exists.
+
+=== Rebuilding n2_m1_listening_quick_6_1 ===
+  Skipping n2_m1_listening_quick_6_1, already exists.
+
+=== Rebuilding n2_m1_listening_quick_6_2 ===
+  Skipping n2_m1_listening_quick_6_2, already exists.
+
+=== Rebuilding n2_m1_listening_quick_6_3 ===
+  Skipping n2_m1_listening_quick_6_3, already exists.
+
+=== Rebuilding n2_m1_listening_quick_9_1 ===
+  Skipping n2_m1_listening_quick_9_1, already exists.
+
+=== Rebuilding n2_m1_listening_quick_9_2 ===
+  Skipping n2_m1_listening_quick_9_2, already exists.
+
+=== Rebuilding n2_m1_listening_quick_9_3 ===
+  Skipping n2_m1_listening_quick_9_3, already exists.
+
+=== Rebuilding n2_m1_listening_integrated_0_1 ===
+  Skipping n2_m1_listening_integrated_0_1, already exists.
+
+=== Rebuilding n2_m1_listening_integrated_0_2 ===
+  Skipping n2_m1_listening_integrated_0_2, already exists.
+
+=== Rebuilding n2_m1_listening_integrated_2_1 ===
+  Skipping n2_m1_listening_integrated_2_1, already exists.
+
+=== Rebuilding n2_m1_listening_integrated_2_2 ===
+  [Cloud TTS] Narrator: スマートフォンのアプリを開発している会社で、男のリーダーと女...
+  [Gemini Puck] M: 先月リリースした新しい健康管理アプリ「ヘルシーライフ」、ユー...
+  [Gemini Aoede] F: はい。ダウンロード数は順調に伸びています。操作が直感的で使い...
+  [Gemini Puck] M: ほう、どんな課題？...
+  [Gemini Aoede] F: 一番多く寄せられているのが、アプリを起動しているとスマートフ...
+    [429] Rate limited, waiting 10s...
+  [Gemini Puck] M: バッテリー消費か…。それは致命的な問題になりかねないな。すぐ...
+  [Gemini Aoede] F: はい、開発チームによれば、次の小規模アップデートで対応可能と...
+  [Gemini Puck] M: わかった。じゃあ、最優先で取り組むべきはバッテリー問題だ。単...
+  [Cloud TTS] Narrator: 質問です。この会社が、このアプリについて最も優先して解決すべ...
+  ✅ ./frontend/public/assets/audio/n2_mock1/n2_m1_listening_integrated_2_2.mp3 (816,692 bytes)
+
+📝 Updating mock_test_no1.js with audio paths...
+✅ mock_test_no1.js updated successfully.
+
+=== All Done ===

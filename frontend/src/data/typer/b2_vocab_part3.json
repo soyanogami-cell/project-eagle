@@ -1,0 +1,902 @@
+[
+    {
+        "id": "b2_301",
+        "japanese": "憲(けん)法(ぽう)",
+        "english": "constitution",
+        "romaji": "kenpou"
+    },
+    {
+        "id": "b2_302",
+        "japanese": "議(ぎ)会(かい)",
+        "english": "parliament, diet, congress",
+        "romaji": "gikai"
+    },
+    {
+        "id": "b2_303",
+        "japanese": "選(せん)挙(きょ)",
+        "english": "election",
+        "romaji": "senkyo"
+    },
+    {
+        "id": "b2_304",
+        "japanese": "民(みん)主(しゅ)義(ぎ)",
+        "english": "democracy",
+        "romaji": "minshushugi"
+    },
+    {
+        "id": "b2_305",
+        "japanese": "大(だい)統(とう)領(りょう)",
+        "english": "president",
+        "romaji": "daitouryou"
+    },
+    {
+        "id": "b2_306",
+        "japanese": "首(しゅ)相(しょう)",
+        "english": "prime minister",
+        "romaji": "shushou"
+    },
+    {
+        "id": "b2_307",
+        "japanese": "外(がい)交(こう)",
+        "english": "diplomacy",
+        "romaji": "gaikou"
+    },
+    {
+        "id": "b2_308",
+        "japanese": "条(じょう)約(やく)",
+        "english": "treaty",
+        "romaji": "jouyaku"
+    },
+    {
+        "id": "b2_309",
+        "japanese": "政(せい)策(さく)",
+        "english": "policy",
+        "romaji": "seisaku"
+    },
+    {
+        "id": "b2_310",
+        "japanese": "官(かん)僚(りょう)",
+        "english": "bureaucrat",
+        "romaji": "kanryou"
+    },
+    {
+        "id": "b2_311",
+        "japanese": "予(よ)算(さん)",
+        "english": "budget",
+        "romaji": "yosan"
+    },
+    {
+        "id": "b2_312",
+        "japanese": "地(ち)方(ほう)自(じ)治(ち)",
+        "english": "local autonomy",
+        "romaji": "chihoujichi"
+    },
+    {
+        "id": "b2_313",
+        "japanese": "衆(しゅう)議(ぎ)院(いん)",
+        "english": "House of Representatives",
+        "romaji": "shuugiin"
+    },
+    {
+        "id": "b2_314",
+        "japanese": "参(さん)議(ぎ)院(いん)",
+        "english": "House of Councillors",
+        "romaji": "sangiin"
+    },
+    {
+        "id": "b2_315",
+        "japanese": "内(ない)閣(かく)",
+        "english": "cabinet",
+        "romaji": "naikaku"
+    },
+    {
+        "id": "b2_316",
+        "japanese": "大(だい)臣(じん)",
+        "english": "cabinet minister",
+        "romaji": "daijin"
+    },
+    {
+        "id": "b2_317",
+        "japanese": "政(せい)党(とう)",
+        "english": "political party",
+        "romaji": "seitou"
+    },
+    {
+        "id": "b2_318",
+        "japanese": "候(こう)補(ほ)者(しゃ)",
+        "english": "candidate",
+        "romaji": "kouhosha"
+    },
+    {
+        "id": "b2_319",
+        "japanese": "投(とう)票(ひょう)",
+        "english": "voting, poll",
+        "romaji": "touhyou"
+    },
+    {
+        "id": "b2_320",
+        "japanese": "裁(さい)判(ばん)",
+        "english": "trial, judgement",
+        "romaji": "saiban"
+    },
+    {
+        "id": "b2_321",
+        "japanese": "判(はん)決(けつ)",
+        "english": "judicial decision, verdict",
+        "romaji": "hanketsu"
+    },
+    {
+        "id": "b2_322",
+        "japanese": "司(し)法(ほう)",
+        "english": "administration of justice",
+        "romaji": "shihou"
+    },
+    {
+        "id": "b2_323",
+        "japanese": "立(りっ)法(ぽう)",
+        "english": "legislation",
+        "romaji": "rippou"
+    },
+    {
+        "id": "b2_324",
+        "japanese": "行(ぎょう)政(せい)",
+        "english": "administration",
+        "romaji": "gyousei"
+    },
+    {
+        "id": "b2_325",
+        "japanese": "革(かく)命(めい)",
+        "english": "revolution",
+        "romaji": "kakumei"
+    },
+    {
+        "id": "b2_326",
+        "japanese": "帝(てい)国(こく)主(しゅ)義(ぎ)",
+        "english": "imperialism",
+        "romaji": "teikokushugi"
+    },
+    {
+        "id": "b2_327",
+        "japanese": "植(しょく)民(みん)地(ち)",
+        "english": "colony",
+        "romaji": "shokuminchi"
+    },
+    {
+        "id": "b2_328",
+        "japanese": "領(りょう)土(ど)",
+        "english": "territory",
+        "romaji": "ryoudo"
+    },
+    {
+        "id": "b2_329",
+        "japanese": "国(こっ)境(きょう)",
+        "english": "national border",
+        "romaji": "kokkyou"
+    },
+    {
+        "id": "b2_330",
+        "japanese": "同(どう)盟(めい)",
+        "english": "alliance, union",
+        "romaji": "doumei"
+    },
+    {
+        "id": "b2_331",
+        "japanese": "交(こう)渉(しょう)",
+        "english": "negotiation",
+        "romaji": "koushou"
+    },
+    {
+        "id": "b2_332",
+        "japanese": "紛(ふん)争(そう)",
+        "english": "dispute, conflict",
+        "romaji": "funsou"
+    },
+    {
+        "id": "b2_333",
+        "japanese": "改(かい)革(かく)",
+        "english": "reform",
+        "romaji": "kaikaku"
+    },
+    {
+        "id": "b2_334",
+        "japanese": "制(せい)度(ど)",
+        "english": "system, institution",
+        "romaji": "seido"
+    },
+    {
+        "id": "b2_335",
+        "japanese": "権(けん)力(りょく)",
+        "english": "power, authority",
+        "romaji": "kenryoku"
+    },
+    {
+        "id": "b2_336",
+        "japanese": "独(どく)裁(さい)",
+        "english": "dictatorship",
+        "romaji": "dokusai"
+    },
+    {
+        "id": "b2_337",
+        "japanese": "官(かん)庁(ちょう)",
+        "english": "government office",
+        "romaji": "kanchou"
+    },
+    {
+        "id": "b2_338",
+        "japanese": "委(い)員(いん)会(かい)",
+        "english": "committee",
+        "romaji": "iinkai"
+    },
+    {
+        "id": "b2_339",
+        "japanese": "決(けつ)議(ぎ)",
+        "english": "resolution",
+        "romaji": "ketsugi"
+    },
+    {
+        "id": "b2_340",
+        "japanese": "承(しょう)認(にん)",
+        "english": "recognition, approval",
+        "romaji": "shounin"
+    },
+    {
+        "id": "b2_341",
+        "japanese": "批(ひ)判(はん)",
+        "english": "criticism",
+        "romaji": "hihan"
+    },
+    {
+        "id": "b2_342",
+        "japanese": "支(し)持(じ)",
+        "english": "support, backing",
+        "romaji": "shiji"
+    },
+    {
+        "id": "b2_343",
+        "japanese": "演(えん)説(ぜつ)",
+        "english": "speech, address",
+        "romaji": "enzetsu"
+    },
+    {
+        "id": "b2_344",
+        "japanese": "法(ほう)案(あん)",
+        "english": "bill (in parliament)",
+        "romaji": "houan"
+    },
+    {
+        "id": "b2_345",
+        "japanese": "施(し)行(こう)",
+        "english": "enforcement",
+        "romaji": "shikou"
+    },
+    {
+        "id": "b2_346",
+        "japanese": "景(けい)気(き)",
+        "english": "economic conditions",
+        "romaji": "keiki"
+    },
+    {
+        "id": "b2_347",
+        "japanese": "金(きん)融(ゆう)",
+        "english": "finance, credit",
+        "romaji": "kin'yuu"
+    },
+    {
+        "id": "b2_348",
+        "japanese": "株(かぶ)式(しき)",
+        "english": "stock, share",
+        "romaji": "kabushiki"
+    },
+    {
+        "id": "b2_349",
+        "japanese": "投(とう)資(し)",
+        "english": "investment",
+        "romaji": "toushi"
+    },
+    {
+        "id": "b2_350",
+        "japanese": "貿(ぼう)易(えき)",
+        "english": "foreign trade",
+        "romaji": "boueki"
+    },
+    {
+        "id": "b2_351",
+        "japanese": "為(か)替(わせ)",
+        "english": "currency exchange",
+        "romaji": "kawase"
+    },
+    {
+        "id": "b2_352",
+        "japanese": "物(ぶっ)価(か)",
+        "english": "commodity prices",
+        "romaji": "bukka"
+    },
+    {
+        "id": "b2_353",
+        "japanese": "消(しょう)費(ひ)",
+        "english": "consumption",
+        "romaji": "shouhi"
+    },
+    {
+        "id": "b2_354",
+        "japanese": "生(せい)産(さん)",
+        "english": "production",
+        "romaji": "seisan"
+    },
+    {
+        "id": "b2_355",
+        "japanese": "企(き)業(ぎょう)",
+        "english": "corporation, enterprise",
+        "romaji": "kigyou"
+    },
+    {
+        "id": "b2_356",
+        "japanese": "利(り)益(えき)",
+        "english": "profit, gains",
+        "romaji": "rieki"
+    },
+    {
+        "id": "b2_357",
+        "japanese": "損(そん)失(しつ)",
+        "english": "loss",
+        "romaji": "sonshitsu"
+    },
+    {
+        "id": "b2_358",
+        "japanese": "財(ざい)政(せい)",
+        "english": "public finance",
+        "romaji": "zaisei"
+    },
+    {
+        "id": "b2_359",
+        "japanese": "負(ふ)債(さい)",
+        "english": "debt, liabilities",
+        "romaji": "fusai"
+    },
+    {
+        "id": "b2_360",
+        "japanese": "資(し)産(さん)",
+        "english": "assets, property",
+        "romaji": "shisan"
+    },
+    {
+        "id": "b2_361",
+        "japanese": "契(けい)約(やく)",
+        "english": "contract",
+        "romaji": "keiyaku"
+    },
+    {
+        "id": "b2_362",
+        "japanese": "雇(こ)用(よう)",
+        "english": "employment",
+        "romaji": "koyou"
+    },
+    {
+        "id": "b2_363",
+        "japanese": "失(しつ)業(ぎょう)",
+        "english": "unemployment",
+        "romaji": "shitsugyou"
+    },
+    {
+        "id": "b2_364",
+        "japanese": "所(しょ)得(とく)",
+        "english": "income",
+        "romaji": "shotoku"
+    },
+    {
+        "id": "b2_365",
+        "japanese": "預(よ)金(きん)",
+        "english": "deposit, bank account",
+        "romaji": "yokin"
+    },
+    {
+        "id": "b2_366",
+        "japanese": "融(ゆう)資(し)",
+        "english": "financing, loan",
+        "romaji": "yuushi"
+    },
+    {
+        "id": "b2_367",
+        "japanese": "株(かぶ)価(か)",
+        "english": "stock price",
+        "romaji": "kabuka"
+    },
+    {
+        "id": "b2_368",
+        "japanese": "需(じゅ)要(よう)",
+        "english": "demand",
+        "romaji": "juyou"
+    },
+    {
+        "id": "b2_369",
+        "japanese": "供(きょう)給(きゅう)",
+        "english": "supply",
+        "romaji": "kyoukyuu"
+    },
+    {
+        "id": "b2_370",
+        "japanese": "産(さん)業(ぎょう)",
+        "english": "industry",
+        "romaji": "sangyou"
+    },
+    {
+        "id": "b2_371",
+        "japanese": "破(は)産(さん)",
+        "english": "bankruptcy",
+        "romaji": "hasan"
+    },
+    {
+        "id": "b2_372",
+        "japanese": "関(かん)税(ぜい)",
+        "english": "customs, tariff",
+        "romaji": "kanzei"
+    },
+    {
+        "id": "b2_373",
+        "japanese": "訴(そ)訟(しょう)",
+        "english": "lawsuit, litigation",
+        "romaji": "soshou"
+    },
+    {
+        "id": "b2_374",
+        "japanese": "原(げん)告(こく)",
+        "english": "plaintiff, accuser",
+        "romaji": "genkoku"
+    },
+    {
+        "id": "b2_375",
+        "japanese": "被(ひ)告(こく)",
+        "english": "defendant",
+        "romaji": "hikoku"
+    },
+    {
+        "id": "b2_376",
+        "japanese": "治(ち)療(りょう)",
+        "english": "medical treatment",
+        "romaji": "chiryou"
+    },
+    {
+        "id": "b2_377",
+        "japanese": "診(しん)断(だん)",
+        "english": "diagnosis",
+        "romaji": "shindan"
+    },
+    {
+        "id": "b2_378",
+        "japanese": "症(しょう)状(じょう)",
+        "english": "symptom",
+        "romaji": "shoujou"
+    },
+    {
+        "id": "b2_379",
+        "japanese": "処(しょ)方(ほう)箋(せん)",
+        "english": "prescription",
+        "romaji": "shohousen"
+    },
+    {
+        "id": "b2_380",
+        "japanese": "手(しゅ)術(じゅつ)",
+        "english": "surgery",
+        "romaji": "shujutsu"
+    },
+    {
+        "id": "b2_381",
+        "japanese": "患(かん)者(じゃ)",
+        "english": "patient",
+        "romaji": "kanja"
+    },
+    {
+        "id": "b2_382",
+        "japanese": "看(かん)護(ご)師(し)",
+        "english": "nurse",
+        "romaji": "kangoshi"
+    },
+    {
+        "id": "b2_383",
+        "japanese": "診(しん)療(りょう)所(じょ)",
+        "english": "clinic",
+        "romaji": "shinryoujo"
+    },
+    {
+        "id": "b2_384",
+        "japanese": "予(よ)防(ぼう)",
+        "english": "prevention",
+        "romaji": "yobou"
+    },
+    {
+        "id": "b2_385",
+        "japanese": "感(かん)染(せん)",
+        "english": "infection",
+        "romaji": "kansen"
+    },
+    {
+        "id": "b2_386",
+        "japanese": "伝(でん)染(せん)病(びょう)",
+        "english": "infectious disease",
+        "romaji": "densenbyou"
+    },
+    {
+        "id": "b2_387",
+        "japanese": "免(めん)疫(えき)",
+        "english": "immunity",
+        "romaji": "men'eki"
+    },
+    {
+        "id": "b2_388",
+        "japanese": "遺(い)伝(でん)子(し)",
+        "english": "gene",
+        "romaji": "idenshi"
+    },
+    {
+        "id": "b2_389",
+        "japanese": "細(さい)胞(ぼう)",
+        "english": "cell",
+        "romaji": "saibou"
+    },
+    {
+        "id": "b2_390",
+        "japanese": "血(けつ)液(えき)",
+        "english": "blood",
+        "romaji": "ketsueki"
+    },
+    {
+        "id": "b2_391",
+        "japanese": "臓(ぞう)器(き)",
+        "english": "internal organ",
+        "romaji": "zouki"
+    },
+    {
+        "id": "b2_392",
+        "japanese": "移(い)植(しょく)",
+        "english": "transplant",
+        "romaji": "ishoku"
+    },
+    {
+        "id": "b2_393",
+        "japanese": "検(けん)査(さ)",
+        "english": "examination, test",
+        "romaji": "kensa"
+    },
+    {
+        "id": "b2_394",
+        "japanese": "超(ちょう)音(おん)波(ぱ)",
+        "english": "ultrasound",
+        "romaji": "chouonpa"
+    },
+    {
+        "id": "b2_395",
+        "japanese": "精(せい)神(しん)科(か)",
+        "english": "psychiatry",
+        "romaji": "seishinka"
+    },
+    {
+        "id": "b2_396",
+        "japanese": "内(ない)科(か)",
+        "english": "internal medicine",
+        "romaji": "naika"
+    },
+    {
+        "id": "b2_397",
+        "japanese": "外(げ)科(か)",
+        "english": "surgery department",
+        "romaji": "geka"
+    },
+    {
+        "id": "b2_398",
+        "japanese": "小(しょう)児(に)科(か)",
+        "english": "pediatrics",
+        "romaji": "shounika"
+    },
+    {
+        "id": "b2_399",
+        "japanese": "産(さん)婦(ふ)人(じん)科(か)",
+        "english": "obstetrics and gynecology",
+        "romaji": "sanfujinka"
+    },
+    {
+        "id": "b2_400",
+        "japanese": "救(きゅう)急(きゅう)",
+        "english": "emergency (medical)",
+        "romaji": "kyuukyuu"
+    },
+    {
+        "id": "b2_401",
+        "japanese": "副(ふく)作(さ)用(よう)",
+        "english": "side effect",
+        "romaji": "fukusayou"
+    },
+    {
+        "id": "b2_402",
+        "japanese": "健(けん)康(こう)診(しん)断(だん)",
+        "english": "health check-up",
+        "romaji": "kenkoushindan"
+    },
+    {
+        "id": "b2_403",
+        "japanese": "慢(まん)性(せい)",
+        "english": "chronic",
+        "romaji": "mansei"
+    },
+    {
+        "id": "b2_404",
+        "japanese": "急(きゅう)性(せい)",
+        "english": "acute",
+        "romaji": "kyuusei"
+    },
+    {
+        "id": "b2_405",
+        "japanese": "栄(えい)養(よう)",
+        "english": "nutrition",
+        "romaji": "eiyou"
+    },
+    {
+        "id": "b2_406",
+        "japanese": "衛(えい)生(せい)",
+        "english": "hygiene, sanitation",
+        "romaji": "eisei"
+    },
+    {
+        "id": "b2_407",
+        "japanese": "介(かい)護(ご)",
+        "english": "nursing care",
+        "romaji": "kaigo"
+    },
+    {
+        "id": "b2_408",
+        "japanese": "臨(りん)床(しょう)",
+        "english": "clinical",
+        "romaji": "rinshou"
+    },
+    {
+        "id": "b2_409",
+        "japanese": "実(じっ)験(けん)",
+        "english": "experiment",
+        "romaji": "jikken"
+    },
+    {
+        "id": "b2_410",
+        "japanese": "研(けん)究(きゅう)",
+        "english": "research",
+        "romaji": "kenkyuu"
+    },
+    {
+        "id": "b2_411",
+        "japanese": "観(かん)察(さつ)",
+        "english": "observation",
+        "romaji": "kansatsu"
+    },
+    {
+        "id": "b2_412",
+        "japanese": "分(ぶん)析(せき)",
+        "english": "analysis",
+        "romaji": "bunseki"
+    },
+    {
+        "id": "b2_413",
+        "japanese": "理(り)論(ろん)",
+        "english": "theory",
+        "romaji": "riron"
+    },
+    {
+        "id": "b2_414",
+        "japanese": "法(ほう)則(そく)",
+        "english": "law, rule (scientific)",
+        "romaji": "housoku"
+    },
+    {
+        "id": "b2_415",
+        "japanese": "物(ぶつ)理(り)学(がく)",
+        "english": "physics",
+        "romaji": "butsurigaku"
+    },
+    {
+        "id": "b2_416",
+        "japanese": "化(か)学(がく)",
+        "english": "chemistry",
+        "romaji": "kagaku"
+    },
+    {
+        "id": "b2_417",
+        "japanese": "生(せい)物(ぶつ)学(がく)",
+        "english": "biology",
+        "romaji": "seibutsugaku"
+    },
+    {
+        "id": "b2_418",
+        "japanese": "宇(う)宙(ちゅう)",
+        "english": "universe, cosmos",
+        "romaji": "uchuu"
+    },
+    {
+        "id": "b2_419",
+        "japanese": "惑(わく)星(せい)",
+        "english": "planet",
+        "romaji": "wakusei"
+    },
+    {
+        "id": "b2_420",
+        "japanese": "衛(えい)星(せい)",
+        "english": "satellite",
+        "romaji": "eisei"
+    },
+    {
+        "id": "b2_421",
+        "japanese": "進(しん)化(か)",
+        "english": "evolution",
+        "romaji": "shinka"
+    },
+    {
+        "id": "b2_422",
+        "japanese": "環(かん)境(きょう)",
+        "english": "environment",
+        "romaji": "kankyou"
+    },
+    {
+        "id": "b2_423",
+        "japanese": "汚(お)染(せん)",
+        "english": "pollution",
+        "romaji": "osen"
+    },
+    {
+        "id": "b2_424",
+        "japanese": "資(し)源(げん)",
+        "english": "resources",
+        "romaji": "shigen"
+    },
+    {
+        "id": "b2_425",
+        "japanese": "原(げん)子(し)力(りょく)",
+        "english": "nuclear power",
+        "romaji": "genshiryoku"
+    },
+    {
+        "id": "b2_426",
+        "japanese": "放(ほう)射(しゃ)能(のう)",
+        "english": "radioactivity",
+        "romaji": "houshanou"
+    },
+    {
+        "id": "b2_427",
+        "japanese": "物(ぶっ)質(しつ)",
+        "english": "substance, material",
+        "romaji": "busshitsu"
+    },
+    {
+        "id": "b2_428",
+        "japanese": "元(げん)素(そ)",
+        "english": "chemical element",
+        "romaji": "genso"
+    },
+    {
+        "id": "b2_429",
+        "japanese": "分(ぶん)子(し)",
+        "english": "molecule",
+        "romaji": "bunshi"
+    },
+    {
+        "id": "b2_430",
+        "japanese": "原(げん)子(し)",
+        "english": "atom",
+        "romaji": "genshi"
+    },
+    {
+        "id": "b2_431",
+        "japanese": "化(か)合(ごう)物(ぶつ)",
+        "english": "chemical compound",
+        "romaji": "kagoubutsu"
+    },
+    {
+        "id": "b2_432",
+        "japanese": "装(そう)置(ち)",
+        "english": "equipment, device",
+        "romaji": "souchi"
+    },
+    {
+        "id": "b2_433",
+        "japanese": "開(かい)発(はつ)",
+        "english": "development",
+        "romaji": "kaihatsu"
+    },
+    {
+        "id": "b2_434",
+        "japanese": "発(はつ)明(めい)",
+        "english": "invention",
+        "romaji": "hatsumei"
+    },
+    {
+        "id": "b2_435",
+        "japanese": "発(はっ)見(けん)",
+        "english": "discovery",
+        "romaji": "hakken"
+    },
+    {
+        "id": "b2_436",
+        "japanese": "論(ろん)文(ぶん)",
+        "english": "thesis, paper",
+        "romaji": "ronbun"
+    },
+    {
+        "id": "b2_437",
+        "japanese": "学(がっ)会(かい)",
+        "english": "academic society",
+        "romaji": "gakkai"
+    },
+    {
+        "id": "b2_438",
+        "japanese": "教(きょう)授(じゅ)",
+        "english": "professor",
+        "romaji": "kyouju"
+    },
+    {
+        "id": "b2_439",
+        "japanese": "博(はか)士(せ)",
+        "english": "PhD, doctorate",
+        "romaji": "hakase"
+    },
+    {
+        "id": "b2_440",
+        "japanese": "結(けつ)論(ろん)",
+        "english": "conclusion",
+        "romaji": "ketsuron"
+    },
+    {
+        "id": "b2_441",
+        "japanese": "仮(か)説(せつ)",
+        "english": "hypothesis",
+        "romaji": "kasetsu"
+    },
+    {
+        "id": "b2_442",
+        "japanese": "証(しょう)明(めい)",
+        "english": "proof, verification",
+        "romaji": "shoumei"
+    },
+    {
+        "id": "b2_443",
+        "japanese": "応(おう)用(よう)",
+        "english": "practical application",
+        "romaji": "ouyou"
+    },
+    {
+        "id": "b2_444",
+        "japanese": "基(き)礎(そ)",
+        "english": "foundation, basis",
+        "romaji": "kiso"
+    },
+    {
+        "id": "b2_445",
+        "japanese": "微(び)生(せい)物(ぶつ)",
+        "english": "microbe, microorganism",
+        "romaji": "biseibutsu"
+    },
+    {
+        "id": "b2_446",
+        "japanese": "抗(こう)生(せい)物(ぶっ)質(しつ)",
+        "english": "antibiotic",
+        "romaji": "kouseibusshitsu"
+    },
+    {
+        "id": "b2_447",
+        "japanese": "遺(い)伝(でん)子(し)操(そう)作(さ)",
+        "english": "genetic manipulation",
+        "romaji": "idenshisousa"
+    },
+    {
+        "id": "b2_448",
+        "japanese": "臨(りん)床(しょう)試(し)験(けん)",
+        "english": "clinical trial",
+        "romaji": "rinshoushiken"
+    },
+    {
+        "id": "b2_449",
+        "japanese": "炭(たん)水(すい)化(か)物(ぶつ)",
+        "english": "carbohydrate",
+        "romaji": "tansuikabutsu"
+    },
+    {
+        "id": "b2_450",
+        "japanese": "脂(し)肪(ぼう)",
+        "english": "fat, lipids",
+        "romaji": "shibou"
+    }
+]

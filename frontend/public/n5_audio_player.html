@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>N5 Listening Audio Player</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Helvetica Neue', sans-serif; background: #0a0a1a; color: #fff; min-height: 100vh; }
+  .header { text-align: center; padding: 30px 20px 10px; }
+  .header h1 { font-size: 1.5em; color: #FFD700; }
+  .header p { color: #888; font-size: 0.9em; margin-top: 5px; }
+  .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+  .section-title { color: #FFD700; font-size: 1.1em; margin: 25px 0 10px; padding: 8px 16px; background: rgba(255,215,0,0.1); border-radius: 12px; border-left: 3px solid #FFD700; }
+  .track { background: rgba(255,255,255,0.05); border-radius: 16px; padding: 16px 20px; margin-bottom: 10px; transition: all 0.2s; }
+  .track:hover { background: rgba(255,255,255,0.1); }
+  .track.playing { background: rgba(255,215,0,0.1); border: 1px solid rgba(255,215,0,0.3); }
+  .track-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+  .track-id { font-weight: 700; color: #FFD700; font-size: 0.9em; }
+  .track-label { color: #888; font-size: 0.8em; }
+  .track-question { color: #ccc; font-size: 0.85em; line-height: 1.5; margin-bottom: 10px; }
+  audio { width: 100%; height: 40px; border-radius: 20px; }
+  audio::-webkit-media-controls-panel { background: rgba(255,255,255,0.1); }
+  .controls { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+  .btn { padding: 6px 14px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.2); background: transparent; color: #fff; cursor: pointer; font-size: 0.8em; transition: all 0.2s; }
+  .btn:hover { background: rgba(255,215,0,0.2); border-color: #FFD700; }
+  .btn.active { background: #FFD700; color: #000; border-color: #FFD700; }
+  .status { text-align: center; color: #888; font-size: 0.8em; padding: 20px; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>🦅 N5 Mock Exam — Audio Player</h1>
+  <p>Chirp 3: HD + Neural2-B Hybrid — Quality Check</p>
+</div>
+<div class="container" id="app"></div>
+<script>
+const BASE = '/assets/audio/n5_mock1/';
+const TRACKS = [
+  {s:'課題理解', items:[
+    {id:'n5_mock1_l_01', q:'男の人と女の人が話しています。男の人はこのあと、何をしますか。'},
+    {id:'n5_mock1_l_02', q:'先生が学生に話しています。学生はあした、何時にどこへ来ますか。'},
+    {id:'n5_mock1_l_03', q:'病院で男の人と女の人が話しています。男の人はいつくすりを飲みますか。'},
+    {id:'n5_mock1_l_04', q:'男の人と女の人が話しています。女の人はどのケーキを買いますか。'},
+    {id:'n5_mock1_l_05', q:'お母さんと男の子が話しています。男の子はまず、何をしますか。'},
+    {id:'n5_mock1_l_06', q:'男の人と女の人が電話で話しています。女の人は何を持って行きますか。'},
+    {id:'n5_mock1_l_07', q:'会社で女の人と男の人が話しています。男の人はいつコピーをしますか。'},
+    {id:'n5_mock1_l_08_task', q:'女の人と男の人が話しています。女の人はこれからまずどこへ行きますか。'}
+  ]},
+  {s:'ポイント理解', items:[
+    {id:'n5_mock1_l_08', q:'女の人と男の人が話しています。男の人はいつデパートへ行きますか。'},
+    {id:'n5_mock1_l_09', q:'男の人と女の人が話しています。女の人の誕生日はいつですか。'},
+    {id:'n5_mock1_l_10', q:'先生と学生が話しています。学生は何で学校へ来ますか。'},
+    {id:'n5_mock1_l_11', q:'男の人と女の人が話しています。男の人は何がすきですか。'},
+    {id:'n5_mock1_l_12', q:'女の人と男の人が話しています。男の人は休みの日に何をしますか。'},
+    {id:'n5_mock1_l_13', q:'学生が先生に話しています。学生の国は今、何時ですか。'}
+  ]},
+  {s:'発話表現', items:[
+    {id:'n5_mock1_l_14', q:'ごはんを食べる前に、何と言いますか。'},
+    {id:'n5_mock1_l_15', q:'先生の部屋に入ります。何と言いますか。'},
+    {id:'n5_mock1_l_16', q:'朝、友だちに会いました。何と言いますか。'},
+    {id:'n5_mock1_l_17', q:'友だちのえんぴつを借りたいです。何と言いますか。'},
+    {id:'n5_mock1_l_18', q:'家を出ます。家族に何と言いますか。'}
+  ]},
+  {s:'即時応答', items:[
+    {id:'n5_mock1_l_19', q:'あのう、お名前は？'},
+    {id:'n5_mock1_l_20', q:'お茶、もういっぱいいかがですか。'},
+    {id:'n5_mock1_l_21', q:'駅まで歩いて何分ですか。'},
+    {id:'n5_mock1_l_22', q:'このりんご、おいしいですね。'},
+    {id:'n5_mock1_l_23', q:'あした、いっしょに映画を見ませんか。'},
+    {id:'n5_mock1_l_24', q:'はじめまして。どうぞよろしくおねがいします。'}
+  ]}
+];
+const CB = Date.now();
+let html = '';
+let n = 1;
+TRACKS.forEach(sec => {
+  html += `<div class="section-title">${sec.s}</div>`;
+  sec.items.forEach(t => {
+    html += `<div class="track" id="t-${t.id}">
+      <div class="track-header"><span class="track-id">Q${n++} — ${t.id}</span><span class="track-label">${sec.s}</span></div>
+      <div class="track-question">${t.q}</div>
+      <audio controls preload="none" src="${BASE}${t.id}.mp3?v=${CB}"></audio>
+      <div class="controls">
+        <button class="btn" onclick="setRate(this,0.5)">0.5x</button>
+        <button class="btn" onclick="setRate(this,0.75)">0.75x</button>
+        <button class="btn active" onclick="setRate(this,1)">1x</button>
+        <button class="btn" onclick="setRate(this,1.25)">1.25x</button>
+        <button class="btn" onclick="skip(this,-5)">⏪ 5s</button>
+        <button class="btn" onclick="skip(this,5)">5s ⏩</button>
+      </div>
+    </div>`;
+  });
+});
+html += '<div class="status">25 tracks — Chirp 3: HD + Neural2-B</div>';
+document.getElementById('app').innerHTML = html;
+
+function setRate(btn, rate) {
+  const audio = btn.closest('.track').querySelector('audio');
+  audio.playbackRate = rate;
+  btn.closest('.controls').querySelectorAll('.btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+function skip(btn, sec) {
+  const audio = btn.closest('.track').querySelector('audio');
+  audio.currentTime = Math.max(0, audio.currentTime + sec);
+}
+document.querySelectorAll('audio').forEach(a => {
+  a.addEventListener('play', () => {
+    document.querySelectorAll('.track').forEach(t => t.classList.remove('playing'));
+    a.closest('.track').classList.add('playing');
+  });
+});
+</script>
+</body>
+</html>

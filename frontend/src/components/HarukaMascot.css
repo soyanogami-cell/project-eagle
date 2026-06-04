@@ -1,0 +1,955 @@
+/* ツンデレHR部長「ハルカ」プレミアムネオンアニメーションCSS */
+
+.haruka-mascot-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    user-select: none;
+    z-index: 100;
+    transition: all 0.3s ease;
+}
+
+/* ダッシュボード常駐モード（フローティング） */
+.haruka-mascot-container.dashboard {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 160px;
+}
+
+/* クイズ表示モード（インライン） */
+.haruka-mascot-container.quiz {
+    margin: 20px auto;
+    width: 220px;
+}
+
+/* キャラクター画像アバターラッパー */
+.haruka-avatar-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.haruka-mascot-container.dashboard .haruka-avatar-wrapper {
+    width: 130px;
+    height: 130px;
+}
+
+.haruka-mascot-container.quiz .haruka-avatar-wrapper {
+    width: 180px;
+    height: 180px;
+}
+
+/* ネオンリング（背後の光輪とサイバーサークル） */
+.haruka-glow-ring {
+    position: absolute;
+    top: 5%;
+    left: 10%;
+    right: 10%;
+    bottom: 10%;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(0, 242, 254, 0.25) 0%, rgba(79, 172, 254, 0.08) 70%, transparent 100%);
+    filter: blur(10px);
+    z-index: 1;
+    pointer-events: none;
+}
+
+.haruka-glow-ring::before {
+    content: '';
+    position: absolute;
+    top: -8px; left: -8px; right: -8px; bottom: -8px;
+    border-radius: 50%;
+    border: 2px dashed rgba(0, 242, 254, 0.35);
+    box-shadow: 0 0 15px rgba(0, 242, 254, 0.3);
+    animation: rotate-ring 15s linear infinite;
+}
+
+.haruka-avatar-wrapper:hover .haruka-glow-ring::before {
+    border-color: rgba(255, 0, 128, 0.5);
+    box-shadow: 0 0 20px rgba(255, 0, 128, 0.5);
+    animation-duration: 6s;
+}
+
+/* マスコット画像 */
+.haruka-image {
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+    z-index: 2;
+    filter: drop-shadow(0 0 10px rgba(0, 242, 254, 0.4));
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.haruka-avatar-wrapper:hover .haruka-image {
+    transform: scale(1.08) translateY(-5px);
+    filter: drop-shadow(0 0 15px rgba(255, 0, 128, 0.6));
+}
+
+/* ネオン台座 */
+.haruka-neon-stand {
+    position: absolute;
+    bottom: 5px;
+    width: 75%;
+    padding: 2px 8px;
+    background: rgba(10, 15, 30, 0.75);
+    border: 1px solid rgba(0, 242, 254, 0.4);
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 242, 254, 0.3), inset 0 0 5px rgba(0, 242, 254, 0.2);
+    text-align: center;
+    backdrop-filter: blur(5px);
+    z-index: 3;
+    animation: stand-glow 3s infinite alternate ease-in-out;
+}
+
+.stand-text {
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #00f2fe;
+    text-shadow: 0 0 5px rgba(0, 242, 254, 0.8);
+}
+
+.haruka-avatar-wrapper:hover .haruka-neon-stand {
+    border-color: rgba(255, 0, 128, 0.6);
+    box-shadow: 0 0 12px rgba(255, 0, 128, 0.4), inset 0 0 6px rgba(255, 0, 128, 0.2);
+}
+
+.haruka-avatar-wrapper:hover .stand-text {
+    color: #ff0080;
+    text-shadow: 0 0 5px rgba(255, 0, 128, 0.8);
+}
+
+/* ネオン吹き出し（グラスモルフィズム） */
+.haruka-balloon {
+    position: absolute;
+    bottom: 110%;
+    right: -10px;
+    width: 250px;
+    padding: 12px 16px;
+    background: rgba(15, 20, 35, 0.85);
+    border: 1px solid rgba(255, 0, 128, 0.3);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), 0 0 15px rgba(255, 0, 128, 0.15);
+    backdrop-filter: blur(16px);
+    z-index: 10;
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    pointer-events: none;
+}
+
+.haruka-mascot-container.quiz .haruka-balloon {
+    bottom: auto;
+    top: 15px;
+    right: 102%;
+    left: auto;
+    width: 230px;
+    transform: translateY(0) scale(0.95);
+}
+
+.haruka-balloon.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+    animation: neon-glow-pulse 2s infinite alternate ease-in-out;
+}
+
+.haruka-mascot-container.quiz .haruka-balloon.show {
+    transform: translateY(0) scale(1);
+    animation: neon-glow-pulse-quiz-side 2s infinite alternate ease-in-out;
+}
+
+/* 吹き出しのヘッダー */
+.haruka-balloon-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+    padding-bottom: 4px;
+}
+
+.haruka-tag {
+    font-size: 10px;
+    font-weight: 800;
+    color: #ff0080;
+    text-shadow: 0 0 5px rgba(255, 0, 128, 0.5);
+    letter-spacing: 0.5px;
+}
+
+.haruka-status-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #ff0080;
+    box-shadow: 0 0 8px #ff0080;
+    animation: pulse 1.5s infinite alternate;
+}
+
+/* 吹き出しテキスト */
+.haruka-balloon-text {
+    margin: 0;
+    font-size: 11.5px;
+    line-height: 1.5;
+    color: #e2e8f0;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    letter-spacing: 0.2px;
+}
+
+/* 吹き出しの矢印 */
+.haruka-balloon-arrow {
+    position: absolute;
+    top: 100%;
+    right: 50px;
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 10px solid rgba(15, 20, 35, 0.85);
+    filter: drop-shadow(0 2px 0 rgba(255, 0, 128, 0.3));
+}
+
+.haruka-mascot-container.quiz .haruka-balloon-arrow {
+    top: 25px;
+    right: -8px;
+    left: auto;
+    width: 0;
+    height: 0;
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+    border-left: 8px solid rgba(15, 20, 35, 0.85);
+    border-right: none;
+    transform: none;
+    filter: drop-shadow(2px 0 0 rgba(255, 0, 128, 0.3));
+}
+
+/* --- アニメーションの定義 --- */
+
+/* 1. 浮遊アニメーション */
+.hover-float {
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0); }
+}
+
+/* 2. 正解時：プロの2D風弾むジャンプ (Squash & Stretch) */
+.haruka-jump {
+    animation: jump 0.85s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+@keyframes jump {
+    0% { transform: scale(1) translateY(0); }
+    15% { transform: scale(1.16, 0.84) translateY(2px); } /* ため（しっかり潰れる） */
+    35% { transform: scale(0.9, 1.15) translateY(-28px); } /* 上昇（伸びる） */
+    55% { transform: scale(1.05, 0.95) translateY(-4px); } /* 接地時の軽い跳ね返り */
+    75% { transform: scale(0.97, 1.03) translateY(-1px); }
+    100% { transform: scale(1) translateY(0); }
+}
+
+/* 3. 不正解時：ガッカリ肩を落とす小刻みな震え */
+.haruka-shake {
+    animation: shake 0.65s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0) translateY(0) rotate(0deg); }
+    15%, 55%, 85% { transform: translateX(-5px) translateY(3px) rotate(-1.2deg); } /* ショックで下に沈みながら震える */
+    35%, 75% { transform: translateX(5px) translateY(3px) rotate(1.2deg); }
+}
+
+/* 4. ステータスドットのパルス */
+@keyframes pulse {
+    0% { opacity: 0.4; }
+    100% { opacity: 1; }
+}
+
+/* 5. サイバーリング回転 */
+@keyframes rotate-ring {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* 6. 台座のネオンウェーブ */
+@keyframes stand-glow {
+    0% {
+        box-shadow: 0 0 8px rgba(0, 242, 254, 0.25), inset 0 0 4px rgba(0, 242, 254, 0.15);
+        border-color: rgba(0, 242, 254, 0.35);
+    }
+    100% {
+        box-shadow: 0 0 16px rgba(0, 242, 254, 0.55), inset 0 0 8px rgba(0, 242, 254, 0.3);
+        border-color: rgba(0, 242, 254, 0.7);
+    }
+}
+
+/* 7. 会話バブルのネオン明滅 (ダッシュボード用) */
+@keyframes neon-glow-pulse {
+    0% {
+        border-color: rgba(255, 0, 128, 0.35);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45), 0 0 12px rgba(255, 0, 128, 0.15);
+    }
+    100% {
+        border-color: rgba(255, 0, 128, 0.75);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45), 0 0 25px rgba(255, 0, 128, 0.45), inset 0 0 8px rgba(255, 0, 128, 0.15);
+    }
+}
+
+/* 8. 会話バブルのネオン明滅 (クイズ用: transform維持) */
+@keyframes neon-glow-pulse-quiz {
+    0% {
+        transform: translateX(-50%) translateY(0) scale(1);
+        border-color: rgba(255, 0, 128, 0.35);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45), 0 0 12px rgba(255, 0, 128, 0.15);
+    }
+    100% {
+        transform: translateX(-50%) translateY(0) scale(1.02);
+        border-color: rgba(255, 0, 128, 0.75);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45), 0 0 25px rgba(255, 0, 128, 0.45), inset 0 0 8px rgba(255, 0, 128, 0.15);
+    }
+}
+
+/* 9. クイズ登場時のスライド＆バウンドイン */
+.haruka-mascot-container.quiz {
+    animation: haruka-slide-in 0.75s cubic-bezier(0.175, 0.885, 0.32, 1.275) both;
+}
+
+/* クイズモード時はイラストを左右反転して、左側の吹き出しに視線を合わせる */
+.haruka-mascot-container.quiz .haruka-image {
+    transform: scaleX(-1);
+    filter: drop-shadow(0 0 10px rgba(0, 242, 254, 0.4));
+}
+
+.haruka-mascot-container.quiz .haruka-avatar-wrapper:hover .haruka-image {
+    transform: scaleX(-1) scale(1.08) translateY(-5px);
+    filter: drop-shadow(0 0 15px rgba(255, 0, 128, 0.6));
+}
+@keyframes haruka-slide-in {
+    0% {
+        opacity: 0;
+        transform: translateY(50px) scale(0.85);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* ============================================================
+   🌌 プレミアム・マスコットUX統合パック 拡張スタイル
+   ============================================================ */
+
+/* 1️⃣ 点滅カーソル演出 */
+.typing-cursor {
+    display: inline-block;
+    width: 2px;
+    height: 13px;
+    background-color: #ff0080;
+    margin-left: 3px;
+    vertical-align: middle;
+    opacity: 0;
+    box-shadow: 0 0 8px #ff0080;
+}
+.typing-cursor.active {
+    animation: typing-blink 0.8s infinite alternate ease-in-out;
+}
+@keyframes typing-blink {
+    0%, 30% { opacity: 0; }
+    70%, 100% { opacity: 1; }
+}
+
+/* 2️⃣ 「ツン照れ」恥ずかしがりアニメーション (そっぽ向き ＆ 照れ隠しバウンド) */
+.haruka-bashful {
+    animation: bashful-tilt 1.25s cubic-bezier(0.25, 0.8, 0.25, 1) both;
+}
+@keyframes bashful-tilt {
+    0% {
+        transform: scale(1) translateX(0) translateY(0) rotate(0deg);
+    }
+    18% {
+        transform: scale(0.96) translateX(14px) translateY(4px) rotate(3.5deg); /* すっと引いてそっぽを向く */
+    }
+    30% {
+        transform: scale(0.97) translateX(12px) translateY(2px) rotate(2.5deg); /* 照れて小刻みにぴょこっと弾む */
+    }
+    52% {
+        transform: scale(0.96) translateX(14px) translateY(4px) rotate(3.5deg); /* 照れのフイッと状態維持 */
+    }
+    100% {
+        transform: scale(1) translateX(0) translateY(0) rotate(0deg); /* ゆっくり愛らしく元に戻る */
+    }
+}
+
+/* 3️⃣ 感情パーティクル演出 */
+.haruka-particle-layer {
+    position: absolute;
+    top: -20px;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    pointer-events: none;
+    z-index: 15;
+}
+.haruka-particle {
+    position: absolute;
+    bottom: 0;
+    font-size: 24px;
+    opacity: 0;
+    filter: drop-shadow(0 0 5px rgba(255, 0, 128, 0.4));
+    animation: particle-rise 1.5s cubic-bezier(0.1, 0.8, 0.3, 1) forwards;
+}
+@keyframes particle-rise {
+    0% {
+        transform: translateY(20px) scale(0.5) rotate(0deg);
+        opacity: 0;
+    }
+    20% {
+        opacity: 1;
+        transform: translateY(0) scale(1.2) rotate(-10deg);
+    }
+    100% {
+        transform: translateY(-80px) scale(0.8) rotate(15deg);
+        opacity: 0;
+    }
+}
+
+/* 4️⃣ モバイル対応スライド格納トグル機能 */
+.haruka-toggle-btn {
+    position: absolute;
+    left: -32px;
+    bottom: 24px;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgba(15, 20, 35, 0.9);
+    border: 1px solid rgba(255, 0, 128, 0.6);
+    color: #ff0080;
+    font-size: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 10px rgba(255, 0, 128, 0.3);
+    z-index: 110;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    outline: none;
+}
+.haruka-toggle-btn:hover {
+    background: #ff0080;
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(255, 0, 128, 0.7);
+    transform: scale(1.1);
+}
+
+/* 最小化状態 */
+.haruka-mascot-container.dashboard.minimized {
+    transform: translateX(110px); /* 画面外へスライド */
+}
+
+/* クイズモード用のトグルボタン（通常時：アバターの右上にコンパクトに配置） */
+.haruka-mascot-container.quiz .haruka-toggle-btn {
+    left: auto;
+    right: 15px;
+    top: 15px;
+    bottom: auto;
+    width: 24px;
+    height: 24px;
+    font-size: 8px;
+    border: 1px solid rgba(255, 0, 128, 0.4);
+    box-shadow: 0 0 6px rgba(255, 0, 128, 0.2);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.haruka-mascot-container.quiz .haruka-toggle-btn:hover {
+    transform: scale(1.15) rotate(90deg);
+    border-color: rgba(255, 0, 128, 0.8);
+    box-shadow: 0 0 10px rgba(255, 0, 128, 0.5);
+}
+
+/* クイズモードでの最小化状態 */
+.haruka-mascot-container.quiz.minimized {
+    margin: 5px auto;
+    width: auto;
+    animation: none; /* スライドインアニメーションを無効化 */
+}
+
+.haruka-mascot-container.quiz.minimized .haruka-avatar-wrapper {
+    display: none;
+}
+
+.haruka-mascot-container.quiz.minimized .haruka-toggle-btn {
+    position: relative;
+    top: auto;
+    right: auto;
+    left: auto;
+    bottom: auto;
+    width: 142px;
+    height: 34px;
+    border-radius: 17px;
+    background: rgba(12, 16, 32, 0.95);
+    border: 1.5px solid #00f2fe;
+    box-shadow: 0 0 10px rgba(0, 242, 254, 0.3);
+    color: #00f2fe;
+    font-size: 11px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 14px;
+    margin: 5px auto;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+    animation: stand-glow 3s infinite alternate ease-in-out;
+}
+
+.haruka-mascot-container.quiz.minimized .haruka-toggle-btn:hover {
+    background: rgba(0, 242, 254, 0.15);
+    border-color: #00f2fe;
+    box-shadow: 0 0 20px rgba(0, 242, 254, 0.7);
+    color: #ffffff;
+    transform: scale(1.05) translateY(-2px);
+}
+
+.haruka-mascot-container.quiz.minimized .haruka-toggle-btn::before {
+    content: '💬';
+    font-size: 13px;
+    transition: transform 0.3s ease;
+}
+
+.haruka-mascot-container.quiz.minimized .haruka-toggle-btn:hover::before {
+    animation: emoji-bounce-btn 0.6s ease-in-out infinite alternate;
+}
+
+@keyframes emoji-bounce-btn {
+    0% { transform: translateY(0) scale(1); }
+    100% { transform: translateY(-3px) scale(1.15); }
+}
+.haruka-mascot-container.dashboard.minimized .haruka-image {
+    opacity: 0.35;
+    filter: grayscale(1) blur(1px) drop-shadow(0 0 2px rgba(255, 255, 255, 0.2));
+}
+.haruka-mascot-container.dashboard.minimized .haruka-avatar-wrapper:hover .haruka-image {
+    opacity: 0.95;
+    filter: none;
+}
+.haruka-mascot-container.dashboard.minimized .haruka-toggle-btn {
+    left: -40px;
+    width: 36px;
+    height: 36px;
+    background: rgba(10, 15, 30, 0.95);
+    border-color: #00f2fe;
+    box-shadow: 0 0 12px rgba(0, 242, 254, 0.4);
+}
+.minimized-indicator {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.minimized-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #00f2fe;
+    box-shadow: 0 0 8px #00f2fe;
+    margin-bottom: 2px;
+    animation: minimized-pulse 1.5s infinite alternate;
+}
+.minimized-label {
+    font-size: 7px;
+    font-weight: 900;
+    color: #00f2fe;
+    letter-spacing: 0.2px;
+}
+@keyframes minimized-pulse {
+    0% { opacity: 0.3; }
+    100% { opacity: 1; }
+}
+
+/* ============================================================
+   💖 ステータス表示・ネオンバッジ・ボイストグル スタイリング
+   ============================================================ */
+
+/* ボイストグルボタン */
+.haruka-voice-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    padding: 2px;
+    line-height: 1;
+    transition: transform 0.2s, filter 0.2s;
+    filter: grayscale(1) opacity(0.6);
+}
+.haruka-voice-toggle.active {
+    filter: none;
+    animation: voice-pulse 2s infinite alternate ease-in-out;
+}
+.haruka-voice-toggle:hover {
+    transform: scale(1.2);
+}
+
+@keyframes voice-pulse {
+    0% { filter: drop-shadow(0 0 2px rgba(255, 0, 128, 0.4)); }
+    100% { filter: drop-shadow(0 0 6px rgba(255, 0, 128, 0.8)); }
+}
+
+/* ステータスパネル (グラスモルフィズム) */
+.haruka-status-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 95%;
+    background: rgba(10, 15, 30, 0.7);
+    border: 1px solid rgba(255, 0, 128, 0.2);
+    border-radius: 12px;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3), inset 0 0 10px rgba(255, 0, 128, 0.05);
+    backdrop-filter: blur(8px);
+    z-index: 5;
+    transition: all 0.3s ease;
+}
+
+.haruka-avatar-wrapper:hover ~ .haruka-status-panel,
+.haruka-status-panel:hover {
+    border-color: rgba(255, 0, 128, 0.4);
+    box-shadow: 0 4px 24px rgba(255, 0, 128, 0.15), inset 0 0 12px rgba(255, 0, 128, 0.1);
+}
+
+/* 親密度ゲージ */
+.haruka-affection-gauge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.gauge-heart {
+    font-size: 12px;
+    animation: heart-beat 1.5s infinite ease-in-out;
+    filter: drop-shadow(0 0 3px #ff0080);
+}
+
+.gauge-level {
+    font-size: 9px;
+    font-weight: 800;
+    color: #ff0080;
+    text-shadow: 0 0 4px rgba(255, 0, 128, 0.6);
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.gauge-bar-bg {
+    flex-grow: 1;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+    overflow: hidden;
+    position: relative;
+    border: 0.5px solid rgba(255, 255, 255, 0.05);
+}
+
+.gauge-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #ff007f 0%, #ff52a3 100%);
+    border-radius: 3px;
+    box-shadow: 0 0 8px #ff007f;
+    transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.gauge-bar-fill::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.4) 50%,
+        rgba(255, 255, 255, 0) 100%
+    );
+    animation: gauge-shine 2s infinite linear;
+}
+
+@keyframes gauge-shine {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+@keyframes heart-beat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+/* 役職ネオンバッジ */
+.haruka-role-badge {
+    text-align: center;
+    padding: 3px 6px;
+    border-radius: 6px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.badge-text {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+/* 役職別ネオンカラーシステム */
+.badge-intern {
+    background: rgba(0, 242, 254, 0.1);
+    border-color: rgba(0, 242, 254, 0.4);
+    color: #00f2fe;
+    box-shadow: 0 0 8px rgba(0, 242, 254, 0.2), inset 0 0 4px rgba(0, 242, 254, 0.1);
+}
+.badge-intern:hover {
+    box-shadow: 0 0 12px rgba(0, 242, 254, 0.4);
+}
+
+.badge-chief {
+    background: rgba(79, 172, 254, 0.1);
+    border-color: rgba(79, 172, 254, 0.4);
+    color: #4f96ff;
+    box-shadow: 0 0 8px rgba(79, 172, 254, 0.2), inset 0 0 4px rgba(79, 172, 254, 0.1);
+}
+.badge-chief:hover {
+    box-shadow: 0 0 12px rgba(79, 172, 254, 0.4);
+}
+
+.badge-director {
+    background: rgba(255, 0, 128, 0.1);
+    border-color: rgba(255, 0, 128, 0.4);
+    color: #ff0080;
+    box-shadow: 0 0 8px rgba(255, 0, 128, 0.2), inset 0 0 4px rgba(255, 0, 128, 0.1);
+}
+.badge-director:hover {
+    box-shadow: 0 0 12px rgba(255, 0, 128, 0.4);
+}
+
+.badge-executive {
+    background: rgba(255, 123, 0, 0.1);
+    border-color: rgba(255, 123, 0, 0.4);
+    color: #ff7b00;
+    box-shadow: 0 0 8px rgba(255, 123, 0, 0.2), inset 0 0 4px rgba(255, 123, 0, 0.1);
+}
+.badge-executive:hover {
+    box-shadow: 0 0 12px rgba(255, 123, 0, 0.4);
+}
+
+.badge-president {
+    background: rgba(255, 215, 0, 0.15);
+    border-color: rgba(255, 215, 0, 0.5);
+    color: #ffd700;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.3), inset 0 0 5px rgba(255, 215, 0, 0.2);
+    animation: golden-glow 2s infinite alternate ease-in-out;
+}
+.badge-president:hover {
+    box-shadow: 0 0 16px rgba(255, 215, 0, 0.6);
+}
+
+@keyframes golden-glow {
+    0% { border-color: rgba(255, 215, 0, 0.4); }
+    100% { border-color: rgba(255, 215, 0, 0.8); }
+}
+
+/* スマホ表示のレスポンシブ調整 */
+@media (max-width: 768px) {
+    .haruka-mascot-container.dashboard {
+        bottom: 16px;
+        right: 16px;
+        width: 110px;
+    }
+    .haruka-mascot-container.dashboard .haruka-avatar-wrapper {
+        width: 90px;
+        height: 90px;
+    }
+    .haruka-balloon {
+        width: 200px;
+        padding: 8px 12px;
+        font-size: 10px;
+    }
+    .haruka-toggle-btn {
+        left: -28px;
+        bottom: 12px;
+    }
+    .haruka-mascot-container.dashboard.minimized {
+        transform: translateX(75px);
+    }
+    .haruka-status-panel {
+        padding: 4px 6px;
+        gap: 4px;
+    }
+    .gauge-heart {
+        font-size: 10px;
+    }
+    .gauge-level {
+        font-size: 8px;
+    }
+    .gauge-bar-bg {
+        height: 4px;
+    }
+    .haruka-role-badge {
+        padding: 2px 4px;
+        font-size: 8px;
+    }
+}
+
+/* クイズ用の吹き出し横明滅パルスアニメーション */
+@keyframes neon-glow-pulse-quiz-side {
+    0% {
+        transform: translateY(0) scale(1);
+        border-color: rgba(255, 0, 128, 0.35);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45), 0 0 12px rgba(255, 0, 128, 0.15);
+    }
+    100% {
+        transform: translateY(0) scale(1.02);
+        border-color: rgba(255, 0, 128, 0.75);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45), 0 0 25px rgba(255, 0, 128, 0.45), inset 0 0 8px rgba(255, 0, 128, 0.15);
+    }
+}
+
+/* なでなでされて嬉しそうに身悶えるピョコピョコダンス */
+.haruka-nade-nade {
+    animation: nade-nade-dance 1.5s cubic-bezier(0.25, 1, 0.5, 1) both;
+}
+
+@keyframes nade-nade-dance {
+    0%, 100% { transform: scale(1) translateY(0) rotate(0deg); }
+    15% { transform: scale(1.12, 0.88) translateY(2px) rotate(-2deg); }
+    30% { transform: scale(0.93, 1.1) translateY(-14px) rotate(3deg); }
+    45% { transform: scale(1.06, 0.94) translateY(-1px) rotate(-1deg); }
+    60% { transform: scale(0.97, 1.03) translateY(-4px) rotate(1deg); }
+    75% { transform: scale(1.02, 0.98) translateY(-1px) rotate(0deg); }
+}
+
+/* ホバー時に優しく揺れるスウィングアニメーション */
+.haruka-avatar-wrapper:hover .haruka-image {
+    animation: haruka-gently-pet 1.8s ease-in-out infinite alternate;
+}
+
+/* クイズモード（左右反転）時も考慮したホバーなでななで */
+.haruka-mascot-container.quiz .haruka-avatar-wrapper:hover .haruka-image {
+    animation: haruka-gently-pet-flipped 1.8s ease-in-out infinite alternate;
+}
+
+@keyframes haruka-gently-pet {
+    0% { transform: scale(1.08) translateY(-5px) rotate(-1.5deg); }
+    100% { transform: scale(1.08) translateY(-5px) rotate(1.5deg); }
+}
+
+@keyframes haruka-gently-pet-flipped {
+    0% { transform: scaleX(-1) scale(1.08) translateY(-5px) rotate(-1.5deg); }
+    100% { transform: scaleX(-1) scale(1.08) translateY(-5px) rotate(1.5deg); }
+}
+
+/* 吹き出し文字のピョコピョコ弾むタイピングバウンド */
+.haruka-char {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(6px) scale(0.85);
+    transition: opacity 0.2s, transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.haruka-char.visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    animation: char-pop 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.35) both;
+}
+
+@keyframes char-pop {
+    0% {
+        opacity: 0;
+        transform: translateY(8px) scale(0.6);
+    }
+    50% {
+        transform: translateY(-4px) scale(1.15); /* ピョコッと上に弾む */
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Task 79: CSS Visual Sound Equalizer Waves */
+.haruka-equalizer {
+    display: flex;
+    align-items: flex-end;
+    gap: 2px;
+    width: 24px;
+    height: 14px;
+}
+.equalizer-bar {
+    width: 3px;
+    height: 100%;
+    background-color: #ff0080;
+    border-radius: 1px;
+    animation: bounceEqualizer 1s ease infinite alternate;
+    box-shadow: 0 0 5px #ff0080;
+}
+.equalizer-bar:nth-child(1) { animation-delay: 0.1s; height: 30%; }
+.equalizer-bar:nth-child(2) { animation-delay: 0.3s; height: 60%; }
+.equalizer-bar:nth-child(3) { animation-delay: 0.5s; height: 90%; }
+.equalizer-bar:nth-child(4) { animation-delay: 0.2s; height: 40%; }
+
+@keyframes bounceEqualizer {
+    0% { transform: scaleY(0.3); }
+    100% { transform: scaleY(1.0); }
+}
+
+/* Task 78 & 76: Certificate styling */
+.haruka-vow-card {
+    background: #0f172a;
+    border: 3px double #ffd700;
+    box-shadow: 0 0 25px rgba(255,215,0,0.25), inset 0 0 15px rgba(255,215,0,0.1);
+    border-radius: 16px;
+    padding: 30px;
+    color: #f8fafc;
+    font-family: 'Outfit', 'Inter', sans-serif;
+    position: relative;
+    max-width: 500px;
+    margin: 20px auto;
+}
+.haruka-stamp {
+    position: absolute;
+    bottom: 20px;
+    right: 30px;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 3px solid rgba(231,76,60,0.7);
+    color: rgba(231,76,60,0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 0.8rem;
+    transform: rotate(-15deg);
+    pointer-events: none;
+    text-transform: uppercase;
+}
+
+@media print {
+    .print-only-vow {
+        display: block !important;
+        width: 100% !important;
+        border: 4px double #000 !important;
+        color: #000 !important;
+        background: #fff !important;
+        padding: 40px !important;
+    }
+}
+

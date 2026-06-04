@@ -1,0 +1,156 @@
+/* Haruka Present Modal Premium Stylesheet */
+
+.haruka-present-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 10000;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: rgba(10, 10, 15, 0.8);
+    backdrop-filter: blur(16px);
+    font-family: 'Outfit', 'Inter', sans-serif;
+    padding: 40px 20px;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.haruka-present-card {
+    position: relative;
+    width: 90%;
+    max-width: 500px;
+    background: rgba(15, 15, 25, 0.85);
+    border: 2px solid rgba(255, 0, 127, 0.4);
+    box-shadow: 0 10px 40px rgba(255, 0, 127, 0.25), inset 0 0 20px rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border-radius: 24px;
+    padding: 30px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    animation: modal-pop 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    margin: 0 auto;
+}
+
+@keyframes modal-pop {
+    0% { transform: scale(0.85); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.haruka-present-header h2 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #ff007f;
+    text-shadow: 0 0 12px rgba(255, 0, 127, 0.6);
+    margin: 0;
+    text-align: center;
+    letter-spacing: 0.05rem;
+}
+
+.haruka-present-body {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.haruka-present-visual {
+    position: relative;
+    width: 160px;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.haruka-present-mascot {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 0 8px rgba(255, 0, 127, 0.3));
+}
+
+.present-box-bounce {
+    position: absolute;
+    bottom: -10px;
+    font-size: 3.5rem;
+    filter: drop-shadow(0 0 10px rgba(0, 229, 255, 0.5));
+    animation: bounce-gift 1.2s infinite ease-in-out;
+}
+
+@keyframes bounce-gift {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-15px) scale(1.05); }
+}
+
+.haruka-present-speech {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 16px 20px;
+    box-sizing: border-box;
+}
+
+.haruka-present-speech p {
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.6;
+    color: #e2e2f0;
+    margin: 0;
+    min-height: 48px;
+}
+
+.present-typing-cursor {
+    color: #ff007f;
+    font-weight: bold;
+    animation: cursor-blink 0.6s infinite alternate;
+}
+
+.haruka-present-reward-badge {
+    background: rgba(0, 229, 255, 0.1);
+    border: 2px dashed rgba(0, 229, 255, 0.5);
+    border-radius: 50px;
+    padding: 10px 24px;
+    box-shadow: 0 0 15px rgba(0, 229, 255, 0.2);
+}
+
+.reward-glow {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #00e5ff;
+    text-shadow: 0 0 8px rgba(0, 229, 255, 0.5);
+}
+
+.haruka-present-footer {
+    width: 100%;
+}
+
+.haruka-present-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #ff007f 0%, #8a2be2 100%);
+    border: none;
+    border-radius: 50px;
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 800;
+    padding: 14px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 0, 127, 0.4);
+    transition: all 0.3s ease;
+}
+
+.haruka-present-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 0, 127, 0.6), 0 0 15px #00e5ff;
+}
+
+.haruka-present-btn:active {
+    transform: translateY(0);
+}

@@ -1,0 +1,116 @@
+require('dotenv').config();
+const fs = require('fs');
+const path = require('path');
+const ffmpeg = require('fluent-ffmpeg');
+const ffmpegPath = require('ffmpeg-static');
+const ffprobePath = require('ffprobe-static').path;
+
+ffmpeg.setFfmpegPath(ffmpegPath);
+ffmpeg.setFfprobePath(ffprobePath);
+
+const AUDIO_DIR = path.join(__dirname, 'frontend', 'public', 'assets', 'audio');
+const TEMP_DIR = path.join(__dirname, 'frontend', 'public', 'assets', 'audio', 'temp_point');
+
+async function generatePointAudio() {
+  if (!fs.existsSync(AUDIO_DIR)) fs.mkdirSync(AUDIO_DIR, { recursive: true });
+  if (!fs.existsSync(TEMP_DIR)) fs.mkdirSync(TEMP_DIR, { recursive: true });
+
+  const apiKey = process.env.GOOGLE_API_KEY;
+  const url = `https://texttospeech.googleapis.com/v1/text:synthesize?key=${apiKey}`;
+
+  // 🎙️ 配役リスト (based on prompt keys: narrator, female, male)
+  const voiceMap = {
+    'narrator': 'ja-JP-Neural2-B',
+    'female': 'ja-JP-Chirp3-HD-Aoede',
+    'male': 'ja-JP-Chirp3-HD-Puck'
+  };
+
+  const jsonPath = path.join(__dirname, 'frontend', 'src', 'data', 'n5_listening_point.json');
+  const questions = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+
+  console.log(`🤖 全 ${questions.length} 問のAudio生成を開始します...`);
+
+  for (const q of questions) {
+    console.log(`\n▶️ 【${q.id}】の生成を開始します...`);
+    const filename = `${q.id}.mp3`;
+    const outputPath = path.join(AUDIO_DIR, filename);
+
+    if (fs.existsSync(outputPath)) {
+      console.log(`⏩ ${filename} は既に存在するためスキップします。`);
+      continue;
+    }
+
+    const ttsScript = [];
+    
+    // In our new JSON, the narrator lines are already included in "script"
+    for (const line of q.script) {
+      if (line.speaker === 'narrator') {
+          // Add 1s break before and after narrator statements for clarity
+          ttsScript.push({
+            speaker: line.speaker,
+            text: `<speak><break time="1s"/>${line.text}<break time="1s"/></speak>`,
+            rate: 0.8
+          });
+      } else {
+          ttsScript.push({
+            speaker: line.speaker,
+            text: line.text,
+            rate: 0.9
+          });
+      }
+    }
+
+    let tempFiles = [];
+    try {
+      for (let i = 0; i < ttsScript.length; i++) {
+        const line = ttsScript[i];
+        console.log(`  🎙️ 録音中 (${i+1}/${ttsScript.length}): ${line.speaker} 役`);
+
+        const requestBody = {
+          input: line.text.includes('<speak>') ? { ssml: line.text } : { text: line.text },
+          voice: { languageCode: 'ja-JP', name: voiceMap[line.speaker] },
+          audioConfig: { audioEncoding: 'MP3', speakingRate: line.rate },
+        };
+
+        const response = await fetch(url, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(requestBody)
+        });
+
+        if (!response.ok) throw new Error(`APIエラー: ${response.status} ${response.statusText}`);
+
+        const data = await response.json();
+        const tempPath = path.join(TEMP_DIR, `temp_${q.id}_${i}.mp3`);
+        fs.writeFileSync(tempPath, Buffer.from(data.audioContent, 'base64'));
+        tempFiles.push(tempPath);
+      }
+
+      console.log(`  ✂️ ${q.id} の音声を結合中...`);
+      await new Promise((resolve, reject) => {
+        if (tempFiles.length === 0) {
+            console.log("no temp files to merge.");
+            return resolve();
+        }
+        const command = ffmpeg();
+        tempFiles.forEach(file => command.input(file));
+        command
+          .on('error', (err) => reject(err))
+          .on('end', () => {
+            tempFiles.forEach(file => fs.unlinkSync(file));
+            resolve();
+          })
+          .mergeToFile(outputPath, TEMP_DIR);
+      });
+      console.log(`  ✅ ${filename} の保存が完了しました！`);
+
+    } catch (error) {
+      console.error(`❌ ${q.id} の生成中にエラー:`, error.message);
+    }
+  }
+
+  if (fs.existsSync(TEMP_DIR)) fs.rmdirSync(TEMP_DIR);
+  console.log('\n🎉 すべての音声の量産が完了しました！！');
+}
+
+generatePointAudio();

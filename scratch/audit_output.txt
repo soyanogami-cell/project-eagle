@@ -1,0 +1,343 @@
+🔍 [N5 Question Audit] Starting comprehensive N5 quality audit...
+
+📂 Auditing file: mock1_vocab.js ...
+  📋 Loaded 35 questions.
+
+📂 Auditing file: mock1_grammar_reading.js ...
+  📋 Loaded 32 questions.
+
+📂 Auditing file: mock1_listening.js ...
+  📋 Loaded 24 questions.
+
+📂 Auditing file: questions_jlpt_n5.js ...
+  📋 Loaded 80 questions.
+
+📂 Auditing file: questions_n5_adjectives_others.js ...
+  📋 Loaded 77 questions.
+
+📂 Auditing file: questions_n5_conjugations.js ...
+  📋 Loaded 100 questions.
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 30 (ID: n5_conj_31): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 31 (ID: n5_conj_32): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 32 (ID: n5_conj_33): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 33 (ID: n5_conj_34): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 34 (ID: n5_conj_35): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 35 (ID: n5_conj_36): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 36 (ID: n5_conj_37): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 37 (ID: n5_conj_38): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 38 (ID: n5_conj_39): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 39 (ID: n5_conj_40): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 40 (ID: n5_conj_41): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 41 (ID: n5_conj_42): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 42 (ID: n5_conj_43): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 43 (ID: n5_conj_44): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 44 (ID: n5_conj_45): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 45 (ID: n5_conj_46): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 46 (ID: n5_conj_47): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 47 (ID: n5_conj_48): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 48 (ID: n5_conj_49): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 49 (ID: n5_conj_50): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 50 (ID: n5_conj_51): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 51 (ID: n5_conj_52): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 52 (ID: n5_conj_53): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 53 (ID: n5_conj_54): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 54 (ID: n5_conj_55): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 55 (ID: n5_conj_56): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 56 (ID: n5_conj_57): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 57 (ID: n5_conj_58): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 58 (ID: n5_conj_59): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 59 (ID: n5_conj_60): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 60 (ID: n5_conj_61): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 61 (ID: n5_conj_62): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 62 (ID: n5_conj_63): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 63 (ID: n5_conj_64): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 64 (ID: n5_conj_65): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 65 (ID: n5_conj_66): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 66 (ID: n5_conj_67): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 67 (ID: n5_conj_68): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 68 (ID: n5_conj_69): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 69 (ID: n5_conj_70): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 70 (ID: n5_conj_71): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 71 (ID: n5_conj_72): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 72 (ID: n5_conj_73): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 73 (ID: n5_conj_74): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 74 (ID: n5_conj_75): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 75 (ID: n5_conj_76): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 76 (ID: n5_conj_77): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 77 (ID: n5_conj_78): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 78 (ID: n5_conj_79): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 79 (ID: n5_conj_80): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 80 (ID: n5_conj_81): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 81 (ID: n5_conj_82): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 82 (ID: n5_conj_83): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 83 (ID: n5_conj_84): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 84 (ID: n5_conj_85): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 85 (ID: n5_conj_86): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 86 (ID: n5_conj_87): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 87 (ID: n5_conj_88): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 88 (ID: n5_conj_89): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 89 (ID: n5_conj_90): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 90 (ID: n5_conj_91): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 91 (ID: n5_conj_92): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 92 (ID: n5_conj_93): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 93 (ID: n5_conj_94): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 94 (ID: n5_conj_95): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 95 (ID: n5_conj_96): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 96 (ID: n5_conj_97): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 97 (ID: n5_conj_98): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 98 (ID: n5_conj_99): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_conjugations.js] Index 99 (ID: n5_conj_100): Missing 'explanation'
+
+📂 Auditing file: questions_n5_counters.js ...
+  📋 Loaded 978 questions.
+  ❌ [ERROR] [questions_n5_counters.js] Index 33 (ID: cnt_nin_7): Correct answer is also in 'wrong_answers'
+  ❌ [ERROR] [questions_n5_counters.js] Index 35 (ID: cnt_nin_9): Correct answer is also in 'wrong_answers'
+  ❌ [ERROR] [questions_n5_counters.js] Index 436 (ID: cnt_fun_7): Correct answer is also in 'wrong_answers'
+  ❌ [ERROR] [questions_n5_counters.js] Index 496 (ID: cnt_ji_7): Correct answer is also in 'wrong_answers'
+  ❌ [ERROR] [questions_n5_counters.js] Index 520 (ID: cnt_jikan_7): Correct answer is also in 'wrong_answers'
+  ❌ [ERROR] [questions_n5_counters.js] Index 610 (ID: cnt_nen_7): Correct answer is also in 'wrong_answers'
+  ❌ [ERROR] [questions_n5_counters.js] Index 612 (ID: cnt_nen_9): Correct answer is also in 'wrong_answers'
+  ❌ [ERROR] [questions_n5_counters.js] Index 664 (ID: cnt_peji_1): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 665 (ID: cnt_peji_2): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 666 (ID: cnt_peji_3): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 667 (ID: cnt_peji_4): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 668 (ID: cnt_peji_5): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 669 (ID: cnt_peji_6): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 670 (ID: cnt_peji_7): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 671 (ID: cnt_peji_8): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 672 (ID: cnt_peji_9): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 673 (ID: cnt_peji_10): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 674 (ID: cnt_peji_11): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 675 (ID: cnt_peji_12): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 676 (ID: cnt_peji_13): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 677 (ID: cnt_peji_14): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 678 (ID: cnt_peji_15): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 679 (ID: cnt_peji_16): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 680 (ID: cnt_peji_17): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 681 (ID: cnt_peji_18): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 682 (ID: cnt_peji_19): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 683 (ID: cnt_peji_20): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 684 (ID: cnt_peji_21): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 685 (ID: cnt_peji_22): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 686 (ID: cnt_peji_23): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 687 (ID: cnt_peji_24): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 688 (ID: cnt_peji_25): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 689 (ID: cnt_peji_26): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 690 (ID: cnt_peji_27): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 691 (ID: cnt_peji_28): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 692 (ID: cnt_peji_29): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 693 (ID: cnt_peji_30): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 694 (ID: cnt_do_1): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 695 (ID: cnt_do_2): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 696 (ID: cnt_do_3): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 697 (ID: cnt_do_4): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 698 (ID: cnt_do_5): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 699 (ID: cnt_do_6): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 700 (ID: cnt_do_7): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 701 (ID: cnt_do_8): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 702 (ID: cnt_do_9): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 703 (ID: cnt_do_10): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 704 (ID: cnt_do_11): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 705 (ID: cnt_do_12): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 706 (ID: cnt_do_13): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 707 (ID: cnt_do_14): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 708 (ID: cnt_do_15): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 709 (ID: cnt_do_16): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 710 (ID: cnt_do_17): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 711 (ID: cnt_do_18): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 712 (ID: cnt_do_19): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 713 (ID: cnt_do_20): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 714 (ID: cnt_do_21): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 715 (ID: cnt_do_22): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 716 (ID: cnt_do_23): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 717 (ID: cnt_do_24): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 718 (ID: cnt_do_25): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 719 (ID: cnt_do_26): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 720 (ID: cnt_do_27): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 721 (ID: cnt_do_28): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 722 (ID: cnt_do_29): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 723 (ID: cnt_do_30): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 724 (ID: cnt_banme_1): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 725 (ID: cnt_banme_2): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 726 (ID: cnt_banme_3): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 727 (ID: cnt_banme_4): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 728 (ID: cnt_banme_5): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 729 (ID: cnt_banme_6): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 730 (ID: cnt_banme_7): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 731 (ID: cnt_banme_8): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 732 (ID: cnt_banme_9): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 733 (ID: cnt_banme_10): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 734 (ID: cnt_banme_11): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 735 (ID: cnt_banme_12): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 736 (ID: cnt_banme_13): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 737 (ID: cnt_banme_14): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 738 (ID: cnt_banme_15): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 739 (ID: cnt_banme_16): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 740 (ID: cnt_banme_17): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 741 (ID: cnt_banme_18): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 742 (ID: cnt_banme_19): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 743 (ID: cnt_banme_20): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 744 (ID: cnt_kiro_1): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 745 (ID: cnt_kiro_2): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 746 (ID: cnt_kiro_3): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 747 (ID: cnt_kiro_4): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 748 (ID: cnt_kiro_5): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 749 (ID: cnt_kiro_6): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 750 (ID: cnt_kiro_7): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 751 (ID: cnt_kiro_8): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 752 (ID: cnt_kiro_9): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 753 (ID: cnt_kiro_10): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 754 (ID: cnt_kiro_11): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 755 (ID: cnt_kiro_12): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 756 (ID: cnt_kiro_13): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 757 (ID: cnt_kiro_14): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 758 (ID: cnt_kiro_15): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 759 (ID: cnt_kiro_16): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 760 (ID: cnt_kiro_17): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 761 (ID: cnt_kiro_18): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 762 (ID: cnt_kiro_19): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 763 (ID: cnt_kiro_20): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 764 (ID: cnt_kiro_21): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 765 (ID: cnt_kiro_22): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 766 (ID: cnt_kiro_23): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 767 (ID: cnt_kiro_24): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 768 (ID: cnt_kiro_25): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 769 (ID: cnt_kiro_26): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 770 (ID: cnt_kiro_27): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 771 (ID: cnt_kiro_28): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 772 (ID: cnt_kiro_29): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 773 (ID: cnt_kiro_30): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 774 (ID: cnt_metoru_1): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 775 (ID: cnt_metoru_2): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 776 (ID: cnt_metoru_3): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 777 (ID: cnt_metoru_4): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 778 (ID: cnt_metoru_5): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 779 (ID: cnt_metoru_6): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 780 (ID: cnt_metoru_7): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 781 (ID: cnt_metoru_8): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 782 (ID: cnt_metoru_9): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 783 (ID: cnt_metoru_10): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 784 (ID: cnt_metoru_11): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 785 (ID: cnt_metoru_12): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 786 (ID: cnt_metoru_13): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 787 (ID: cnt_metoru_14): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 788 (ID: cnt_metoru_15): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 789 (ID: cnt_metoru_16): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 790 (ID: cnt_metoru_17): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 791 (ID: cnt_metoru_18): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 792 (ID: cnt_metoru_19): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 793 (ID: cnt_metoru_20): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 794 (ID: cnt_metoru_21): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 795 (ID: cnt_metoru_22): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 796 (ID: cnt_metoru_23): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 797 (ID: cnt_metoru_24): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 798 (ID: cnt_metoru_25): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 799 (ID: cnt_metoru_26): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 800 (ID: cnt_metoru_27): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 801 (ID: cnt_metoru_28): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 802 (ID: cnt_metoru_29): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 803 (ID: cnt_metoru_30): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 804 (ID: cnt_senchi_1): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 805 (ID: cnt_senchi_2): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 806 (ID: cnt_senchi_3): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 807 (ID: cnt_senchi_4): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 808 (ID: cnt_senchi_5): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 809 (ID: cnt_senchi_6): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 810 (ID: cnt_senchi_7): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 811 (ID: cnt_senchi_8): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 812 (ID: cnt_senchi_9): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 813 (ID: cnt_senchi_10): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 814 (ID: cnt_senchi_11): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 815 (ID: cnt_senchi_12): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 816 (ID: cnt_senchi_13): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 817 (ID: cnt_senchi_14): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 818 (ID: cnt_senchi_15): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 819 (ID: cnt_senchi_16): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 820 (ID: cnt_senchi_17): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 821 (ID: cnt_senchi_18): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 822 (ID: cnt_senchi_19): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 823 (ID: cnt_senchi_20): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 824 (ID: cnt_senchi_21): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 825 (ID: cnt_senchi_22): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 826 (ID: cnt_senchi_23): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 827 (ID: cnt_senchi_24): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 828 (ID: cnt_senchi_25): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 829 (ID: cnt_senchi_26): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 830 (ID: cnt_senchi_27): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 831 (ID: cnt_senchi_28): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 832 (ID: cnt_senchi_29): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_counters.js] Index 833 (ID: cnt_senchi_30): Missing 'explanation'
+
+📂 Auditing file: questions_n5_greetings.js ...
+  📋 Loaded 50 questions.
+  ❌ [ERROR] [questions_n5_greetings.js] Index 30 (ID: n5_g_31): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 31 (ID: n5_g_32): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 32 (ID: n5_g_33): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 33 (ID: n5_g_34): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 34 (ID: n5_g_35): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 35 (ID: n5_g_36): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 36 (ID: n5_g_37): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 37 (ID: n5_g_38): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 38 (ID: n5_g_39): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 39 (ID: n5_g_40): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 40 (ID: n5_g_41): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 41 (ID: n5_g_42): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 42 (ID: n5_g_43): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 43 (ID: n5_g_44): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 44 (ID: n5_g_45): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 45 (ID: n5_g_46): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 46 (ID: n5_g_47): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 47 (ID: n5_g_48): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 48 (ID: n5_g_49): Missing 'explanation'
+  ❌ [ERROR] [questions_n5_greetings.js] Index 49 (ID: n5_g_50): Missing 'explanation'
+
+📂 Auditing file: questions_n5_kanji.js ...
+  📋 Loaded 109 questions.
+
+📂 Auditing file: questions_n5_listening_pics.js ...
+❌ Failed to parse file questions_n5_listening_pics.js: Module "file:///Users/soyanogamimackbookairm5/Desktop/project-eagle%20(%E3%83%A1%E3%82%A4%E3%83%B3)/frontend/src/data/n5_listening_pics.json" needs an import attribute of "type: json"
+
+📂 Auditing file: questions_n5_master_final.js ...
+  📋 Loaded 90 questions.
+
+📂 Auditing file: questions_n5_nouns.js ...
+  📋 Loaded 126 questions.
+
+📂 Auditing file: questions_n5_particles.js ...
+  📋 Loaded 100 questions.
+
+📂 Auditing file: questions_n5_reading.js ...
+  📋 Loaded 53 questions.
+
+📂 Auditing file: questions_n5_speaking.js ...
+  📋 Loaded 50 questions.
+
+📂 Auditing file: questions_n5_syntax.js ...
+  📋 Loaded 100 questions.
+  ❌ [ERROR] [questions_n5_syntax.js] Index 9 (ID: syn_10): Correct answer 'わたしの,あたらしい,ほん,を' is not in choices list [わたしの, あたらしい, ほん, を]
+  ❌ [ERROR] [questions_n5_syntax.js] Index 19 (ID: syn_20): Correct answer 'えいが,の,はなし,は' is not in choices list [えいが, の, はなし, は]
+  ❌ [ERROR] [questions_n5_syntax.js] Index 21 (ID: syn_22): Correct answer 'えんぴつ,が,３ぽん,あります' is not in choices list [えんぴつ, が, ３ぽん, あります]
+  ❌ [ERROR] [questions_n5_syntax.js] Index 23 (ID: syn_24): Correct answer 'まいにち,あさの,７じ,に' is not in choices list [まいにち, あさの, ７じ, に]
+  ❌ [ERROR] [questions_n5_syntax.js] Index 25 (ID: syn_26): Correct answer 'おもしろい,ちち,と,そして' is not in choices list [おもしろい, ちち, と, そして]
+  ❌ [ERROR] [questions_n5_syntax.js] Index 28 (ID: syn_29): Correct answer 'ちょうど,１５ふん,かかり,ます' is not in choices list [ちょうど, １５ふん, かかり, ます]
+  ❌ [ERROR] [questions_n5_syntax.js] Index 40 (ID: syn_41): Correct answer 'あたたかい,あの,スープ,を' is not in choices list [あたたかい, あの, スープ, を]
+  ❌ [ERROR] [questions_n5_syntax.js] Index 44 (ID: syn_45): Correct answer 'その,おもしろい,えいが,を み' is not in choices list [その, おもしろい, えいが, を み]
+  ❌ [ERROR] [questions_n5_syntax.js] Index 47 (ID: syn_48): Correct answer 'くるま,に,のって,うみへ' is not in choices list [くるま, に, のって, うみへ]
+  ❌ [ERROR] [questions_n5_syntax.js] Index 54 (ID: syn_55): Correct answer 'あつい,なつ,が,いちばん' is not in choices list [あつい, なつ, が, いちばん]
+  ❌ [ERROR] [questions_n5_syntax.js] Index 55 (ID: syn_56): Correct answer 'あかい,りんご,を,３こ' is not in choices list [あかい, りんご, を, ３こ]
+  ❌ [ERROR] [questions_n5_syntax.js] Index 77 (ID: syn_78): Correct answer 'あたたかい,ふゆ,の,コートを' is not in choices list [あたたかい, ふゆ, の, コートを]
+  ❌ [ERROR] [questions_n5_syntax.js] Index 78 (ID: syn_79): Correct answer 'あたらしい,わたし,の,しごとを' is not in choices list [あたらしい, わたし, の, しごとを]
+  ❌ [ERROR] [questions_n5_syntax.js] Index 87 (ID: syn_88): Correct answer 'あの,ふるい,ぎんこう,が' is not in choices list [あの, ふるい, ぎんこう, が]
+  ❌ [ERROR] [questions_n5_syntax.js] Index 92 (ID: syn_93): Correct answer 'あたらしい,あおい,シャツ,を' is not in choices list [あたらしい, あおい, シャツ, を]
+  ❌ [ERROR] [questions_n5_syntax.js] Index 93 (ID: syn_94): Correct answer 'いつもの,あの,テレビ,を' is not in choices list [いつもの, あの, テレビ, を]
+
+📂 Auditing file: questions_n5_verbs.js ...
+  📋 Loaded 83 questions.
+
+==================================================
+🎉 [N5 Question Audit] Quality check completed.
+📋 Total Questions Checked: 2087
+❌ Total Errors (悪問): 284
+⚠️ Total Warnings (要確認): 0
+==================================================
+🔥 CRITICAL: Found defective questions (悪問) in the N5 course!

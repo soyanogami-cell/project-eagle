@@ -1,0 +1,3371 @@
+{
+  "summary": {
+    "totalFilesScanned": 155,
+    "totalFailedToLoad": 0,
+    "totalQuestionsChecked": 8692,
+    "totalErrors": 0,
+    "totalWarnings": 480
+  },
+  "issues": [
+    {
+      "file": "courses/eiken_3/mock1_grammar_reading.js",
+      "qIndex": 10,
+      "id": "eiken3_syntax_u1_9",
+      "type": "WARNING",
+      "message": "choices内に重複する選択肢が存在します: [\"to\"]"
+    },
+    {
+      "file": "courses/eiken_3/mock1_grammar_reading.js",
+      "qIndex": 34,
+      "id": "eiken3_syntax_u4_3",
+      "type": "WARNING",
+      "message": "choices内に重複する選択肢が存在します: [\"as\"]"
+    },
+    {
+      "file": "courses/eiken_3/mock1_listening.js",
+      "qIndex": 1,
+      "id": "eiken3_listening_p1_0",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/eiken_3/mock1_listening.js",
+      "qIndex": 2,
+      "id": "eiken3_listening_p1_1",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/eiken_3/mock1_listening.js",
+      "qIndex": 3,
+      "id": "eiken3_listening_p1_2",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/eiken_3/mock1_listening.js",
+      "qIndex": 4,
+      "id": "eiken3_listening_p1_3",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/eiken_3/mock1_listening.js",
+      "qIndex": 5,
+      "id": "eiken3_listening_p1_4",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/eiken_5/mock1_listening.js",
+      "qIndex": 1,
+      "id": "eiken5_mock1_l_01",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/eiken_5/mock1_listening.js",
+      "qIndex": 2,
+      "id": "eiken5_mock1_l_02",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/eiken_5/mock1_listening.js",
+      "qIndex": 3,
+      "id": "eiken5_mock1_l_03",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 1,
+      "id": "n4_mock1_l_01",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 2,
+      "id": "n4_mock1_l_02",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 3,
+      "id": "n4_mock1_l_03",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 4,
+      "id": "n4_mock1_l_04",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 5,
+      "id": "n4_mock1_l_05",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 6,
+      "id": "n4_mock1_l_06",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 7,
+      "id": "n4_mock1_l_07",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 8,
+      "id": "n4_mock1_l_08",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 9,
+      "id": "n4_mock1_l_09",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 10,
+      "id": "n4_mock1_l_10",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 11,
+      "id": "n4_mock1_l_11",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 12,
+      "id": "n4_mock1_l_12",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 13,
+      "id": "n4_mock1_l_13",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 14,
+      "id": "n4_mock1_l_14",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 15,
+      "id": "n4_mock1_l_15",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 16,
+      "id": "n4_mock1_l_16",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 17,
+      "id": "n4_mock1_l_17",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 18,
+      "id": "n4_mock1_l_18",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 19,
+      "id": "n4_mock1_l_19",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 20,
+      "id": "n4_mock1_l_20",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 21,
+      "id": "n4_mock1_l_21",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 22,
+      "id": "n4_mock1_l_22",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 23,
+      "id": "n4_mock1_l_23",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 24,
+      "id": "n4_mock1_l_24",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 25,
+      "id": "n4_mock1_l_25",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 26,
+      "id": "n4_mock1_l_26",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 27,
+      "id": "n4_mock1_l_27",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/jlpt_n4/mock1_listening.js",
+      "qIndex": 28,
+      "id": "n4_mock1_l_28",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 1,
+      "id": "toeic_500_p7_001",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 2,
+      "id": "toeic_500_p7_002",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 3,
+      "id": "toeic_500_p7_003",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 4,
+      "id": "toeic_500_p7_004",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 5,
+      "id": "toeic_500_p7_005",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 1,
+      "id": "toeic_500_p6_001",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 2,
+      "id": "toeic_500_p6_002",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 3,
+      "id": "toeic_500_p6_003",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 4,
+      "id": "toeic_500_p6_004",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 5,
+      "id": "toeic_500_p6_005",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 6,
+      "id": "toeic_500_p6_006",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 7,
+      "id": "toeic_500_p6_007",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 8,
+      "id": "toeic_500_p6_008",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 9,
+      "id": "toeic_500_p6_009",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 10,
+      "id": "toeic_500_p6_010",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 11,
+      "id": "toeic_500_p6_011",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 12,
+      "id": "toeic_500_p6_012",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 13,
+      "id": "toeic_500_p6_013",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 14,
+      "id": "toeic_500_p6_014",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 15,
+      "id": "toeic_500_p6_015",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_500.js",
+      "qIndex": 16,
+      "id": "toeic_500_p6_016",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600.js",
+      "qIndex": 1,
+      "id": "toeic_600_p6_1",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600.js",
+      "qIndex": 1,
+      "id": "toeic_600_p7_1",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p6.js",
+      "qIndex": 1,
+      "id": "toeic_600_p6_001",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p6.js",
+      "qIndex": 2,
+      "id": "toeic_600_p6_002",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p6.js",
+      "qIndex": 3,
+      "id": "toeic_600_p6_003",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p6.js",
+      "qIndex": 4,
+      "id": "toeic_600_p6_004",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p6.js",
+      "qIndex": 5,
+      "id": "toeic_600_p6_005",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p6.js",
+      "qIndex": 6,
+      "id": "toeic_600_p6_006",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p6.js",
+      "qIndex": 7,
+      "id": "toeic_600_p6_007",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p6.js",
+      "qIndex": 8,
+      "id": "toeic_600_p6_008",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p6.js",
+      "qIndex": 9,
+      "id": "toeic_600_p6_009",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p6.js",
+      "qIndex": 10,
+      "id": "toeic_600_p6_010",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 1,
+      "id": "toeic_600_p7_001",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 2,
+      "id": "toeic_600_p7_002",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 3,
+      "id": "toeic_600_p7_003",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 4,
+      "id": "toeic_600_p7_004",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 5,
+      "id": "toeic_600_p7_005",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 6,
+      "id": "toeic_600_p7_006",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 7,
+      "id": "toeic_600_p7_007",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 8,
+      "id": "toeic_600_p7_008",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 9,
+      "id": "toeic_600_p7_009",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 10,
+      "id": "toeic_600_p7_010",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 11,
+      "id": "toeic_600_p7_011",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 12,
+      "id": "toeic_600_p7_012",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 13,
+      "id": "toeic_600_p7_013",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 14,
+      "id": "toeic_600_p7_014",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 15,
+      "id": "toeic_600_p7_015",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 16,
+      "id": "toeic_600_p7_016",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 17,
+      "id": "toeic_600_p7_017",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 18,
+      "id": "toeic_600_p7_018",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 19,
+      "id": "toeic_600_p7_019",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_600_p7.js",
+      "qIndex": 20,
+      "id": "toeic_600_p7_020",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700.js",
+      "qIndex": 1,
+      "id": "toeic_700_p6_1",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700.js",
+      "qIndex": 1,
+      "id": "toeic_700_p7_1",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p6.js",
+      "qIndex": 1,
+      "id": "toeic_700_p6_001",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p6.js",
+      "qIndex": 2,
+      "id": "toeic_700_p6_002",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p6.js",
+      "qIndex": 3,
+      "id": "toeic_700_p6_003",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p6.js",
+      "qIndex": 4,
+      "id": "toeic_700_p6_004",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p6.js",
+      "qIndex": 5,
+      "id": "toeic_700_p6_005",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p6.js",
+      "qIndex": 6,
+      "id": "toeic_700_p6_006",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p6.js",
+      "qIndex": 7,
+      "id": "toeic_700_p6_007",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p6.js",
+      "qIndex": 8,
+      "id": "toeic_700_p6_008",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p6.js",
+      "qIndex": 9,
+      "id": "toeic_700_p6_009",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p6.js",
+      "qIndex": 10,
+      "id": "toeic_700_p6_010",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p7.js",
+      "qIndex": 1,
+      "id": "toeic_700_p7_001",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p7.js",
+      "qIndex": 2,
+      "id": "toeic_700_p7_002",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p7.js",
+      "qIndex": 3,
+      "id": "toeic_700_p7_003",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p7.js",
+      "qIndex": 4,
+      "id": "toeic_700_p7_004",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p7.js",
+      "qIndex": 5,
+      "id": "toeic_700_p7_005",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p7.js",
+      "qIndex": 6,
+      "id": "toeic_700_p7_006",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p7.js",
+      "qIndex": 7,
+      "id": "toeic_700_p7_007",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p7.js",
+      "qIndex": 8,
+      "id": "toeic_700_p7_008",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p7.js",
+      "qIndex": 9,
+      "id": "toeic_700_p7_009",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p7.js",
+      "qIndex": 10,
+      "id": "toeic_700_p7_010",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p7.js",
+      "qIndex": 11,
+      "id": "toeic_700_p7_011",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p7.js",
+      "qIndex": 12,
+      "id": "toeic_700_p7_012",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p7.js",
+      "qIndex": 13,
+      "id": "toeic_700_p7_013",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p7.js",
+      "qIndex": 14,
+      "id": "toeic_700_p7_014",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_700_p7.js",
+      "qIndex": 15,
+      "id": "toeic_700_p7_015",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800.js",
+      "qIndex": 1,
+      "id": "toeic_800_p6_1",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800.js",
+      "qIndex": 1,
+      "id": "toeic_800_p7_1",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 1,
+      "id": "toeic_800_p5_001",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"corroborate\",\"corroborating\",\"corroborated\",\"corroboration\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 2,
+      "id": "toeic_800_p5_002",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"C\" が、選択肢配列 [\"proliferate\",\"proliferating\",\"proliferation\",\"proliferated\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 3,
+      "id": "toeic_800_p5_003",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"meticulous\",\"meticulously\",\"meticulousness\",\"meticule\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 4,
+      "id": "toeic_800_p5_004",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"comply\",\"compliant\",\"compliantly\",\"compliance\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 5,
+      "id": "toeic_800_p5_005",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"than\",\"when\",\"that\",\"as\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 6,
+      "id": "toeic_800_p5_006",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"Ameliorated\",\"Having ameliorated\",\"To ameliorate\",\"Amelioration\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 7,
+      "id": "toeic_800_p5_007",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"substantial\",\"substance\",\"substantially\",\"substantiate\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 8,
+      "id": "toeic_800_p5_008",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"Although\",\"Despite\",\"Whereas\",\"However\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 9,
+      "id": "toeic_800_p5_009",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"If it were not for\",\"Was it not for\",\"Had it not been for\",\"Without it had been\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 10,
+      "id": "toeic_800_p5_010",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"D\" が、選択肢配列 [\"will be working\",\"has been working\",\"will have been working\",\"will have worked\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 11,
+      "id": "toeic_800_p5_011",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"loses\",\"lost\",\"had lost\",\"would lose\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 12,
+      "id": "toeic_800_p5_012",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"had anticipated\",\"would have anticipated\",\"anticipated\",\"has anticipated\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 13,
+      "id": "toeic_800_p5_013",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"had collapsed\",\"collapses\",\"collapsed\",\"has collapsed\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 14,
+      "id": "toeic_800_p5_014",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"would allocate\",\"allocated\",\"allocates\",\"had allocated\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 15,
+      "id": "toeic_800_p5_015",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"will go\",\"goes\",\"went\",\"has gone\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 16,
+      "id": "toeic_800_p5_016",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"Corroborating\",\"To have corroborated\",\"Having corroborated\",\"Been corroborated\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 17,
+      "id": "toeic_800_p5_017",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"Although\",\"In spite\",\"Despite\",\"Whereas\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 18,
+      "id": "toeic_800_p5_018",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"Given\",\"Since\",\"Providing\",\"As\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 19,
+      "id": "toeic_800_p5_019",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"To hope\",\"Hopes\",\"Hoping\",\"As if\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 20,
+      "id": "toeic_800_p5_020",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"Because\",\"In light of\",\"Now that\",\"So that\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 21,
+      "id": "toeic_800_p5_021",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"Without\",\"Except\",\"Unless\",\"Despite\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 22,
+      "id": "toeic_800_p5_022",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"does\",\"it does\",\"has\",\"that\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 23,
+      "id": "toeic_800_p5_023",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"as\",\"as per\",\"like\",\"so\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 24,
+      "id": "toeic_800_p5_024",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"Even though\",\"Notwithstanding\",\"However\",\"Therefore\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 25,
+      "id": "toeic_800_p5_025",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"C\" が、選択肢配列 [\"ameliorate\",\"amelioration\",\"proliferate\",\"corroborating\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 26,
+      "id": "toeic_800_p5_026",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"circumvent\",\"convene\",\"consign\",\"condone\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 27,
+      "id": "toeic_800_p5_027",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"brink\",\"verge\",\"edge\",\"point\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 28,
+      "id": "toeic_800_p5_028",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"corroborate\",\"fabricate\",\"stipulate\",\"exonerate\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 29,
+      "id": "toeic_800_p5_029",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"Despite\",\"Although\",\"Nevertheless\",\"In spite\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 30,
+      "id": "toeic_800_p5_030",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"the new software does\",\"does the new software\",\"the new software\",\"is the new software\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 31,
+      "id": "toeic_800_p5_031",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"informed\",\"had informed\",\"would inform\",\"informs\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 32,
+      "id": "toeic_800_p5_032",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"mandatory\",\"obligatory\",\"incumbent\",\"requisite\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 33,
+      "id": "toeic_800_p5_033",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"that\",\"what\",\"which\",\"it\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 34,
+      "id": "toeic_800_p5_034",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"D\" が、選択肢配列 [\"Having\",\"To have\",\"Had\",\"After\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 35,
+      "id": "toeic_800_p5_035",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"whichever\",\"whatever\",\"however\",\"whenever\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 36,
+      "id": "toeic_800_p5_036",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"consider\",\"considering\",\"considered\",\"consideration\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 37,
+      "id": "toeic_800_p5_037",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"for\",\"with\",\"by\",\"on\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 38,
+      "id": "toeic_800_p5_038",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"Whatever\",\"Whenever\",\"Wherever\",\"However\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 39,
+      "id": "toeic_800_p5_039",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"C\" が、選択肢配列 [\"appeal\",\"appealing\",\"appealed\",\"to appeal\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 40,
+      "id": "toeic_800_p5_040",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"D\" が、選択肢配列 [\"who\",\"which\",\"whose\",\"of which\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 41,
+      "id": "toeic_800_p5_041",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"D\" が、選択肢配列 [\"we witnessed\",\"did we witness\",\"have we witnessed\",\"we have witnessed\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 42,
+      "id": "toeic_800_p5_042",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"C\" が、選択肢配列 [\"the new software did\",\"did the new software\",\"the new software\",\"was the new software\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 43,
+      "id": "toeic_800_p5_043",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"If\",\"Were\",\"Had\",\"Should\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 44,
+      "id": "toeic_800_p5_044",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"so\",\"either\",\"neither\",\"also\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 45,
+      "id": "toeic_800_p5_045",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"C\" が、選択肢配列 [\"which\",\"who\",\"whom\",\"whose\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 46,
+      "id": "toeic_800_p5_046",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"C\" が、選択肢配列 [\"Had\",\"If\",\"Should\",\"Were\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 47,
+      "id": "toeic_800_p5_047",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"D\" が、選択肢配列 [\"was\",\"has\",\"did\",\"had\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 48,
+      "id": "toeic_800_p5_048",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"C\" が、選択肢配列 [\"neither\",\"also\",\"too\",\"so\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 49,
+      "id": "toeic_800_p5_049",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"D\" が、選択肢配列 [\"Had\",\"Should\",\"Were\",\"If\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p5.js",
+      "qIndex": 50,
+      "id": "toeic_800_p5_050",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"D\" が、選択肢配列 [\"have\",\"do\",\"are\",\"should\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p6.js",
+      "qIndex": 1,
+      "id": "toeic_800_p6_001",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p6.js",
+      "qIndex": 2,
+      "id": "toeic_800_p6_002",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p6.js",
+      "qIndex": 3,
+      "id": "toeic_800_p6_003",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p6.js",
+      "qIndex": 4,
+      "id": "toeic_800_p6_004",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p6.js",
+      "qIndex": 5,
+      "id": "toeic_800_p6_005",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p6.js",
+      "qIndex": 6,
+      "id": "toeic_800_p6_006",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p6.js",
+      "qIndex": 7,
+      "id": "toeic_800_p6_007",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p6.js",
+      "qIndex": 8,
+      "id": "toeic_800_p6_008",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p6.js",
+      "qIndex": 9,
+      "id": "toeic_800_p6_009",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p6.js",
+      "qIndex": 10,
+      "id": "toeic_800_p6_010",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p7.js",
+      "qIndex": 1,
+      "id": "toeic_800_p7_001",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p7.js",
+      "qIndex": 2,
+      "id": "toeic_800_p7_002",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p7.js",
+      "qIndex": 3,
+      "id": "toeic_800_p7_003",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p7.js",
+      "qIndex": 4,
+      "id": "toeic_800_p7_004",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p7.js",
+      "qIndex": 5,
+      "id": "toeic_800_p7_005",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p7.js",
+      "qIndex": 6,
+      "id": "toeic_800_p7_006",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p7.js",
+      "qIndex": 7,
+      "id": "toeic_800_p7_007",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p7.js",
+      "qIndex": 8,
+      "id": "toeic_800_p7_008",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p7.js",
+      "qIndex": 9,
+      "id": "toeic_800_p7_009",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p7.js",
+      "qIndex": 10,
+      "id": "toeic_800_p7_010",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p7.js",
+      "qIndex": 11,
+      "id": "toeic_800_p7_011",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p7.js",
+      "qIndex": 12,
+      "id": "toeic_800_p7_012",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p7.js",
+      "qIndex": 13,
+      "id": "toeic_800_p7_013",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_800_p7.js",
+      "qIndex": 14,
+      "id": "toeic_800_p7_014",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900.js",
+      "qIndex": 1,
+      "id": "toeic_900_p6_1",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900.js",
+      "qIndex": 1,
+      "id": "toeic_900_p7_1",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 1,
+      "id": "toeic_900_p5_001",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"To promulgate\",\"Promulgating\",\"Having promulgated\",\"Being promulgated\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 2,
+      "id": "toeic_900_p5_002",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"art-of-the-state\",\"state-of-the-art\",\"state-art-of-the\",\"art-state-of\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 3,
+      "id": "toeic_900_p5_003",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"delineating\",\"delineate\",\"to delineate\",\"delineated\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 4,
+      "id": "toeic_900_p5_004",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"have\",\"to have\",\"having\",\"to having\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 5,
+      "id": "toeic_900_p5_005",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"C\" が、選択肢配列 [\"preclude\",\"precluding\",\"precluded\",\"to preclude\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 6,
+      "id": "toeic_900_p5_006",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"implementing\",\"implemented\",\"to implement\",\"implement\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 7,
+      "id": "toeic_900_p5_007",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"Juxtaposed\",\"Having juxtaposed\",\"By juxtaposing\",\"To be juxtaposed\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 8,
+      "id": "toeic_900_p5_008",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"uncommon\",\"common\",\"commonly\",\"uncommonly\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 9,
+      "id": "toeic_900_p5_009",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"would make\",\"will have made\",\"could have made\",\"had made\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 10,
+      "id": "toeic_900_p5_010",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"would have been\",\"would be\",\"will be\",\"was\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 11,
+      "id": "toeic_900_p5_011",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"If\",\"Should\",\"Had\",\"Were\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 12,
+      "id": "toeic_900_p5_012",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"depended\",\"would depend\",\"depends\",\"has depended\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 13,
+      "id": "toeic_900_p5_013",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"C\" が、選択肢配列 [\"finds\",\"had found\",\"would find\",\"has found\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 14,
+      "id": "toeic_900_p5_014",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"had been\",\"was\",\"were\",\"is\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 15,
+      "id": "toeic_900_p5_015",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"provided that\",\"unless\",\"whereas\",\"despite\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 16,
+      "id": "toeic_900_p5_016",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"the team was\",\"was the team\",\"the team had been\",\"had been the team\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 17,
+      "id": "toeic_900_p5_017",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"In spite of\",\"In light of\",\"By means of\",\"On account\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 18,
+      "id": "toeic_900_p5_018",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"Providing\",\"Given\",\"Excepting\",\"Barring\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 19,
+      "id": "toeic_900_p5_019",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"notwithstanding\",\"whereas\",\"given\",\"lest\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 20,
+      "id": "toeic_900_p5_020",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"than\",\"when\",\"then\",\"as\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 21,
+      "id": "toeic_900_p5_021",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"despite\",\"however\",\"albeit\",\"therefore\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 22,
+      "id": "toeic_900_p5_022",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"owing to\",\"rather than\",\"instead\",\"by reason\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 23,
+      "id": "toeic_900_p5_023",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"inasmuch as\",\"whereby\",\"so that\",\"for\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 24,
+      "id": "toeic_900_p5_024",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"by virtue of\",\"in defiance of\",\"apart from\",\"in place of\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 25,
+      "id": "toeic_900_p5_025",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"ameliorate\",\"exacerbate\",\"delineate\",\"circumvent\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 26,
+      "id": "toeic_900_p5_026",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"promulgate\",\"juxtapose\",\"circumvent\",\"substantiate\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 27,
+      "id": "toeic_900_p5_027",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"amalgamate\",\"segregate\",\"scrutinize\",\"juxtapose\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 28,
+      "id": "toeic_900_p5_028",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"obfuscate\",\"delineate\",\"repudiate\",\"placate\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 29,
+      "id": "toeic_900_p5_029",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"Had\",\"If\",\"Should\",\"Unless\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 30,
+      "id": "toeic_900_p5_030",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"uncertain\",\"impossible\",\"unlikely\",\"certain\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 31,
+      "id": "toeic_900_p5_031",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"exacerbate\",\"alleviate\",\"mitigate\",\"placate\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 32,
+      "id": "toeic_900_p5_032",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"D\" が、選択肢配列 [\"was\",\"has\",\"did\",\"does\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 33,
+      "id": "toeic_900_p5_033",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"repudiate\",\"substantiate\",\"fabricate\",\"embellish\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 34,
+      "id": "toeic_900_p5_034",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"the board understood\",\"did the board understand\",\"the board did understand\",\"understood the board\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 35,
+      "id": "toeic_900_p5_035",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"D\" が、選択肢配列 [\"the team did\",\"did the team\",\"was the team\",\"the team had\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 36,
+      "id": "toeic_900_p5_036",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"at\",\"for\",\"by\",\"from\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 37,
+      "id": "toeic_900_p5_037",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"C\" が、選択肢配列 [\"If\",\"Should\",\"Were\",\"Had\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 38,
+      "id": "toeic_900_p5_038",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"it\",\"which\",\"that\",\"as\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 39,
+      "id": "toeic_900_p5_039",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"whomever\",\"whoever\",\"anyone\",\"which\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 40,
+      "id": "toeic_900_p5_040",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"something\",\"anything\",\"nothing\",\"everything\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 41,
+      "id": "toeic_900_p5_041",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"as\",\"that\",\"which\",\"then\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 42,
+      "id": "toeic_900_p5_042",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"which\",\"where\",\"that\",\"what\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 43,
+      "id": "toeic_900_p5_043",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"promulgate\",\"promulgating\",\"promulgated\",\"promulgation\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 44,
+      "id": "toeic_900_p5_044",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"C\" が、選択肢配列 [\"ameliorate\",\"delineate\",\"obfuscate\",\"juxtapose\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 45,
+      "id": "toeic_900_p5_045",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"enforce\",\"ratify\",\"circumvent\",\"promulgate\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 46,
+      "id": "toeic_900_p5_046",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"B\" が、選択肢配列 [\"jeopardize\",\"jeopardizes\",\"jeopardized\",\"jeopardizing\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 47,
+      "id": "toeic_900_p5_047",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"C\" が、選択肢配列 [\"Juxtaposition\",\"To juxtapose\",\"Juxtaposed\",\"Juxtaposing\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 48,
+      "id": "toeic_900_p5_048",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"C\" が、選択肢配列 [\"was\",\"that\",\"the jury was\",\"did\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 49,
+      "id": "toeic_900_p5_049",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"C\" が、選択肢配列 [\"contingent upon\",\"contingency\",\"contingent\",\"contingently\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p5.js",
+      "qIndex": 50,
+      "id": "toeic_900_p5_050",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"A\" が、選択肢配列 [\"Although\",\"Despite\",\"Nevertheless\",\"However\"] の中に含まれていません。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p6.js",
+      "qIndex": 1,
+      "id": "toeic_900_p6_001",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p6.js",
+      "qIndex": 2,
+      "id": "toeic_900_p6_002",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p6.js",
+      "qIndex": 3,
+      "id": "toeic_900_p6_003",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p6.js",
+      "qIndex": 4,
+      "id": "toeic_900_p6_004",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p6.js",
+      "qIndex": 5,
+      "id": "toeic_900_p6_005",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p6.js",
+      "qIndex": 6,
+      "id": "toeic_900_p6_006",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p6.js",
+      "qIndex": 7,
+      "id": "toeic_900_p6_007",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p6.js",
+      "qIndex": 8,
+      "id": "toeic_900_p6_008",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p6.js",
+      "qIndex": 9,
+      "id": "toeic_900_p6_009",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p6.js",
+      "qIndex": 10,
+      "id": "toeic_900_p6_010",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p7.js",
+      "qIndex": 1,
+      "id": "toeic_900_p7_001",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p7.js",
+      "qIndex": 2,
+      "id": "toeic_900_p7_002",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p7.js",
+      "qIndex": 3,
+      "id": "toeic_900_p7_003",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p7.js",
+      "qIndex": 4,
+      "id": "toeic_900_p7_004",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p7.js",
+      "qIndex": 5,
+      "id": "toeic_900_p7_005",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p7.js",
+      "qIndex": 6,
+      "id": "toeic_900_p7_006",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p7.js",
+      "qIndex": 7,
+      "id": "toeic_900_p7_007",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p7.js",
+      "qIndex": 8,
+      "id": "toeic_900_p7_008",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p7.js",
+      "qIndex": 9,
+      "id": "toeic_900_p7_009",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p7.js",
+      "qIndex": 10,
+      "id": "toeic_900_p7_010",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p7.js",
+      "qIndex": 11,
+      "id": "toeic_900_p7_011",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p7.js",
+      "qIndex": 12,
+      "id": "toeic_900_p7_012",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p7.js",
+      "qIndex": 13,
+      "id": "toeic_900_p7_013",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "courses/toeic_reading/level_900_p7.js",
+      "qIndex": 14,
+      "id": "toeic_900_p7_014",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "n5_quick_reply.json",
+      "qIndex": 1,
+      "id": "n5_qr_001",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "n5_quick_reply.json",
+      "qIndex": 2,
+      "id": "n5_qr_002",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "n5_quick_reply.json",
+      "qIndex": 3,
+      "id": "n5_qr_003",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "n5_quick_reply.json",
+      "qIndex": 4,
+      "id": "n5_qr_004",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "n5_quick_reply.json",
+      "qIndex": 5,
+      "id": "n5_qr_005",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "n5_quick_reply.json",
+      "qIndex": 6,
+      "id": "n5_qr_006",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "n5_quick_reply.json",
+      "qIndex": 7,
+      "id": "n5_qr_007",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "n5_quick_reply.json",
+      "qIndex": 8,
+      "id": "n5_qr_008",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "n5_quick_reply.json",
+      "qIndex": 9,
+      "id": "n5_qr_009",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "n5_quick_reply.json",
+      "qIndex": 10,
+      "id": "n5_qr_010",
+      "type": "WARNING",
+      "message": "表示用テキストフィールド（japanese, question, display, englishなど）がすべて空です。"
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 1,
+      "id": "n1_s_1",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"インターネットの普及により、 ___ ___ ★ ___ ようになった。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 2,
+      "id": "n1_s_2",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"環境問題の解決には、国民一人一人の ___ ___ ★ ___ 不可欠である。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 3,
+      "id": "n1_s_3",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"この程度の失敗で落ち込む ___ ___ ★ ___ 待っている。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 4,
+      "id": "n1_s_4",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"長年の苦労の ___ ___ ★ ___ ようやく完成した。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 5,
+      "id": "n1_s_5",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼の実力から ___ ___ ★ ___ 優勝は確実だろう。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 6,
+      "id": "n1_s_6",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"こんなくだらない噂、信じる ___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 7,
+      "id": "n1_s_7",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"社長の決定と ___ ___ ★ ___ 従わざるを得ない。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 8,
+      "id": "n1_s_8",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"努力したからと ___ ___ ★ ___ 必ずしも成功するとは限らない。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 9,
+      "id": "n1_s_9",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"お金が ___ ___ ★ ___ 幸せになれるわけではない。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 10,
+      "id": "n1_s_10",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼の才能 ___ ___ ★ ___ もはや誰も疑いを持つ者はいない。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 11,
+      "id": "n1_s_11",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"たとえ ___ ___ ★ ___ 諦めるつもりはない。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 12,
+      "id": "n1_s_12",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"あの政治家の傲慢な態度 ___ ___ ★ ___ 腹立たしい。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 13,
+      "id": "n1_s_13",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼は口を開けば言い訳 ___ ___ ★ ___ 無責任な男だ。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 14,
+      "id": "n1_s_14",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"国民の血税を無駄遣いする ___ ___ ★ ___ 許されない。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 15,
+      "id": "n1_s_15",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"この計画は ___ ___ ★ ___ 実行不可能だ。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 16,
+      "id": "n1_s_16",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"環境保護の重要性が叫ばれている昨今、 ___ ___ ★ ___ もはや当然のことと言える。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 17,
+      "id": "n1_s_17",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"こんな悪天候の中を登山 ___ ___ ★ ___ 危険極まりない。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 18,
+      "id": "n1_s_18",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼の長年の貢献を ___ ___ ★ ___ 昇進が決まった。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 19,
+      "id": "n1_s_19",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"これだけの証拠が揃っている以上、 ___ ___ ★ ___ ばかりだ。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 20,
+      "id": "n1_s_20",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"あの企業の成長ぶりは、 ___ ___ ★ ___ 目をみはるものがある。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 21,
+      "id": "n1_s_21",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"若者の読書離れが指摘されて久しいが、 ___ ___ ★ ___ わけではない。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 22,
+      "id": "n1_s_22",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼の行動は常識から ___ ___ ★ ___ 全く理解不能だ。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 23,
+      "id": "n1_s_23",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"この薬は副作用が強いため、 ___ ___ ★ ___ を要する。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 24,
+      "id": "n1_s_24",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"社長の期待に ___ ___ ★ ___ 日々努力している。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 25,
+      "id": "n1_s_25",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"あの店は味 ___ ___ ★ ___ が最悪だ。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 26,
+      "id": "n1_s_26",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"経験の ___ ___ ★ ___ やる気のある方を求めます。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 27,
+      "id": "n1_s_27",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"どんなに困難な状況 ___ ___ ★ ___ 最後まで諦めない。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 28,
+      "id": "n1_s_28",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"この件については、関係各所との ___ ___ ★ ___ 決定します。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 29,
+      "id": "n1_s_29",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼の病気は深刻で、 ___ ___ ★ ___ を余儀なくされている。\""
+    },
+    {
+      "file": "questions_jlpt_n1.js",
+      "qIndex": 30,
+      "id": "n1_s_30",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"こんな大役を任されるとは、光栄の ___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 1,
+      "id": "n2_s_1",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"この町は昔 ___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 2,
+      "id": "n2_s_2",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"どんなに ___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 3,
+      "id": "n2_s_3",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"この薬はよく ___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 4,
+      "id": "n2_s_4",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"山田さんの ___ ___ ★ ___ いない。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 5,
+      "id": "n2_s_5",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"そんなこと、___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 6,
+      "id": "n2_s_6",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"いくら___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 7,
+      "id": "n2_s_7",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼に___ ___ ★ ___ よ。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 8,
+      "id": "n2_s_8",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"こんな結果に___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 9,
+      "id": "n2_s_9",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"あの人は___ ___ ★ ___ 嘘をついた。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 10,
+      "id": "n2_s_10",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"その話は___ ___ ★ ___ つもりだ。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 11,
+      "id": "n2_s_11",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"少しでも___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 12,
+      "id": "n2_s_12",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"この病気は___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 13,
+      "id": "n2_s_13",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼の___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 14,
+      "id": "n2_s_14",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"その意見に___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 15,
+      "id": "n2_s_15",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼は___ ___ ★ ___ 話し始めた。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 16,
+      "id": "n2_s_16",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"旅行に___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 17,
+      "id": "n2_s_17",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"あのチームは___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 18,
+      "id": "n2_s_18",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"この件は___ ___ ★ ___ 解決しない。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 19,
+      "id": "n2_s_19",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼は___ ___ ★ ___ なかった。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 20,
+      "id": "n2_s_20",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"雨が___ ___ ★ ___ ている。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 21,
+      "id": "n2_s_21",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"これを___ ___ ★ ___ 進めない。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 22,
+      "id": "n2_s_22",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼が___ ___ ★ ___ しょうがない。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 23,
+      "id": "n2_s_23",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"もう___ ___ ★ ___ しかない。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 24,
+      "id": "n2_s_24",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"どんなに___ ___ ★ ___ べきだ。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 25,
+      "id": "n2_s_25",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"誰に___ ___ ★ ___ 諦めない。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 26,
+      "id": "n2_s_26",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"そのニュースは___ ___ ★ ___ 広まった。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 27,
+      "id": "n2_s_27",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"私が___ ___ ★ ___ しました。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 28,
+      "id": "n2_s_28",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"そんな態度は___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 29,
+      "id": "n2_s_29",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"たとえ___ ___ ★ ___ 諦めません。\""
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "qIndex": 30,
+      "id": "n2_s_30",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼の実力___ ___ ★ ___ 当然だ。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 1,
+      "id": "n1_s2_1",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"悪天候のため、乗客たちは ___ ___ ★ ___ を余儀なくされた。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 2,
+      "id": "n1_s2_2",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼は ___ ___ ★ ___ 、故郷を後にして都会へと向かった。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 3,
+      "id": "n1_s2_3",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼のスピーチは、あまりに内容が乏しく ___ ___ ★ ___ ものだった。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 4,
+      "id": "n1_s2_4",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"人は ___ ___ ★ ___ 、時に大きな過ちを犯してしまうことがある。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 5,
+      "id": "n1_s2_5",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"新しい単語を ___ ___ ★ ___ 、年々記憶力が衰えているのを感じる。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 6,
+      "id": "n1_s2_6",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"会社の倒産により、彼は長年住み慣れた家を ___ ___ ★ ___ された。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 7,
+      "id": "n1_s2_7",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼は一日も早く ___ ___ ★ ___ 、厳しい修行に耐えている。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 8,
+      "id": "n1_s2_8",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼の卑劣な行為は、 ___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 9,
+      "id": "n1_s2_9",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼は、判断力の ___ ___ ★ ___ 、無謀な計画に手を出してしまった。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 10,
+      "id": "n1_s2_10",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"今回の不祥事は社会に大きな影響を与えたため、会社のトップが ___ ___ ★ ___ 。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 11,
+      "id": "n1_s2_11",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"悪天候のため、飛行機は ___ ___ ★ ___ を余儀なくされた。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 12,
+      "id": "n1_s2_12",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼は ___ ___ ★ ___ 厳しい修行に耐えている。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 13,
+      "id": "n1_s2_13",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"あの残酷な事件のニュースは、 ___ ___ ★ ___ ものだった。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 14,
+      "id": "n1_s2_14",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼女は ___ ___ ★ ___ を犯したが、その経験が彼女を大きく成長させた。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 15,
+      "id": "n1_s2_15",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"子供が ___ ___ ★ ___ 、弟が来てまた散らかしてしまう。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 16,
+      "id": "n1_s2_16",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"不景気のため、その会社は ___ ___ ★ ___ を余儀なくされた。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 17,
+      "id": "n1_s2_17",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"飢饉に苦しむ子供たちの姿は、___ ___ ★ ___ にたえないものがあった。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 18,
+      "id": "n1_s2_18",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"彼女は医者になる ___ ___ ★ ___ 、医学部に進学した。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 19,
+      "id": "n1_s2_19",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"___ ___ ★ ___ ゆえに、彼はチームから外された。\""
+    },
+    {
+      "file": "questions_n1_syntax_v2.js",
+      "qIndex": 20,
+      "id": "n1_s2_20",
+      "type": "WARNING",
+      "message": "構文スロット数 (1) が、選択肢数 (4) と一致していません。 display: \"隣の家の窓ガラスを割ってしまったのだから、___ ___ ★ ___ にはすまないだろう。\""
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 1,
+      "id": "n3_hono_001",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"拝見(はいけん)しました\" が、選択肢配列 [\"ご覧になりました\",\"拝見しました\",\"拝見されました\",\"お見せしました\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 1,
+      "id": "n3_hono_001",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"拝見(はいけん)されました\" が、選択肢配列 [\"ご覧になりました\",\"拝見しました\",\"拝見されました\",\"お見せしました\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 1,
+      "id": "n3_hono_001",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お見(み)せしました\" が、選択肢配列 [\"ご覧になりました\",\"拝見しました\",\"拝見されました\",\"お見せしました\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 2,
+      "id": "n3_hono_002",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"来(こ)られます\" が、選択肢配列 [\"参ります\",\"いらっしゃいます\",\"来られます\",\"おいでになります\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 4,
+      "id": "n3_hono_004",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"存(ぞん)じ上(あ)げております\" が、選択肢配列 [\"ご存じです\",\"存じ上げております\",\"知られております\",\"わかっております\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 4,
+      "id": "n3_hono_004",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"知(し)られております\" が、選択肢配列 [\"ご存じです\",\"存じ上げております\",\"知られております\",\"わかっております\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 7,
+      "id": "n3_hono_007",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"申(もう)し上(あ)げた\" が、選択肢配列 [\"おっしゃった\",\"申し上げた\",\"申された\",\"お話しした\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 7,
+      "id": "n3_hono_007",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"申(もう)された\" が、選択肢配列 [\"おっしゃった\",\"申し上げた\",\"申された\",\"お話しした\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 7,
+      "id": "n3_hono_007",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"言われた\" が、選択肢配列 [\"おっしゃった\",\"申し上げた\",\"申された\",\"お話しした\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 8,
+      "id": "n3_hono_008",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"申(もう)し上(あ)げます\" が、選択肢配列 [\"申します\",\"申し上げます\",\"おっしゃいます\",\"いらっしゃいます\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 9,
+      "id": "n3_hono_009",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お聞(き)きになり\" が、選択肢配列 [\"伺い\",\"お聞きになり\",\"拝見し\",\"おっしゃり\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 9,
+      "id": "n3_hono_009",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"拝見(はいけん)し\" が、選択肢配列 [\"伺い\",\"お聞きになり\",\"拝見し\",\"おっしゃり\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 10,
+      "id": "n3_hono_010",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お戻(もど)りになります\" が、選択肢配列 [\"戻ります\",\"お戻りになります\",\"戻られます\",\"帰られます\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 10,
+      "id": "n3_hono_010",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"戻(もど)られます\" が、選択肢配列 [\"戻ります\",\"お戻りになります\",\"戻られます\",\"帰られます\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 10,
+      "id": "n3_hono_010",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"帰(かえ)られます\" が、選択肢配列 [\"戻ります\",\"お戻りになります\",\"戻られます\",\"帰られます\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 11,
+      "id": "n3_hono_011",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お食(た)べになってください\" が、選択肢配列 [\"お召し上がりください\",\"いただいてください\",\"お食べになってください\",\"頂戴してください\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 11,
+      "id": "n3_hono_011",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"頂戴(ちょうだい)してください\" が、選択肢配列 [\"お召し上がりください\",\"いただいてください\",\"お食べになってください\",\"頂戴してください\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 12,
+      "id": "n3_hono_012",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お会(あ)いになる\" が、選択肢配列 [\"お目にかかる\",\"お会いになる\",\"お顔を見る\",\"ご覧になる\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 12,
+      "id": "n3_hono_012",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お顔(かお)を見(み)る\" が、選択肢配列 [\"お目にかかる\",\"お会いになる\",\"お顔を見る\",\"ご覧になる\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 12,
+      "id": "n3_hono_012",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご覧(らん)になる\" が、選択肢配列 [\"お目にかかる\",\"お会いになる\",\"お顔を見る\",\"ご覧になる\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 13,
+      "id": "n3_hono_013",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お見(み)せになる\" が、選択肢配列 [\"お目にかける\",\"お見せになる\",\"ご覧になる\",\"拝見させる\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 13,
+      "id": "n3_hono_013",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご覧(らん)になる\" が、選択肢配列 [\"お目にかける\",\"お見せになる\",\"ご覧になる\",\"拝見させる\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 13,
+      "id": "n3_hono_013",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"拝見(はいけん)させる\" が、選択肢配列 [\"お目にかける\",\"お見せになる\",\"ご覧になる\",\"拝見させる\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 14,
+      "id": "n3_hono_014",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"拝見(はいけん)\" が、選択肢配列 [\"拝借\",\"拝見\",\"お貸し\",\"ご利用\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 14,
+      "id": "n3_hono_014",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お貸(か)し\" が、選択肢配列 [\"拝借\",\"拝見\",\"お貸し\",\"ご利用\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 14,
+      "id": "n3_hono_014",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご利用(りよう)\" が、選択肢配列 [\"拝借\",\"拝見\",\"お貸し\",\"ご利用\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 15,
+      "id": "n3_hono_015",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お待(ま)ち申(もう)し上(あ)げて\" が、選択肢配列 [\"お待ち\",\"待たれ\",\"お待たせし\",\"お待ち申し上げて\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 15,
+      "id": "n3_hono_015",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"待(ま)たれ\" が、選択肢配列 [\"お待ち\",\"待たれ\",\"お待たせし\",\"お待ち申し上げて\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 15,
+      "id": "n3_hono_015",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お待(ま)たせし\" が、選択肢配列 [\"お待ち\",\"待たれ\",\"お待たせし\",\"お待ち申し上げて\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 16,
+      "id": "n3_hono_016",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お読(よ)みし\" が、選択肢配列 [\"拝読いたし\",\"お読みし\",\"ご覧になり\",\"お読みになられ\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 16,
+      "id": "n3_hono_016",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご覧(らん)になり\" が、選択肢配列 [\"拝読いたし\",\"お読みし\",\"ご覧になり\",\"お読みになられ\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 16,
+      "id": "n3_hono_016",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お読(よ)みになられ\" が、選択肢配列 [\"拝読いたし\",\"お読みし\",\"ご覧になり\",\"お読みになられ\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 17,
+      "id": "n3_hono_017",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お伝(つた)えになり\" が、選択肢配列 [\"申し伝え\",\"お伝えになり\",\"おっしゃり\",\"ご報告なさい\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 17,
+      "id": "n3_hono_017",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご報告(ほうこく)なさい\" が、選択肢配列 [\"申し伝え\",\"お伝えになり\",\"おっしゃり\",\"ご報告なさい\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 18,
+      "id": "n3_hono_018",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お召(め)ししています\" が、選択肢配列 [\"お召しになっています\",\"お召ししています\",\"着ております\",\"お着せになっています\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 18,
+      "id": "n3_hono_018",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"着(き)ております\" が、選択肢配列 [\"お召しになっています\",\"お召ししています\",\"着ております\",\"お着せになっています\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 18,
+      "id": "n3_hono_018",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お着(き)せになっています\" が、選択肢配列 [\"お召しになっています\",\"お召ししています\",\"着ております\",\"お着せになっています\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 19,
+      "id": "n3_hono_019",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご連絡(れんらく)いたします\" が、選択肢配列 [\"ご連絡ください\",\"ご連絡してください\",\"ご連絡いたします\",\"ご連絡申し上げます\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 19,
+      "id": "n3_hono_019",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご連絡(れんらく)してください\" が、選択肢配列 [\"ご連絡ください\",\"ご連絡してください\",\"ご連絡いたします\",\"ご連絡申し上げます\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 19,
+      "id": "n3_hono_019",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご連絡(れんらく)申(もう)し上(あ)げます\" が、選択肢配列 [\"ご連絡ください\",\"ご連絡してください\",\"ご連絡いたします\",\"ご連絡申し上げます\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 20,
+      "id": "n3_hono_020",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご案内(あんない)なさいます\" が、選択肢配列 [\"ご案内いたします\",\"ご案内なさいます\",\"ご案内いただきます\",\"ご案内させられます\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 20,
+      "id": "n3_hono_020",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご案内(あんない)いただきます\" が、選択肢配列 [\"ご案内いたします\",\"ご案内なさいます\",\"ご案内いただきます\",\"ご案内させられます\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 20,
+      "id": "n3_hono_020",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご案内(あんない)させられます\" が、選択肢配列 [\"ご案内いたします\",\"ご案内なさいます\",\"ご案内いただきます\",\"ご案内させられます\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 21,
+      "id": "n3_hono_021",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"了解(りょうかい)いたしました\" が、選択肢配列 [\"承知いたしました\",\"了解いたしました\",\"ご承知しました\",\"おわかりになりました\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 21,
+      "id": "n3_hono_021",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご承知(しょうち)しました\" が、選択肢配列 [\"承知いたしました\",\"了解いたしました\",\"ご承知しました\",\"おわかりになりました\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 22,
+      "id": "n3_hono_022",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"存(ぞん)じます\" が、選択肢配列 [\"考えになります\",\"存じます\",\"思われます\",\"考えいたします\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 22,
+      "id": "n3_hono_022",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"思(おも)われます\" が、選択肢配列 [\"考えになります\",\"存じます\",\"思われます\",\"考えいたします\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 22,
+      "id": "n3_hono_022",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"考(かんが)えいたします\" が、選択肢配列 [\"考えになります\",\"存じます\",\"思われます\",\"考えいたします\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 23,
+      "id": "n3_hono_023",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"座(すわ)り\" が、選択肢配列 [\"掛け\",\"座り\",\"座られ\",\"掛かり\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 23,
+      "id": "n3_hono_023",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"座(すわ)られ\" が、選択肢配列 [\"掛け\",\"座り\",\"座られ\",\"掛かり\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 23,
+      "id": "n3_hono_023",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"掛(か)かりに\" が、選択肢配列 [\"掛け\",\"座り\",\"座られ\",\"掛かり\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 24,
+      "id": "n3_hono_024",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お尋(たず)ねになって\" が、選択肢配列 [\"伺って\",\"お尋ねになって\",\"ご質問されて\",\"お聞きになって\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 24,
+      "id": "n3_hono_024",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご質問(しつもん)されて\" が、選択肢配列 [\"伺って\",\"お尋ねになって\",\"ご質問されて\",\"お聞きになって\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 24,
+      "id": "n3_hono_024",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お聞(き)きになって\" が、選択肢配列 [\"伺って\",\"お尋ねになって\",\"ご質問されて\",\"お聞きになって\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 25,
+      "id": "n3_hono_025",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お受(う)け取(と)り\" が、選択肢配列 [\"拝受\",\"お受け取り\",\"ご査収\",\"頂戴に\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 25,
+      "id": "n3_hono_025",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご査収(さしゅう)\" が、選択肢配列 [\"拝受\",\"お受け取り\",\"ご査収\",\"頂戴に\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 25,
+      "id": "n3_hono_025",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"頂戴(ちょうだい)に\" が、選択肢配列 [\"拝受\",\"お受け取り\",\"ご査収\",\"頂戴に\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 26,
+      "id": "n3_hono_026",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お届(とど)けになります\" が、選択肢配列 [\"お届けいたします\",\"お届けになります\",\"ご送付いただきます\",\"お送りになります\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 26,
+      "id": "n3_hono_026",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご送付(そうふ)いただきます\" が、選択肢配列 [\"お届けいたします\",\"お届けになります\",\"ご送付いただきます\",\"お送りになります\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 26,
+      "id": "n3_hono_026",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お送(おく)りになります\" が、選択肢配列 [\"お届けいたします\",\"お届けになります\",\"ご送付いただきます\",\"お送りになります\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 27,
+      "id": "n3_hono_027",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご協力(きょうりょく)\" が、選択肢配列 [\"お手伝い\",\"ご協力\",\"お助け\",\"お助かり\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 27,
+      "id": "n3_hono_027",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お助(たす)け\" が、選択肢配列 [\"お手伝い\",\"ご協力\",\"お助け\",\"お助かり\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 27,
+      "id": "n3_hono_027",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お助(だす)かり\" が、選択肢配列 [\"お手伝い\",\"ご協力\",\"お助け\",\"お助かり\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 28,
+      "id": "n3_hono_028",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お使(つか)いして\" が、選択肢配列 [\"使わせていただいて\",\"お使いして\",\"ご利用させて\",\"ご使いになって\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 28,
+      "id": "n3_hono_028",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご利用(りよう)させて\" が、選択肢配列 [\"使わせていただいて\",\"お使いして\",\"ご利用させて\",\"ご使いになって\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 28,
+      "id": "n3_hono_028",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご使(つか)いになって\" が、選択肢配列 [\"使わせていただいて\",\"お使いして\",\"ご利用させて\",\"ご使いになって\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 29,
+      "id": "n3_hono_029",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"買(か)わせていただき\" が、選択肢配列 [\"お買い上げいただき\",\"買わせていただき\",\"お買いして\",\"お買われになり\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 29,
+      "id": "n3_hono_029",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お買(か)いして\" が、選択肢配列 [\"お買い上げいただき\",\"買わせていただき\",\"お買いして\",\"お買われになり\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 29,
+      "id": "n3_hono_029",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お買(か)われになり\" が、選択肢配列 [\"お買い上げいただき\",\"買わせていただき\",\"お買いして\",\"お買われになり\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 30,
+      "id": "n3_hono_030",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お休(やす)みして\" が、選択肢配列 [\"休ませていただいて\",\"お休みして\",\"お休みになられて\",\"休まされて\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 30,
+      "id": "n3_hono_030",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お休(やす)みになられて\" が、選択肢配列 [\"休ませていただいて\",\"お休みして\",\"お休みになられて\",\"休まされて\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 30,
+      "id": "n3_hono_030",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"休(やす)まされて\" が、選択肢配列 [\"休ませていただいて\",\"お休みして\",\"お休みになられて\",\"休まされて\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 31,
+      "id": "n3_hono_031",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お受(う)け取(と)り\" が、選択肢配列 [\"頂戴\",\"おもらわれ\",\"ご見学\",\"お受け取り\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 31,
+      "id": "n3_hono_031",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご見学(けんがく)\" が、選択肢配列 [\"頂戴\",\"おもらわれ\",\"ご見学\",\"お受け取り\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 32,
+      "id": "n3_hono_032",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お謝(あやま)りいたします\" が、選択肢配列 [\"お詫び申し上げます\",\"お謝りいたします\",\"謝罪なさいます\",\"お詫びになります\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 32,
+      "id": "n3_hono_032",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"謝罪(しゃざい)なさいます\" が、選択肢配列 [\"お詫び申し上げます\",\"お謝りいたします\",\"謝罪なさいます\",\"お詫びになります\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 32,
+      "id": "n3_hono_032",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お詫(わ)びになります\" が、選択肢配列 [\"お詫び申し上げます\",\"お謝りいたします\",\"謝罪なさいます\",\"お詫びになります\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 33,
+      "id": "n3_hono_033",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"呼(よ)びしました\" が、選択肢配列 [\"呼びになりました\",\"呼びしました\",\"呼ばれました\",\"呼んでいただきました\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 33,
+      "id": "n3_hono_033",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"呼(よ)ばれました\" が、選択肢配列 [\"呼びになりました\",\"呼びしました\",\"呼ばれました\",\"呼んでいただきました\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 33,
+      "id": "n3_hono_033",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"呼(よ)んでいただきました\" が、選択肢配列 [\"呼びになりました\",\"呼びしました\",\"呼ばれました\",\"呼んでいただきました\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 34,
+      "id": "n3_hono_034",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"であらせられます\" が、選択肢配列 [\"でございます\",\"でいらっしゃいます\",\"であります\",\"です\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 35,
+      "id": "n3_hono_035",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"構(かま)いません\" が、選択肢配列 [\"よろしいでしょう\",\"いいでしょう\",\"構いません\",\"大丈夫でしょう\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 35,
+      "id": "n3_hono_035",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"大丈夫(だいじょうぶ)でしょう\" が、選択肢配列 [\"よろしいでしょう\",\"いいでしょう\",\"構いません\",\"大丈夫でしょう\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 36,
+      "id": "n3_hono_036",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご面倒(めんどう)ですが\" が、選択肢配列 [\"恐れ入りますが\",\"すみませんが\",\"ご面倒ですが\",\"あいにくですが\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 37,
+      "id": "n3_hono_037",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご面倒(めんどう)をおかけしますが\" が、選択肢配列 [\"お手数をおかけしますが\",\"ご面倒をおかけしますが\",\"ご不便をおかけしますが\",\"恐縮ですが\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 37,
+      "id": "n3_hono_037",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご不便(ふべん)をおかけしますが\" が、選択肢配列 [\"お手数をおかけしますが\",\"ご面倒をおかけしますが\",\"ご不便をおかけしますが\",\"恐縮ですが\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 37,
+      "id": "n3_hono_037",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"恐(おそ)縮(しゅく)ですが\" が、選択肢配列 [\"お手数をおかけしますが\",\"ご面倒をおかけしますが\",\"ご不便をおかけしますが\",\"恐縮ですが\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 38,
+      "id": "n3_hono_038",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"残念(ざんねん)ながら\" が、選択肢配列 [\"あいにく\",\"残念ながら\",\"悪いですが\",\"運悪く\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 38,
+      "id": "n3_hono_038",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"悪(わる)いですが\" が、選択肢配列 [\"あいにく\",\"残念ながら\",\"悪いですが\",\"運悪く\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 38,
+      "id": "n3_hono_038",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"運悪(うんわる)く\" が、選択肢配列 [\"あいにく\",\"残念ながら\",\"悪いですが\",\"運悪く\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 39,
+      "id": "n3_hono_039",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"問題(もんだい)がなければ\" が、選択肢配列 [\"差し支えなければ\",\"問題がなければ\",\"よろしければ\",\"よろしかったら\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 40,
+      "id": "n3_hono_040",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"忙(いそが)しいのに\" が、選択肢配列 [\"お忙しいところ\",\"忙しいのに\",\"お時間がないのに\",\"ご多忙の中で\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 40,
+      "id": "n3_hono_040",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お時間(じかん)がないのに\" が、選択肢配列 [\"お忙しいところ\",\"忙しいのに\",\"お時間がないのに\",\"ご多忙の中で\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 40,
+      "id": "n3_hono_040",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご多忙(たぼう)の中で\" が、選択肢配列 [\"お忙しいところ\",\"忙しいのに\",\"お時間がないのに\",\"ご多忙の中で\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 41,
+      "id": "n3_hono_041",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お疲(つか)れ様(さま)でした\" が、選択肢配列 [\"ご足労をおかけしました\",\"ご来店いただき\",\"お疲れ様でした\",\"よく来てくださいました\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 41,
+      "id": "n3_hono_041",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご来店(らいてん)いただき\" が、選択肢配列 [\"ご足労をおかけしました\",\"ご来店いただき\",\"お疲れ様でした\",\"よく来てくださいました\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 41,
+      "id": "n3_hono_041",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"よく来(き)てくださいました\" が、選択肢配列 [\"ご足労をおかけしました\",\"ご来店いただき\",\"お疲れ様でした\",\"よく来てくださいました\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 42,
+      "id": "n3_hono_042",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お待(ま)ちいたしました\" が、選択肢配列 [\"お待たせいたしました\",\"お待ちいたしました\",\"お待たれしました\",\"お待ちどうさまでした\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 42,
+      "id": "n3_hono_042",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お待(ま)ちどうさまでした\" が、選択肢配列 [\"お待たせいたしました\",\"お待ちいたしました\",\"お待たれしました\",\"お待ちどうさまでした\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 42,
+      "id": "n3_hono_042",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お待(ま)たれしました\" が、選択肢配列 [\"お待たせいたしました\",\"お待ちいたしました\",\"お待たれしました\",\"お待ちどうさまでした\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 43,
+      "id": "n3_hono_043",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"ご確認(かくにん)してください\" が、選択肢配列 [\"ご査収のほど\",\"ご確認してください\",\"見てくださいますよう\",\"お受け取りのほど\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 43,
+      "id": "n3_hono_043",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お受(う)け取(と)りのほど\" が、選択肢配列 [\"ご査収のほど\",\"ご確認してください\",\"見てくださいますよう\",\"お受け取りのほど\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 43,
+      "id": "n3_hono_043",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"見(み)てくださいますよう\" が、選択肢配列 [\"ご査収のほど\",\"ご確認してください\",\"見てくださいますよう\",\"お受け取りのほど\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 44,
+      "id": "n3_hono_044",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"問題(もんだい)ないですか\" が、選択肢配列 [\"よろしいでしょうか\",\"よろしかったでしょうか\",\"いいでしょうか\",\"問題ないですか\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 45,
+      "id": "n3_hono_045",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"本当(ほんとう)にありがとうございます\" が、選択肢配列 [\"誠にありがとうございます\",\"本当にありがとうございます\",\"感謝いたします\",\"ありがとうございます\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 45,
+      "id": "n3_hono_045",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"感謝(かんしゃ)いたします\" が、選択肢配列 [\"誠にありがとうございます\",\"本当にありがとうございます\",\"感謝いたします\",\"ありがとうございます\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 46,
+      "id": "n3_hono_046",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"引(ひ)き続(つづ)きよろしくお願(ねが)いします\" が、選択肢配列 [\"変わらぬお引き立てを賜りますようお願い申し上げます\",\"引き続きよろしくお願いします\",\"これからもよろしくです\",\"今後もよろしくお願いいたします\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 46,
+      "id": "n3_hono_046",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"今後(こんご)もよろしくお願(ねが)いいたします\" が、選択肢配列 [\"変わらぬお引き立てを賜りますようお願い申し上げます\",\"引き続きよろしくお願いします\",\"これからもよろしくです\",\"今後もよろしくお願いいたします\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 47,
+      "id": "n3_hono_047",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"折(お)り返(かえ)しご連絡(れんらく)いたします\" が、選択肢配列 [\"折り返しご連絡させます\",\"折り返しご連絡いたします\",\"折り返しお電話なさいます\",\"折り返しお電話になります\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 47,
+      "id": "n3_hono_047",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"折(お)り返(かえ)しお電話(でんわ)なさいます\" が、選択肢配列 [\"折り返しご連絡させます\",\"折り返しご連絡いたします\",\"折り返しお電話なさいます\",\"折り返しお電話になります\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 47,
+      "id": "n3_hono_047",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"折(お)り返(かえ)しお電話(でんわ)になります\" が、選択肢配列 [\"折り返しご連絡させます\",\"折り返しご連絡いたします\",\"折り返しお電話なさいます\",\"折り返しお電話になります\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 48,
+      "id": "n3_hono_048",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"申(もう)し伝(つた)えますでしょうか\" が、選択肢配列 [\"お伝えいただけますでしょうか\",\"お伝えいたしますでしょうか\",\"申し伝えますでしょうか\",\"申し上げますでしょうか\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 48,
+      "id": "n3_hono_048",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お伝(つた)えいたしますでしょうか\" が、選択肢配列 [\"お伝えいただけますでしょうか\",\"お伝えいたしますでしょうか\",\"申し伝えますでしょうか\",\"申し上げますでしょうか\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 48,
+      "id": "n3_hono_048",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"申(もう)し上(あ)げますでしょうか\" が、選択肢配列 [\"お伝えいただけますでしょうか\",\"お伝えいたしますでしょうか\",\"申し伝えますでしょうか\",\"申し上げますでしょうか\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 49,
+      "id": "n3_hono_049",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"いきなり連絡(れんらく)してすみません\" が、選択肢配列 [\"突然のご連絡となり、誠に申し訳ございません\",\"いきなり連絡してすみません\",\"急にメールしてごめんなさい\",\"お忙しいところびっくりさせて恐縮です\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 49,
+      "id": "n3_hono_049",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"急(きゅう)にメールしてごめんなさい\" が、選択肢配列 [\"突然のご連絡となり、誠に申し訳ございません\",\"いきなり連絡してすみません\",\"急にメールしてごめんなさい\",\"お忙しいところびっくりさせて恐縮です\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 49,
+      "id": "n3_hono_049",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"お忙(いそが)しいところびっくりさせて恐縮(きょうしゅく)です\" が、選択肢配列 [\"突然のご連絡となり、誠に申し訳ございません\",\"いきなり連絡してすみません\",\"急にメールしてごめんなさい\",\"お忙しいところびっくりさせて恐縮です\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 50,
+      "id": "n3_hono_050",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"御社(おんしゃ)がこれからも成長(せいちょう)するよう祈(いの)っております\" が、選択肢配列 [\"貴社の益々のご発展をお祈り申し上げます\",\"御社がこれからも成長するよう祈っております\",\"あなたの会社がもっと成功するよう願っています\",\"これからも一緒に頑張りましょう\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 50,
+      "id": "n3_hono_050",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"あなたの会社(かいしゃ)がもっと成功(せいこう)するよう願(ねが)っています\" が、選択肢配列 [\"貴社の益々のご発展をお祈り申し上げます\",\"御社がこれからも成長するよう祈っております\",\"あなたの会社がもっと成功するよう願っています\",\"これからも一緒に頑張りましょう\"] の中に含まれていません。"
+    },
+    {
+      "file": "questions_n3_business_honorifics.js",
+      "qIndex": 50,
+      "id": "n3_hono_050",
+      "type": "WARNING",
+      "message": "distractorsの解説キー \"これからも一緒(いっしょ)に頑張(がんば)りましょう\" が、選択肢配列 [\"貴社の益々のご発展をお祈り申し上げます\",\"御社がこれからも成長するよう祈っております\",\"あなたの会社がもっと成功するよう願っています\",\"これからも一緒に頑張りましょう\"] の中に含まれていません。"
+    }
+  ]
+}

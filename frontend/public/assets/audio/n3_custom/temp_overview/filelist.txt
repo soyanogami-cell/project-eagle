@@ -1,0 +1,7 @@
+file '/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)/frontend/public/assets/audio/n3_custom/temp_overview/000.mp3'
+file '/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)/frontend/public/assets/audio/n3_custom/temp_overview/001.mp3'
+file '/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)/frontend/public/assets/audio/n3_custom/temp_overview/002.mp3'
+file '/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)/frontend/public/assets/audio/n3_custom/temp_overview/003.mp3'
+file '/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)/frontend/public/assets/audio/n3_custom/temp_overview/004.mp3'
+file '/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)/frontend/public/assets/audio/n3_custom/temp_overview/005.mp3'
+file '/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)/frontend/public/assets/audio/n3_custom/temp_overview/006.mp3'

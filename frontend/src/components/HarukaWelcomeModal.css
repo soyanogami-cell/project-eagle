@@ -1,0 +1,229 @@
+/* Haruka Welcome Modal Premium Stylesheet */
+
+.haruka-welcome-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 10000;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: rgba(8, 8, 12, 0.85);
+    backdrop-filter: blur(20px);
+    font-family: 'Outfit', 'Inter', sans-serif;
+    padding: 40px 20px;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.haruka-welcome-card {
+    position: relative;
+    width: 92%;
+    max-width: 520px;
+    background: rgba(14, 14, 26, 0.88);
+    border: 2px solid rgba(255, 0, 127, 0.4);
+    box-shadow: 0 15px 45px rgba(255, 0, 127, 0.3), inset 0 0 25px rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(24px);
+    border-radius: 28px;
+    padding: 32px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    animation: modal-pop-welcome 0.6s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+@keyframes modal-pop-welcome {
+    0% { transform: scale(0.9) translateY(20px); opacity: 0; }
+    100% { transform: scale(1) translateY(0); opacity: 1; }
+}
+
+/* プレミアムネオンボーダーエフェクト */
+.haruka-welcome-neon-border {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #ff007f, #8a2be2, #00e5ff, #ff007f);
+    background-size: 300% 100%;
+    animation: welcome-neon-slide 4s linear infinite;
+}
+
+@keyframes welcome-neon-slide {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 300% 50%; }
+}
+
+.haruka-welcome-header h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #ff007f;
+    text-shadow: 0 0 15px rgba(255, 0, 127, 0.7);
+    margin: 0;
+    text-align: center;
+    letter-spacing: 0.08rem;
+    background: linear-gradient(90deg, #ff007f, #ff66b2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.haruka-welcome-body {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.haruka-welcome-visual {
+    position: relative;
+    width: 180px;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 0, 127, 0.15) 0%, transparent 70%);
+}
+
+.haruka-welcome-mascot {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 12px rgba(255, 0, 127, 0.45));
+    transition: transform 0.3s ease;
+}
+
+.haruka-welcome-mascot:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+.welcome-tag-badge {
+    position: absolute;
+    bottom: 5px;
+    right: -10px;
+    background: linear-gradient(135deg, #00e5ff 0%, #0088cc 100%);
+    color: #030310;
+    font-size: 0.85rem;
+    font-weight: 800;
+    padding: 6px 16px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 229, 255, 0.4), 0 0 8px rgba(0, 229, 255, 0.2);
+}
+
+.haruka-welcome-speech {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 18px 22px;
+    box-sizing: border-box;
+    position: relative;
+    box-shadow: inset 0 0 15px rgba(255, 255, 255, 0.02);
+}
+
+.haruka-welcome-speech::before {
+    content: '';
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%) rotate(45deg);
+    width: 16px;
+    height: 16px;
+    background: rgba(14, 14, 26, 0.95);
+    border-left: 1px solid rgba(255, 255, 255, 0.08);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.haruka-welcome-speech p {
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.65;
+    color: #e6e6fa;
+    margin: 0;
+    min-height: 72px;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+}
+
+.welcome-typing-cursor {
+    color: #ff007f;
+    font-weight: bold;
+    animation: welcome-cursor-blink 0.6s infinite alternate;
+}
+
+@keyframes welcome-cursor-blink {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+/* インポートされた対象カード */
+.haruka-welcome-target-card {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: linear-gradient(135deg, rgba(255, 215, 0, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
+    border: 1px solid rgba(255, 215, 0, 0.25);
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.05);
+    border-radius: 18px;
+    padding: 14px 20px;
+    box-sizing: border-box;
+}
+
+.target-card-icon {
+    font-size: 1.8rem;
+    filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.4));
+}
+
+.target-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.target-card-word {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #ffd700;
+    text-shadow: 0 0 6px rgba(255, 215, 0, 0.3);
+}
+
+.target-card-status {
+    font-size: 0.85rem;
+    color: #b0b0d0;
+    font-weight: 500;
+}
+
+.haruka-welcome-footer {
+    width: 100%;
+}
+
+.haruka-welcome-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #ff007f 0%, #8a2be2 100%);
+    border: none;
+    border-radius: 50px;
+    color: #fff;
+    font-size: 1.15rem;
+    font-weight: 800;
+    padding: 15px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 0, 127, 0.4), inset 0 0 10px rgba(255, 255, 255, 0.2);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    letter-spacing: 0.05rem;
+}
+
+.haruka-welcome-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 22px rgba(255, 0, 127, 0.65), 0 0 15px rgba(0, 229, 255, 0.3);
+}
+
+.haruka-welcome-btn:active {
+    transform: translateY(0);
+}

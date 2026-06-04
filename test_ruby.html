@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { font-size: 24px; font-family: sans-serif; }
+  .test1 ruby { background: #eee; }
+  .test2 ruby { background: #ddd; ruby-align: center; }
+  .test3 ruby { background: #ccc; }
+  .test3 ruby span { display: inline-block; }
+</style>
+</head>
+<body>
+  <div class="test1">
+    <p>Normal: <ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>導入<rt>どうにゅう</rt></ruby>する</p>
+  </div>
+  <div class="test2">
+    <p>Ruby-align center: <ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>導入<rt>どうにゅう</rt></ruby>する</p>
+  </div>
+  <div class="test3">
+    <p>Inline-block span: <ruby><span>会社</span><rt>かいしゃ</rt></ruby>が<ruby><span>導入</span><rt>どうにゅう</rt></ruby>する</p>
+  </div>
+</body>
+</html>

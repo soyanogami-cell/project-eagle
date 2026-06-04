@@ -1,0 +1,140 @@
+/**
+ * Fix evidence_highlight mismatches in Part 7 files
+ * Finds the best matching substring in the passage for each evidence_highlight
+ */
+const fs = require('fs');
+const path = require('path');
+const DATA_DIR = path.join(__dirname, '..', 'frontend', 'src', 'data', 'courses', 'toeic_reading');
+
+function loadJS(filename) {
+    const fp = path.join(DATA_DIR, filename);
+    if (!fs.existsSync(fp)) return null;
+    const c = fs.readFileSync(fp, 'utf-8');
+    const m = c.match(/export const (\w+) = (\[[\s\S]*\]);/);
+    if (!m) return null;
+    try { return { name: m[1], data: JSON.parse(m[2]) }; } catch { return null; }
+}
+
+function normalize(s) { return s.replace(/\s+/g, ' ').trim(); }
+
+// Find best matching substring in passage for the evidence text
+function findBestMatch(passage, evidence) {
+    const normP = normalize(passage);
+    const normE = normalize(evidence);
+    
+    // Direct match
+    if (normP.includes(normE)) return evidence;
+    
+    // Strip leading/trailing ... or ellipsis
+    let cleaned = normE.replace(/^\.{3}\s*/, '').replace(/\s*\.{3}$/, '').replace(/…/g, '');
+    if (normP.includes(cleaned)) {
+        // Find exact casing from passage
+        const idx = normP.indexOf(cleaned);
+        return passage.replace(/\s+/g, ' ').trim().substring(idx, idx + cleaned.length);
+    }
+    
+    // Strip [Document X] prefixes
+    cleaned = cleaned.replace(/^\[Document \d+\]\s*/i, '');
+    if (cleaned.length > 10 && normP.includes(cleaned)) {
+        const idx = normP.indexOf(cleaned);
+        return passage.replace(/\s+/g, ' ').trim().substring(idx, idx + cleaned.length);
+    }
+    
+    // Try first 40 chars
+    const first40 = cleaned.substring(0, Math.min(40, cleaned.length));
+    if (first40.length > 10 && normP.includes(first40)) {
+        // Extract a good chunk from passage starting at this match
+        const idx = normP.indexOf(first40);
+        // Try to find end of sentence
+        const remaining = normP.substring(idx);
+        const sentEnd = remaining.search(/[.!?]\s/);
+        const len = sentEnd > 0 ? sentEnd + 1 : Math.min(remaining.length, cleaned.length + 20);
+        return passage.replace(/\s+/g, ' ').trim().substring(idx, idx + len);
+    }
+    
+    // Try last resort: split by ... and find longest matching fragment
+    const fragments = evidence.split(/\.{3}|…/).map(f => f.trim()).filter(f => f.length > 15);
+    for (const frag of fragments) {
+        const normF = normalize(frag);
+        if (normP.includes(normF)) {
+            const idx = normP.indexOf(normF);
+            return passage.replace(/\s+/g, ' ').trim().substring(idx, idx + normF.length);
+        }
+    }
+    
+    // Try key phrases (remove quotes, colons etc)
+    const keyPhrase = cleaned.replace(/['"]/g, '').replace(/:/g, '').trim();
+    const words = keyPhrase.split(' ').filter(w => w.length > 3);
+    if (words.length >= 3) {
+        const searchPhrase = words.slice(0, 5).join(' ');
+        if (normP.toLowerCase().includes(searchPhrase.toLowerCase())) {
+            const idx = normP.toLowerCase().indexOf(searchPhrase.toLowerCase());
+            const remaining = normP.substring(idx);
+            const sentEnd = remaining.search(/[.!?]\s/);
+            const len = sentEnd > 0 ? sentEnd + 1 : Math.min(remaining.length, 100);
+            return passage.replace(/\s+/g, ' ').trim().substring(idx, idx + len);
+        }
+    }
+    
+    return null; // Could not fix
+}
+
+const filesToFix = [
+    'level_700_p7.js',
+    'level_800_p7.js',
+    'level_900_p7.js',
+];
+
+let totalFixed = 0;
+let totalFailed = 0;
+
+for (const filename of filesToFix) {
+    const result = loadJS(filename);
+    if (!result) continue;
+    
+    const { name, data } = result;
+    let fixed = 0;
+    let failed = 0;
+    
+    console.log(`\n📋 ${filename}`);
+    
+    for (const p of data) {
+        if (!p.questions || !p.passage) continue;
+        const normPassage = normalize(p.passage);
+        
+        for (const q of p.questions) {
+            if (!q.evidence_highlight) continue;
+            
+            const normEv = normalize(q.evidence_highlight);
+            // Check first 30 chars
+            const check = normEv.substring(0, Math.min(30, normEv.length));
+            if (normPassage.includes(check)) continue; // Already OK
+            
+            // Try to fix
+            const better = findBestMatch(p.passage, q.evidence_highlight);
+            if (better) {
+                console.log(`  ✅ ${p.id}/${q.q_id}: "${q.evidence_highlight.substring(0,40)}..." → "${better.substring(0,40)}..."`);
+                q.evidence_highlight = better;
+                fixed++;
+            } else {
+                console.log(`  ❌ ${p.id}/${q.q_id}: Could not fix "${q.evidence_highlight.substring(0,50)}..."`);
+                failed++;
+            }
+        }
+    }
+    
+    if (fixed > 0 || failed > 0) {
+        const fp = path.join(DATA_DIR, filename);
+        const header = `// TOEIC — Auto-generated by Gemini 2.5 Pro (fixed)\n// ${new Date().toISOString().slice(0,19)}\n// ${data.length} passages\n\n`;
+        fs.writeFileSync(fp, header + `export const ${name} = ${JSON.stringify(data, null, 4)};\n`, 'utf-8');
+        console.log(`  💾 Saved (${fixed} fixed, ${failed} unfixable)`);
+    } else {
+        console.log(`  ✅ All evidence_highlights OK`);
+    }
+    
+    totalFixed += fixed;
+    totalFailed += failed;
+}
+
+console.log(`\n${'═'.repeat(50)}`);
+console.log(`🎉 Fixed: ${totalFixed}, Unfixable: ${totalFailed}`);

@@ -1,0 +1,2504 @@
+[
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_3",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Both 'に対して' and 'にとって' are grammatically correct and contextually plausible in the sentence. 'お客様に対して、最高のサービスを提供する。' means 'We provide the best service *to* our customers,' emphasizing the direction of the action. 'お客様にとって、最高のサービスを提供する。' means 'We provide the best service *for* our customers' (from their perspective or for their benefit), emphasizing the beneficiary or viewpoint. Both are natural ways to express the idea in Japanese.",
+    "alternative_valid": "にとって",
+    "display": "お客様 ___ 、最高のサービスを提供する。",
+    "choices": [
+      "にとって",
+      "に対して",
+      "にわたって",
+      "を通じて"
+    ],
+    "answers": [
+      "に対して"
+    ]
+  },
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_6",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice 'しかない' (shika nai) is also grammatically correct and contextually plausible, conveying a different but equally valid nuance. '彼の言い訳は聞くしかない' means 'I have no choice but to listen to his excuses,' which is a common sentiment. The original sentence lacks sufficient context to exclusively favor 'に堪えない' over 'しかない'.",
+    "alternative_valid": "しかない",
+    "display": "彼の言い訳は聞く ___ 。",
+    "choices": [
+      "に堪えない",
+      "にすぎない",
+      "しかない",
+      "を禁じ得ない"
+    ],
+    "answers": [
+      "に堪えない"
+    ]
+  },
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_10",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Both 'ばかりか' and 'にしても' can grammatically and contextually complete the sentence, albeit with slightly different nuances. The question asks for EXACTLY ONE unambiguous correct answer, which is not the case here.",
+    "alternative_valid": "にしても",
+    "display": "あの店は高い___、美味しくない。",
+    "choices": [
+      "ばかりか",
+      "ばかりに",
+      "からして",
+      "にしても"
+    ],
+    "answers": [
+      "ばかりか"
+    ]
+  },
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_2",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both \"からいうと\" and \"にしては\" are grammatically correct and contextually plausible in the blank, even though they introduce subtle nuances distinct from \"からして\". This violates the requirement for exactly one unambiguous correct answer.",
+    "alternative_valid": "からいうと",
+    "display": "彼の実力 ___ 、この程度の試験は簡単だろう。",
+    "choices": [
+      "からいうと",
+      "からして",
+      "にしても",
+      "にしては"
+    ],
+    "answers": [
+      "からして"
+    ]
+  },
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_8",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice \"以上\" is also grammatically and contextually correct when placed in the blank, forming \"知っている以上は、何でもお答えします。\" While \"限り\" emphasizes the scope or limit of knowledge (e.g., \"as far as I know, I will answer anything\"), \"以上\" emphasizes the consequence or commitment resulting from having knowledge (e.g., \"since I know, I will answer anything\"). Both interpretations are natural and plausible in this context, making the designated answer not uniquely correct.",
+    "alternative_valid": "以上",
+    "display": "知っている___は、何でもお答えします。",
+    "choices": [
+      "限り",
+      "だけあって",
+      "からには",
+      "以上"
+    ],
+    "answers": [
+      "限り"
+    ]
+  },
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_4",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice 'にわたって' (ni watatte) is also grammatically and contextually correct, conveying a meaning almost identical to the designated correct answer 'を問わず'. '世代を問わず' means 'regardless of generation', emphasizing that age is not a factor. '世代にわたって' means 'across generations' or 'spanning generations', emphasizing the scope of appeal. In the context of a song being loved by many people, both phrases effectively describe broad, cross-generational appeal and are often used interchangeably.",
+    "alternative_valid": "にわたって",
+    "display": "この歌は、世代 ___ 多くの人に愛されている。",
+    "choices": [
+      "を通じて",
+      "をめぐって",
+      "を問わず",
+      "にわたって"
+    ],
+    "answers": [
+      "を問わず"
+    ]
+  },
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_7",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Assuming the blank `___` represents the entire grammar pattern (e.g., `山田さん___珍しいミスだ`), the designated correct answer `にしては` (meaning 'considering it's Mr. Yamada, it's an unusual mistake') fits well. However, both `にしても` and `にしろ` can also form grammatically and contextually plausible sentences, albeit with a slightly different nuance. \n\n`山田さん **にしても**、珍しいミスだ。` (Even for Mr. Yamada, it's an unusual mistake.) This conveys a nuance of concession or emphasis, meaning that even taking Mr. Yamada into account (regardless of his usual performance), the mistake is still considered unusual. This meaning can significantly overlap with `にしては` if Mr. Yamada is typically very competent.\n\n`山田さん **にしろ**、珍しいミスだ。` (Even if it's Mr. Yamada, it's an unusual mistake.) Similar to `にしても`, this conveys a strong concessive meaning, which is also plausible and grammatically correct in this context.\n\nGiven the strict instruction to flag alternatives even with a slight nuance difference, both `にしても` and `にしろ` could be considered correct answers depending on the precise intended nuance.",
+    "alternative_valid": "にしても",
+    "display": "山田さん___しては、珍しいミスだ。",
+    "choices": [
+      "にしては",
+      "にしても",
+      "にしろ",
+      "にしたら"
+    ],
+    "answers": [
+      "にしては"
+    ]
+  },
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_13",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both 'して' (からして) and 'いうと' (からいうと) are grammatically and contextually correct in this sentence. 'からすれば', 'からして', and 'からいうと' are all standard N2-level grammar patterns used to express 'judging from' or 'based on' something, and they are largely interchangeable in this context, albeit with very subtle differences in nuance that do not render them incorrect.",
+    "alternative_valid": "して",
+    "display": "彼の実力から___、絶対に合格するだろう。",
+    "choices": [
+      "すれば",
+      "して",
+      "しては",
+      "いうと"
+    ],
+    "answers": [
+      "すれば"
+    ]
+  },
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_16",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice \"まで\" could also be grammatically and contextually correct, though with a different nuance. \"健康こそ一番だ\" emphasizes that health is *precisely* the most important thing. \"健康まで一番だ\" could mean \"even health is most important\" (implying health is one among several things considered most important, or an unexpected inclusion). While \"こそ\" is the most natural fit for the common idiom \"健康が一番だ,\" the strict instruction to flag even slightly different nuances means \"まで\" creates an ambiguity.",
+    "alternative_valid": "まで",
+    "display": "健康___一番だ。",
+    "choices": [
+      "こそ",
+      "さえ",
+      "まで",
+      "しか"
+    ],
+    "answers": [
+      "こそ"
+    ]
+  },
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_14",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both 'にしろ' and 'として' are grammatically correct and contextually plausible in the given sentence. While 'にしろ' (even for a child / regardless of being a child) and 'として' (as a child / in the capacity of a child) carry slightly different nuances, both result in a natural and understandable sentence conveying that it's dangerous for children to walk alone at night, making the question ambiguous for a single correct answer.",
+    "alternative_valid": "として",
+    "display": "子供___、一人で夜歩くのは危険だ。",
+    "choices": [
+      "にしろ",
+      "だからといって",
+      "として",
+      "において"
+    ],
+    "answers": [
+      "にしろ"
+    ]
+  },
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_19",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Both 'くらい' and 'こそ' can also be grammatically and contextually correct, fitting different nuances of strong negative sentiment. 'くらい' in particular is very close in meaning and usage to 'さえ' in this context.",
+    "alternative_valid": "くらい",
+    "display": "顔___見たくない。",
+    "choices": [
+      "さえ",
+      "しか",
+      "こそ",
+      "くらい"
+    ],
+    "answers": [
+      "さえ"
+    ]
+  },
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_11",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice 'だけに' could also be grammatically and contextually correct. While 'ばかりに' emphasizes that the preceding action was the direct, often regrettable, cause of a negative outcome (i.e., 'I was scolded *just because* I was a little late' or 'on account of being a little late'), 'だけに' emphasizes that the outcome is a natural or expected consequence of the preceding situation (i.e., 'I was scolded, and that was *expected/natural*, because I was a little late'). Being scolded for being late is a very common and often expected consequence in many contexts. Both interpretations are plausible for the given sentence.",
+    "alternative_valid": "だけに",
+    "display": "少し遅れた___、叱られた。",
+    "choices": [
+      "ばかりに",
+      "ばかりか",
+      "だけに",
+      "からには"
+    ],
+    "answers": [
+      "ばかりに"
+    ]
+  },
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_20",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice 'さえ' is also grammatically correct and conveys a very similar meaning to 'だけで' in this context. '考えただけで恐ろしい' (Just thinking about it is scary) and '考えたさえ恐ろしい' (Even thinking about it is scary) both express the idea that the act of thinking itself, without further action or experience, is enough to evoke fear. While 'だけで' emphasizes the minimal condition/extent and 'さえ' emphasizes an extreme/surprising case, their application here is highly overlapping. Furthermore, 'こそ' could also be considered grammatically correct ('考えたこそ恐ろしい' - 'It is precisely the thinking that is scary'), emphasizing the thought as the core reason for the fear, which is a plausible interpretation, though with a slightly different nuance than 'だけで'. However, 'さえ' is the most direct competitor in terms of nuanced meaning.",
+    "alternative_valid": "さえ",
+    "display": "考えた___恐ろしい。",
+    "choices": [
+      "だけで",
+      "さえ",
+      "しか",
+      "こそ"
+    ],
+    "answers": [
+      "だけで"
+    ]
+  },
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_18",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice 'といえば' could also be grammatically and contextually correct, albeit with a slightly different nuance. While 'にしても' directly translates to 'even if' or 'granted that', 'といえば' can be used to acknowledge a premise (often an excuse or a claimed state) and then assert something despite it. For example, '忙しいといえば、一言連絡くらいできるだろう' could be interpreted as 'If you're going to talk about/claim to be busy, (then even so) you should at least be able to send a brief message.' This function of 'といえば' carries a concessive meaning, similar to 'XといえばXだがY' (X is true, yes, but Y), making it a plausible alternative.",
+    "alternative_valid": "といえば",
+    "display": "忙しい___、一言連絡くらいできるだろう。",
+    "choices": [
+      "にしても",
+      "にしては",
+      "からして",
+      "といえば"
+    ],
+    "answers": [
+      "にしても"
+    ]
+  },
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_17",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "The choice 「のことなら」 could also be grammatically and contextually correct, creating a sentence with a slightly different but valid nuance. \n\nLet's analyze:\n1.  **彼のことだから、の計画だ、うまくいくはずだ。** (Designated Correct Answer)\n    *   Meaning: \"Knowing him (and his character/ability), it's his plan, so it's bound to succeed.\" This implies a strong causal link; his nature/reputation is the *reason* for the expected success. This is a very natural and common usage, fitting well with 「うまくいくはずだ」 (it's bound to succeed).\n\n2.  **彼のことなら、の計画だ、うまくいくはずだ。** (Alternative)\n    *   Meaning: \"If it's about him (or his involvement/expertise), it's his plan, it's bound to succeed.\" This implies a conditional or topical link; the success is expected *under the condition* that it pertains to him. This is also grammatically correct and forms a natural sentence in Japanese. For example, 「彼のことなら、うまくいくはずだ」 (If it's about him, it should succeed) is a common expression of confidence. The addition of 「の計画だ」 (his plan) further specifies what about him is expected to succeed.\n\nWhile 「のことだから」 emphasizes the *reason* and 「のことなら」 emphasizes the *condition/topic*, both lead to a logical and coherent statement of expected success regarding 'him' and 'his plan'. Given the instruction to flag even slightly different nuances, 「のことなら」 presents a valid alternative interpretation.",
+    "alternative_valid": "のことなら",
+    "display": "彼___の計画だ、うまくいくはずだ。",
+    "choices": [
+      "のことだから",
+      "のことか",
+      "のことなら",
+      "のことには"
+    ],
+    "answers": [
+      "のことだから"
+    ]
+  },
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_25",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both 「について」 and 「に対して」 are grammatically correct and contextually plausible, albeit with slightly different nuances. \n\n1.  **について (nitsuite)**: 環境問題**について**、話し合う。\n    *   Meaning: \"Let's discuss **about** environmental issues.\" This is the most direct and common way to express a general discussion on a topic.\n\n2.  **に対して (ni taishite)**: 環境問題**に対して**、話し合う。\n    *   Meaning: \"Let's discuss **in response to / regarding** environmental issues.\" This implies a discussion aimed at addressing, confronting, or finding solutions for the environmental issues. This is also a very natural and common usage, especially when talking about problems or challenges. For example, one might discuss *measures* against environmental problems: 「環境問題**に対して**、具体的な対策を話し合う。」 Even without 「具体的な対策」, 「話し合う」 itself can imply a discussion towards a resolution when paired with 「に対して」 in this context.\n\nSince both options create grammatically correct sentences that make logical sense within the broad context of 'discussing environmental issues', the question is ambiguous. An N2 question should ideally have only one unambiguously correct answer.",
+    "alternative_valid": "に対して",
+    "display": "環境問題___、話し合う。",
+    "choices": [
+      "について",
+      "にとって",
+      "に対して",
+      "にわたって"
+    ],
+    "answers": [
+      "について"
+    ]
+  },
+  {
+    "pool": "n2_particles",
+    "id": "n2_p_26",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "While 「にとって」 is the most natural and direct choice to express 'for young people, smartphones are a necessity' (from their perspective or as something essential to them), 「として」 could also be considered grammatically and contextually plausible, albeit with a slightly different nuance. 「若者として、スマホは必需品だ。」 would imply that in their capacity or role as young people, smartphones are a necessity. This is analogous to examples like 「医者として、患者の命を救うことが使命だ。」 (As a doctor, saving patients' lives is their mission.), where both 「にとって」 and 「として」 can sometimes convey similar ideas in specific contexts. Given the strict instruction 'if another choice could work even in a slightly different nuance, flag it', 「として」 creates an ambiguity.",
+    "alternative_valid": "として",
+    "display": "若者___、スマホは必需品だ。",
+    "choices": [
+      "にとって",
+      "について",
+      "に対して",
+      "として"
+    ],
+    "answers": [
+      "にとって"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_7",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "The choice '対抗' (たいこう) can also be grammatically and contextually plausible. While '対立' (たいりつ) is the most idiomatic and commonly used expression for conflicting opinions leading to no conclusion, '意見が対抗して' (opinions opposing/contending with each other) could also convey a situation where no consensus is reached due to active opposition or rivalry between viewpoints. The nuance is slightly different (対立 often describes a state of fundamental disagreement, while 対抗 implies more active contention or competition), but it is not strictly incorrect.",
+    "alternative_valid": "対抗",
+    "display": "意見が ___ して、結論が出ない。",
+    "choices": [
+      "対面",
+      "対抗",
+      "対立",
+      "対応"
+    ],
+    "answers": [
+      "対立"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_9",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both 根本的 (konponteki - fundamental, relating to the root cause) and 抜本的 (bapponteki - radical, drastic, uprooting the problem entirely) are highly appropriate in this context. Environmental protection often requires efforts that address the fundamental causes (根本的) and/or involve radical, thorough changes to existing systems (抜本的). '根本的な取り組み' is a very natural and common collocation, making it a strong alternative answer.",
+    "alternative_valid": "根本的",
+    "display": "環境保護のために ___ な取り組みが必要だ。",
+    "choices": [
+      "根本的",
+      "派生的",
+      "劇的",
+      "抜本的"
+    ],
+    "answers": [
+      "抜本的"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_10",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The sentence 'その話は単なる ___ にすぎない' translates to 'That story is merely ___'. The structure '単なる X にすぎない' is used to emphasize that X is only X and not anything more substantial, factual, or significant. While 憶測 (baseless speculation, rumor) is an excellent fit, conveying that the story lacks foundation, 推測 (conjecture, guess based on incomplete information) also fits grammatically and contextually. 'その話は単なる推測にすぎない' (That story is merely a conjecture) is a perfectly natural and commonly used phrase to indicate that a story is not a proven fact but an inference or guess, possibly with some basis but not definitive. Depending on the nuance intended for 'その話', 予測 (prediction) and 推理 (deduction) could also be plausibly inserted, as all four words represent types of information that can be dismissed as 'merely' what they are, lacking certainty or definitive proof. The question lacks sufficient context to unambiguously rule out these other strong contenders, especially 推測.",
+    "alternative_valid": "推測",
+    "display": "その話は単なる ___ にすぎない。",
+    "choices": [
+      "予測",
+      "推理",
+      "推測",
+      "憶測"
+    ],
+    "answers": [
+      "憶測"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_5",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "Both '施行' (coming into effect) and '執行' (enforcement) could grammatically and contextually fit the blank. While '施行' refers to the law becoming effective and is the most common interpretation for '新しい法律が先送りになった' (the new law itself being postponed), '執行' could also mean the postponement of the law's active enforcement by authorities, which is a perfectly plausible scenario. The sentence lacks the specific context to definitively rule out '執行' as an alternative.",
+    "alternative_valid": "執行",
+    "display": "新しい法律の ___ が先送りになった。",
+    "choices": [
+      "実行",
+      "執行",
+      "施行",
+      "履行"
+    ],
+    "answers": [
+      "施行"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_6",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both '考慮' (kōryo) and '同情' (dōjō) can also be grammatically and contextually correct in this blank. \n\n1.  **考慮 (kōryo)**: '考慮すべき事情' (circumstances that should be considered) is a perfectly natural and valid phrase. In the context of someone's lateness, 'consideration' very often implies considering for understanding or leniency, making it overlap significantly with '酌量'. While '酌量' is more specific to 'making allowances for mitigation/leniency', '考慮' is a broader term that encompasses it and works perfectly well here.\n2.  **同情 (dōjō)**: '同情すべき事情' (circumstances that should evoke sympathy) is also a grammatically correct and contextually plausible phrase. If the circumstances for his lateness were dire (e.g., a family emergency), they would indeed be '同情すべき' circumstances, and this would naturally lead to understanding or leniency for his lateness.",
+    "alternative_valid": "考慮",
+    "display": "彼の遅刻には ___ すべき事情があった。",
+    "choices": [
+      "考慮",
+      "配慮",
+      "酌量",
+      "同情"
+    ],
+    "answers": [
+      "酌量"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_12",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Both '微妙' (subtle/slight change) and '奇妙' (strange/peculiar change) are grammatically and contextually plausible in the given sentence without further context. The sentence '両国の関係に ___ な変化が生じた' can naturally accommodate either a subtle change or a strange change in the relationship between two countries. The choice '奇妙' works perfectly well.",
+    "alternative_valid": "奇妙",
+    "display": "両国の関係に ___ な変化が生じた。",
+    "choices": [
+      "巧妙",
+      "絶妙",
+      "奇妙",
+      "微妙"
+    ],
+    "answers": [
+      "微妙"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_14",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both \"温厚 (onkou)\" and \"温和 (onwa)\" are grammatically and contextually correct when describing a personality (性格) that makes someone liked by everyone (誰からも好かれる). While \"温厚\" often emphasizes deep-seated kindness and amiability, \"温和\" also perfectly conveys a gentle and mild disposition. The distinction is too subtle in this general context to declare only one as the unambiguous correct answer.",
+    "alternative_valid": "温和",
+    "display": "彼は ___ な性格で、誰からも好かれる。",
+    "choices": [
+      "温和",
+      "温厚",
+      "穏健",
+      "穏便"
+    ],
+    "answers": [
+      "温厚"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_17",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "While '傲慢' (arrogant) is an excellent fit, '怠慢' (negligent, lazy) also fits both grammatically and contextually. A '怠慢な態度' (negligent/lazy attitude) can very plausibly incur resentment from those around a person, especially if that negligence impacts others (e.g., in a work setting or shared responsibility). The sentence does not provide enough additional context to disambiguate between these two strong candidates.",
+    "alternative_valid": "怠慢",
+    "display": "彼の ___ な態度は周りの反感を買った。",
+    "choices": [
+      "傲慢",
+      "怠慢",
+      "自慢",
+      "過信"
+    ],
+    "answers": [
+      "傲慢"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_16",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Both '不足' (fusoku) and '逼迫' (hippaku) are grammatically correct and contextually appropriate, making the question ambiguous. \n\n1.  **不足 (fusoku):** Meaning 'insufficient' or 'lacking'. '予算が不足する' is a common and natural expression. If the budget is insufficient, it is perfectly logical to review the plan. (e.g., 「予算が不足し、計画を見直すことになった。」- The budget was insufficient, so we decided to review the plan.)\n2.  **逼迫 (hippaku):** Meaning 'tight', 'strained', or 'in straitened circumstances', especially regarding finances. '予算が逼迫する' is also a very common and natural expression. If the budget is tight/strained, reviewing the plan is a logical consequence. (e.g., 「予算が逼迫し、計画を見直すことになった。」- The budget became tight, so we decided to review the plan.)\n\nWhile '逼迫' implies a severe financial strain and '不足' implies a simple lack, both convey a negative state of the budget that would necessitate a plan review. There is no strong reason to exclude '不足' as incorrect in this context.",
+    "alternative_valid": "不足",
+    "display": "予算が ___ し、計画を見直すことになった。",
+    "choices": [
+      "不足",
+      "圧迫",
+      "切迫",
+      "逼迫"
+    ],
+    "answers": [
+      "逼迫"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_11",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The designated correct answer '頑として' (stubbornly, resolutely) works well. However, '断固として' (resolutely, firmly) and '毅然として' (resolutely, with dignity) are also grammatically correct and contextually plausible in this sentence, describing a firm refusal to yield the president's position. The sentence lacks sufficient context to unequivocally prefer '頑として' over the others.",
+    "alternative_valid": "断固",
+    "display": "彼は ___ として社長の座を譲らない。",
+    "choices": [
+      "断固",
+      "頑として",
+      "一向",
+      "毅然"
+    ],
+    "answers": [
+      "頑として"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_13",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both '精密 (seimitsu)' and '精巧 (seikō)' can grammatically and contextually complete the sentence. \n\n'精密な仕組み' (seimitsu na shikumi) translates to 'a precise/detailed mechanism'. This is a perfectly natural and common way to describe how a machine operates, emphasizing its accuracy and attention to fine detail. \n\n'精巧な仕組み' (seikō na shikumi) translates to 'an elaborate/intricate/exquisite mechanism'. This is also perfectly natural and common, emphasizing the skillful craftsmanship and intricate design of the mechanism. \n\nMany machines operate with mechanisms that are both 'precise' and 'elaborate/intricate'. The distinction between the two words in this specific context is too subtle to make one exclusively correct at the N2 level, thus leading to ambiguity.",
+    "alternative_valid": "精密",
+    "display": "この機械は ___ な仕組みで動いている。",
+    "choices": [
+      "精密",
+      "精算",
+      "精巧",
+      "精鋭"
+    ],
+    "answers": [
+      "精巧"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_20",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both 迅速 (jinsoku) and 早急 (sōkyū) can grammatically and contextually complete the sentence, leading to customer satisfaction. 迅速 implies a swift and efficient response, which naturally satisfies customers. 早急 implies an urgent or immediate response, which also satisfies customers, especially when dealing with issues. Both '迅速な対応' and '早急な対応' are common and natural Japanese phrases. The distinction in nuance (swift/efficient vs. urgent/immediate) is too subtle to make one unambiguously correct and the other incorrect for an N2 level question, especially when both lead to the stated outcome of customer satisfaction.",
+    "alternative_valid": "早急",
+    "display": "彼女の ___ な対応に客は満足した。",
+    "choices": [
+      "急速",
+      "快速",
+      "早急",
+      "迅速"
+    ],
+    "answers": [
+      "迅速"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_15",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both \"運命\" and \"命運\" can be grammatically and contextually correct in the blank. While \"命運\" (fate, fortune, especially implying prosperity/decline or success/failure) might be a more precise fit emphasizing the project's success or failure, \"運命\" (general fate, destiny) is also frequently used in contexts of entrusting responsibility for a project's future, and would not sound unnatural to a native speaker. Many sources treat these two words as having very close meanings, with \"命運\" often being a more specific nuance of \"運命\" focusing on the outcome or critical phase. Therefore, it is difficult to unequivocally state that \"運命\" is incorrect.",
+    "alternative_valid": "運命",
+    "display": "プロジェクトの ___ を彼に委ねた。",
+    "choices": [
+      "運命",
+      "宿命",
+      "天命",
+      "命運"
+    ],
+    "answers": [
+      "命運"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_18",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "While '競争' (competition) is the most natural and common choice for describing business rivalry, '闘争' (struggle, conflict) could also be grammatically and contextually correct with a slightly different nuance. In a particularly cutthroat or adversarial industry, the dynamic between companies might be described as a 'fierce struggle' (激しい闘争) rather than just 'fierce competition.' For example, '業界再編を巡る企業間の闘争' (the struggle between companies over industry restructuring) is a plausible usage. The sentence 'この業界は企業間の ___ が激しい' is broad enough to accommodate the nuance of a 'struggle' if the industry is characterized by intense, direct conflict beyond typical competition. This makes the question ambiguous as it allows for more than one potentially correct answer depending on the precise nuance intended.",
+    "alternative_valid": "闘争",
+    "display": "この業界は企業間の ___ が激しい。",
+    "choices": [
+      "競争",
+      "争闘",
+      "闘争",
+      "抗争"
+    ],
+    "answers": [
+      "競争"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_19",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The sentence \"予想外の出来事に ___ してしまった\" is too broad to definitively choose only one correct answer among the given options. While '狼狽' (panic, fluster) is a valid choice for an unexpected event, '動揺' (agitation, being shaken/upset) and '混乱' (confusion, mental disarray) are also grammatically and contextually sound. \n\n*   **狼狽 (rōbai)**: To become flustered, panicked, or lose one's composure due to an unexpected event. This is a strong fit.\n*   **動揺 (dōyō)**: To become emotionally agitated, shaken, or upset. An unexpected event very commonly causes emotional disturbance. '動揺' is a broader term, and if one is '狼狽' (panicked), they are also by definition '動揺' (agitated). It's hard to argue that '動揺' is incorrect here.\n*   **混乱 (konran)**: To become confused or disoriented. An unexpected event can easily lead to a state of mental confusion, making one unable to think clearly or understand the situation. This is also a strong fit.\n*   **当惑 (tōwaku)**: To be perplexed, embarrassed, or at a loss. While possible depending on the specific nature of the 'unexpected event' (e.g., an unexpected, awkward question), it's slightly less universally applicable than '動揺' or '混乱' for a general '出来事'.\n\nGiven the lack of specific context for \"予想外の出来事\" and the broad applicability of \"動揺\" and \"混乱\" to situations involving unexpected events, multiple choices could be considered correct.",
+    "alternative_valid": "動揺, 混乱",
+    "display": "予想外の出来事に ___ してしまった。",
+    "choices": [
+      "混乱",
+      "動揺",
+      "狼狽",
+      "当惑"
+    ],
+    "answers": [
+      "狼狽"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_30",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "The phrase \"___ からやり直す\" can correctly and naturally be completed with \"始め\", \"ゼロ\", or \"白紙\". All three form common and idiomatic expressions meaning 'to redo from the beginning/scratch/a blank slate' and fit the context of revising a '計画' (plan) perfectly. There is no subtle nuance or grammatical constraint in the sentence that would make '白紙' uniquely correct.",
+    "alternative_valid": "ゼロ",
+    "display": "この計画は ___ からやり直す必要がある。",
+    "choices": [
+      "始め",
+      "ゼロ",
+      "白紙",
+      "更地"
+    ],
+    "answers": [
+      "白紙"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_29",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "The choice '当然' (touzen) can also be grammatically and contextually correct when paired with 'として'. '当然として' means 'as a matter of course' or 'as expected/natural'. For example, if the person was known to be sick, or had a prior engagement, their absence would be '当然として'. This provides a perfectly valid alternative meaning to '忽然として' (suddenly/mysteriously, as if vanished), making the designated answer not uniquely correct without further context.",
+    "alternative_valid": "当然",
+    "display": "彼は ___ として会議に現れなかった。",
+    "choices": [
+      "偶然",
+      "当然",
+      "突然",
+      "忽然"
+    ],
+    "answers": [
+      "忽然"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_28",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The designated answer '感無量' (overwhelmed with emotion) is grammatically and contextually correct with 'の涙を流した'. However, '感動' (deeply moved/touched) and '感謝' (gratitude) also form perfectly natural and common collocations with 'の涙を流した' ('感動の涙を流した' - shed tears of being moved, '感謝の涙を流した' - shed tears of gratitude). Without further context, the question allows for multiple grammatically and contextually correct answers, making it ambiguous.",
+    "alternative_valid": "感動",
+    "display": "彼女は ___ の涙を流した。",
+    "choices": [
+      "感無量",
+      "感慨",
+      "感動",
+      "感謝"
+    ],
+    "answers": [
+      "感無量"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_25",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Multiple choices are grammatically and contextually correct, differing only in nuance. Without additional context, it's impossible to select exactly one unambiguous answer. All options refer to different facets of established company principles, rules, or standards, and violating any of them can be described as '___ に反する行為'. Specifically, '規則' and '規律' are very strong alternatives.",
+    "alternative_valid": "規則",
+    "display": "会社の ___ に反する行為だ。",
+    "choices": [
+      "規律",
+      "規範",
+      "規則",
+      "規約"
+    ],
+    "answers": [
+      "規範"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_27",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "While '旋風を巻き起こした' is a common and excellent fit (meaning 'caused a sensation/stir'), '台風を巻き起こした' is also grammatically correct and could be contextually appropriate if the new product's announcement caused a major, disruptive upheaval in the industry (meaning 'caused a typhoon/major upheaval'). The nuance is different ('sensation' vs. 'upheaval'), but the sentence doesn't provide enough context to definitively rule out the stronger impact implied by '台風'.",
+    "alternative_valid": "台風",
+    "display": "新製品の発表は業界に ___ を巻き起こした。",
+    "choices": [
+      "台風",
+      "強風",
+      "旋風",
+      "突風"
+    ],
+    "answers": [
+      "旋風"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_22",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice '努力' (effort) is also grammatically and contextually correct. '彼の努力ぶりには頭が下がる' (I admire his efforts) is a natural and common expression. While '奮闘' emphasizes the struggle against difficulties, '努力' refers to general effort, which, when significant ('ぶり'), is certainly admirable and can elicit respect ('頭が下がる'). The nuance difference is not strong enough to make '努力' unambiguously incorrect.",
+    "alternative_valid": "努力",
+    "display": "彼の ___ ぶりには頭が下がる。",
+    "choices": [
+      "奮闘",
+      "努力",
+      "格闘",
+      "悪戦"
+    ],
+    "answers": [
+      "奮闘"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_21",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "While '枯渇' (depletion, drying up) is an excellent fit for '資源' (resources) and forms the common phrase '資源の枯渇' (resource depletion), '欠乏' (scarcity, lack) also grammatically and contextually fits the sentence. '資源が欠乏している現代社会' (modern society where resources are scarce/lacking) describes a real and relevant problem of modern society. Although '枯渇' emphasizes the process of running out and the resulting emptiness, and '欠乏' emphasizes the state of insufficiency, both are highly relevant to the context of '資源' in '現代社会'. Given the strict instruction to flag if another choice could work even with a slightly different nuance, '欠乏' serves as a plausible alternative.",
+    "alternative_valid": "欠乏",
+    "display": "資源が ___ している現代社会。",
+    "choices": [
+      "消滅",
+      "枯死",
+      "枯渇",
+      "欠乏"
+    ],
+    "answers": [
+      "枯渇"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_26",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "Both \"糸口\" (itoguchi - clue, lead, initial step) and \"出口\" (deguchi - way out, exit, solution) are grammatically correct and contextually plausible in the sentence \"問題解決の ___ が見えてきた。\" While they carry slightly different nuances, both phrases are commonly used in Japanese to express a positive development in resolving a problem. \"糸口が見えてきた\" suggests finding a starting point or a clue to begin solving the problem, whereas \"出口が見えてきた\" suggests seeing a clear path to the solution or the end of the difficult situation. Given the strict instruction that even a slightly different nuance should be flagged if another choice could work, \"出口\" functions as a valid alternative.",
+    "alternative_valid": "出口",
+    "display": "問題解決の ___ が見えてきた。",
+    "choices": [
+      "出口",
+      "窓口",
+      "糸口",
+      "入口"
+    ],
+    "answers": [
+      "糸口"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab",
+    "id": "n2_cv_23",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "While 「改ざん」(kaizan - falsification, tampering with malicious intent) is an excellent and strong fit for 「絶対に許されない」(absolutely unforgivable), 「改変」(kaihen - alteration, modification) is also grammatically correct and contextually plausible. When 「データの改変」is paired with 「絶対に許されない」, it naturally takes on the nuance of unauthorized or improper alteration of data, which is indeed a grave and unforgivable act in contexts of data integrity and security. Therefore, an N2 learner might plausibly choose 「改変」and still be considered correct based on common usage in security contexts where any unauthorized data alteration is prohibited.",
+    "alternative_valid": "改変",
+    "display": "データの ___ は絶対に許されない。",
+    "choices": [
+      "改造",
+      "改変",
+      "改ざん",
+      "改訂"
+    ],
+    "answers": [
+      "改ざん"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction",
+    "id": "n2_gd_1",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Multiple choices can grammatically and contextually complete the sentence, leading to different but plausible nuances. '食べかねない' and '食べずにはいられない' are also very strong contenders.",
+    "alternative_valid": "食べかねない",
+    "display": "こんなに美味しいケーキ、一人で全部 ___ 。",
+    "choices": [
+      "食べきれない",
+      "食べかねない",
+      "食べざるを得ない",
+      "食べずにはいられない"
+    ],
+    "answers": [
+      "食べきれない"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction",
+    "id": "n2_gd_2",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Both 「～からして」 and 「～から見ると」 are grammatically correct and contextually appropriate to express 'judging from/based on' in this sentence, leading to two valid answers. Both expressions are commonly used at the N2 level to draw a conclusion from a given fact or observation.",
+    "alternative_valid": "みると",
+    "display": "彼の態度から ___ 、私に腹を立てているのは明らかだ。",
+    "choices": [
+      "いって",
+      "して",
+      "みると",
+      "しても"
+    ],
+    "answers": [
+      "して"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction",
+    "id": "n2_gd_9",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice 'からして' could also be grammatically and contextually correct, albeit with a slightly different nuance. While 'だけあって' expresses that the skill is 'as expected from a professional', 'からして' could mean 'judging from the fact that he is a professional, he has amazing skill' (similar to だけあって) or 'even for a professional, he has amazing skill' (implying exceptional skill even at that level). Both interpretations are plausible and grammatically sound.",
+    "alternative_valid": "からして",
+    "display": "彼はプロ ___ 素晴らしい技術を持っている。",
+    "choices": [
+      "だけあって",
+      "につれて",
+      "を問わず",
+      "からして"
+    ],
+    "answers": [
+      "だけあって"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction",
+    "id": "n2_gd_7",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Multiple choices are grammatically and contextually correct, leading to ambiguity. '押し切って' (to push through/overcome opposition), 'よそに' (to disregard/ignore opposition), and 'もかまわず' (without caring about opposition) all convey the meaning of making a decision despite parental objection and are highly natural in this context. The nuance differences between these options are too subtle to make only one unambiguously correct without further clarifying context.",
+    "alternative_valid": "よそに",
+    "display": "親の反対を ___ 留学を決意した。",
+    "choices": [
+      "問わず",
+      "よそに",
+      "押し切って",
+      "もかまわず"
+    ],
+    "answers": [
+      "押し切って"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction",
+    "id": "n2_gd_14",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "'わけは' is also a grammatically correct and contextually natural fit, conveying almost the identical meaning to 'のは'. Both '病気になったのは、無理をしていたからだ。' and '病気になったわけは、無理をしていたからだ。' are valid explanations for the illness, making the distinction for an N2 exam very difficult and potentially unfair. 'のは' nominalizes the preceding clause to make it the topic whose reason is given, while 'わけは' explicitly states the 'reason' or 'circumstance' of the preceding clause. In this explanatory structure (XはYからだ), their functions largely overlap.",
+    "alternative_valid": "わけは",
+    "display": "病気になった ___ 、無理をしていたからだ。",
+    "choices": [
+      "のは",
+      "わけは",
+      "ことには",
+      "からには"
+    ],
+    "answers": [
+      "のは"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction",
+    "id": "n2_gd_17",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Both 'かいがあって' and 'せいか' are grammatically and contextually correct in this sentence, though with slightly different nuances. 'かいがあって' implies that the efforts were rewarded or paid off (My efforts were rewarded, so I passed). 'せいか' implies that the efforts were a probable cause for the positive outcome (Perhaps because I worked hard, I passed). 'せいか' can be used for positive outcomes to express a likely reason, not just negative ones. Therefore, the question does not have exactly one unambiguous correct answer.",
+    "alternative_valid": "せいか",
+    "display": "努力した ___ 、合格できた。",
+    "choices": [
+      "せいか",
+      "かいがあって",
+      "ばかりに",
+      "からには"
+    ],
+    "answers": [
+      "かいがあって"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction",
+    "id": "n2_gd_18",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "While 'ばかりに' is the most direct and standard choice to express a negative consequence resulting from '油断した' (being careless), 'おかげで' can also be grammatically and contextually correct if interpreted with a sarcastic nuance. '油断したおかげで、試合に負けてしまった' (Thanks to being careless, I lost the game) is a plausible, albeit sarcastic, way to attribute the negative outcome.",
+    "alternative_valid": "おかげで",
+    "display": "油断した ___ 、試合に負けてしまった。",
+    "choices": [
+      "おかげで",
+      "ばかりに",
+      "くせに",
+      "わりに"
+    ],
+    "answers": [
+      "ばかりに"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction",
+    "id": "n2_gd_11",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "While 'おそれがある' is the most natural and direct fit, '一方だ' could also be considered grammatically and contextually correct, albeit with a slightly different nuance. 'このままでは失敗する一方だと心配している' could mean 'I'm worried that if things continue like this, we'll increasingly only fail / things will only get worse and lead to failure,' expressing concern about an escalating negative trend or an increasing inevitability of failure. This interpretation makes '一方だ' a plausible, though less precise, alternative.",
+    "alternative_valid": "一方だ",
+    "display": "このままでは失敗する ___ と心配している。",
+    "choices": [
+      "べきだ",
+      "おそれがある",
+      "わけがない",
+      "一方だ"
+    ],
+    "answers": [
+      "おそれがある"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction",
+    "id": "n2_gd_13",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Both 'わりに' and 'せいで' can also be grammatically and contextually correct. 'わりに' implies a discrepancy ('considering he knows, he doesn't tell'), and 'せいで' suggests the knowledge is the cause of not telling ('because he knows, he doesn't tell'). Both scenarios can logically lead to the speaker's '憎い', thus making the question ambiguous as there is more than one plausible answer.",
+    "alternative_valid": "わりに",
+    "display": "知っている ___ 、教えてくれない彼が憎い。",
+    "choices": [
+      "わりに",
+      "くせに",
+      "おかげで",
+      "せいで"
+    ],
+    "answers": [
+      "くせに"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction",
+    "id": "n2_gd_19",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both \"うえに\" and \"ばかりか\" can grammatically and contextually fit the blank to convey that the road is narrow and additionally has high traffic. \"うえに\" indicates a simple addition of facts of the same polarity (both negative here). \"ばかりか\" indicates \"not only X but also Y,\" often with an intensifying nuance, implying Y is an additional, often more significant or problematic aspect. In the context of a road being narrow and having high traffic, both interpretations are valid and natural. The high traffic on a narrow road is indeed a more problematic situation, making the intensifying nuance of \"ばかりか\" also highly appropriate. This overlap in meaning for this specific sentence makes it ambiguous.",
+    "alternative_valid": "ばかりか",
+    "display": "この道は狭い ___ 、交通量が多い。",
+    "choices": [
+      "反面",
+      "うえに",
+      "ばかりか",
+      "かわりに"
+    ],
+    "answers": [
+      "うえに"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction",
+    "id": "n2_gd_15",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "While 'はずがない' perfectly expresses strong disbelief or impossibility ('There's no way that serious guy would lie'), 'わけにはいかない' can also be grammatically and contextually acceptable, albeit with a slightly different nuance. 'あの真面目な彼が嘘をつくわけにはいかない' means 'That serious guy cannot/must not lie,' implying that due to his earnest character and principles, lying is something he cannot bring himself to do or is fundamentally against his nature. In this context, it functions similarly to express that he wouldn't lie or it's unthinkable for him to lie, which is very close in meaning to 'はずがない'. The distinction between logical impossibility ('はずがない') and impossibility due to internal constraint/principle ('わけにはいかない') is subtle here, making both plausible in expressing the speaker's conviction about the serious person's character.",
+    "alternative_valid": "わけにはいかない",
+    "display": "あの真面目な彼が嘘をつく ___ 。",
+    "choices": [
+      "わけにはいかない",
+      "はずがない",
+      "ところだ",
+      "一方だ"
+    ],
+    "answers": [
+      "はずがない"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction",
+    "id": "n2_gd_26",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choices 'はずか' and 'わけか' can also function as grammatically and contextually correct rhetorical expressions for strong negation or refusal in this sentence, similar to 'ものか'. All three convey the speaker's firm determination not to go again.",
+    "alternative_valid": "はずか",
+    "display": "あんな店、二度と行く ___ 。",
+    "choices": [
+      "はずか",
+      "ものか",
+      "わけか",
+      "ことか"
+    ],
+    "answers": [
+      "ものか"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction",
+    "id": "n2_gd_28",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "The question is ambiguous because at least two other choices, besides the designated correct one, are grammatically correct and contextually plausible, each providing a different but valid nuance to the sentence. Both '涙 (なみだ)' and '昔 (むかし)' form common and idiomatic phrases with 'ながらに'.\n\n1.  **居 (い)**: 「彼は**居ながらに**、全てを知っていた。」 (He knew everything without leaving his place/without moving.) - This is a valid and common usage.\n2.  **涙 (なみだ)**: 「彼は**涙ながらに**、全てを知っていた。」 (He knew everything while shedding tears.) - This is also a valid and common usage, expressing the emotional state accompanying his knowledge.\n3.  **昔 (むかし)**: 「彼は**昔ながらに**、全てを知っていた。」 (He knew everything in the traditional way/as in the old days.) - This is likewise a valid and common usage, implying traditional or innate knowledge.\n\nSince the sentence '彼は ___ ながらに、全てを知っていた。' is open to multiple interpretations without further context, and all three options lead to grammatically sound and contextually meaningful sentences, the question does not have a single unambiguous correct answer.",
+    "alternative_valid": "涙",
+    "display": "彼は ___ ながらに、全てを知っていた。",
+    "choices": [
+      "居",
+      "知ら",
+      "昔",
+      "涙"
+    ],
+    "answers": [
+      "居"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction",
+    "id": "n2_gd_30",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Multiple choices are grammatically correct and contextually appropriate, conveying the meaning 'judging from his way of speaking.' Specifically, 'いうと,' 'すれば,' and '見ると' are also perfectly natural and common ways to express the basis for a judgment in this sentence, similar to 'して.' While 'して' can sometimes carry a nuance of 'even from (this example)' or 'starting with (this example),' the core meaning of 'judging from' is shared by all these options in this context, making them interchangeable from a functional standpoint in a multiple-choice question.",
+    "alternative_valid": "いうと",
+    "display": "彼の話し方から ___ 、外国人に違いない。",
+    "choices": [
+      "して",
+      "いうと",
+      "すれば",
+      "見ると"
+    ],
+    "answers": [
+      "して"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction",
+    "id": "n2_gd_23",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "While「からすれば」is the most natural and idiomatic choice for expressing a judgment or conclusion based on a premise ('judging from his ability'), 「からいうと」could also be grammatically and contextually understood, albeit with a slightly different nuance. 「からいうと」means 'speaking from the viewpoint of' or 'from the perspective of', and '彼の実力からいうと、合格は間違いない' could be interpreted as 'Speaking from the perspective of his ability, there is no doubt he will pass.' Although less natural than 「からすれば」 for this specific type of direct inference, it is not fundamentally incorrect or nonsensical. In a strict N2 exam setting, if another option is plausible even with a nuance shift, the question is ambiguous.",
+    "alternative_valid": "からいうと",
+    "display": "彼の実力 ___ 、合格は間違いない。",
+    "choices": [
+      "からすれば",
+      "からいうと",
+      "のもとで",
+      "をめぐって"
+    ],
+    "answers": [
+      "からすれば"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction",
+    "id": "n2_gd_25",
+    "verdict": "WRONG_ANSWER",
+    "confidence": 10,
+    "issue": "The designated answer 'つつ' is grammatically incorrect in this blank. 'つつ' must directly follow the 連用形 (masu-stem) of a verb (e.g., '話しつつ'). It cannot follow a phrase ending in 'ながら' like '話しながら'. The choice 'も' would form '話しながらも', which is a grammatically correct and contextually natural construction meaning 'even while talking on the phone, I still take notes (despite the difficulty/distraction)'.",
+    "alternative_valid": "も",
+    "display": "電話で話しながら ___ 、メモを取る。",
+    "choices": [
+      "も",
+      "つつ",
+      "ながらに",
+      "すら"
+    ],
+    "answers": [
+      "つつ"
+    ]
+  },
+  {
+    "pool": "n2_business",
+    "id": "n2_wk_8",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "The choice 'お分かり' (owakari) is also grammatically and contextually correct. While 'ご存知' means 'to know' (awareness of facts), 'お分かり' means 'to understand' (comprehension of facts/situation). Both are common honorific expressions used to inquire about someone else's knowledge or understanding regarding a matter. Depending on the exact nature of '先日の件', either 'Does Mr. Yamada know?' or 'Does Mr. Yamada understand?' could be equally appropriate. Given the strict instruction to flag even slight nuance differences, the existence of another grammatically sound and contextually plausible answer makes the question ambiguous.",
+    "alternative_valid": "お分かり",
+    "display": "先日の件ですが、山田様は___でしょうか。",
+    "choices": [
+      "ご存知",
+      "存じ上げ",
+      "お知り",
+      "お分かり"
+    ],
+    "answers": [
+      "ご存知"
+    ]
+  },
+  {
+    "pool": "n2_business",
+    "id": "n2_wk_5",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Choice 'お知りです' is also a grammatically correct and contextually appropriate honorific form to ask about the listener's knowledge. While 'ご存じです' is the most common and standard expression in this context, 'お知りです' (derived from the honorific verb 'お知りになる') is also valid. This leads to two possible correct answers.",
+    "alternative_valid": "お知りです",
+    "display": "田中様は、新しいプロジェクトの責任者が山田部長に決まったことは ___ か。",
+    "choices": [
+      "ご存じです",
+      "存じ上げています",
+      "お知りです",
+      "知っています"
+    ],
+    "answers": [
+      "ご存じです"
+    ]
+  },
+  {
+    "pool": "n2_business",
+    "id": "n2_wk_10",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Both '伺う' and '参る' are grammatically and contextually correct humble verbs for the speaker visiting the listener's company. In this specific sentence, both choices are natural and commonly used in business Japanese.",
+    "alternative_valid": "参る",
+    "display": "明日、午後3時に御社へ___予定です。",
+    "choices": [
+      "伺う",
+      "参る",
+      "いらっしゃる",
+      "お越しになる"
+    ],
+    "answers": [
+      "伺う"
+    ]
+  },
+  {
+    "pool": "n2_business",
+    "id": "n2_wk_4",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "The choice 'くださいます' is also grammatically correct and contextually appropriate, serving as a highly natural and polite request form similar to 'いただけます' in this sentence structure. Both 'ご確認いただけますと幸いです' and 'ご確認くださいますと幸いです' are common expressions in Japanese for polite requests.",
+    "alternative_valid": "くださいます",
+    "display": "大変恐縮ですが、こちらの書類をご確認 ___ と幸いです。",
+    "choices": [
+      "いただけます",
+      "くださいます",
+      "なさいます",
+      "いただきます"
+    ],
+    "answers": [
+      "いただけます"
+    ]
+  },
+  {
+    "pool": "n2_business",
+    "id": "n2_wk_2",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "While '拝見いたしました' is the most natural and direct humble expression for 'I saw/reviewed [it]' in this context, '見させていただきました' could also be considered grammatically and contextually correct by expressing humility and gratitude for the opportunity to see the proposal. The '〜させていただく' construction is often used to show respect and express gratitude for being allowed to do something, or for performing an action that might be for the other party's benefit or convenience. Although its nuance is slightly different (emphasizing the 'being allowed/given the opportunity' aspect rather than just 'humbly seeing'), it is a plausible humble expression for the speaker's action and is frequently heard in business Japanese, even if sometimes seen as overused or slightly less precise than '拝見する'. Given the strict instruction to flag alternatives even with slight nuance differences, this choice creates ambiguity.",
+    "alternative_valid": "見させていただきました",
+    "display": "お送りいただいた企画書、たしかに ___ 。内容を確認後、改めてご連絡いたします。",
+    "choices": [
+      "拝見いたしました",
+      "ご覧になりました",
+      "見させていただきました",
+      "お見えになりました"
+    ],
+    "answers": [
+      "拝見いたしました"
+    ]
+  },
+  {
+    "pool": "n2_business",
+    "id": "n2_wk_1",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Multiple choices are grammatically and contextually correct honorifics that fit the blank. Both 'お話しになっ' (from お話しになる, honorific for 話す) and '言われ' (from 言われる, honorific for 言う) are valid and natural in this context, besides the designated correct answer 'おっしゃっ' (from おっしゃる, honorific for 言う). The nuance difference between '言う' (to say/state) and '話す' (to talk/discuss) is negligible in the context of '件' (matter/topic) at a meeting.",
+    "alternative_valid": "お話しになっ",
+    "display": "先日の会議で部長が ___ ていた件ですが、進捗はいかがでしょうか。",
+    "choices": [
+      "おっしゃっ",
+      "申し",
+      "言われ",
+      "お話しになっ"
+    ],
+    "answers": [
+      "おっしゃっ"
+    ]
+  },
+  {
+    "pool": "n2_business",
+    "id": "n2_wk_9",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both `お確かめ` and `ご覧` are grammatically correct and contextually plausible choices for requesting someone to review the content of an attached file. \n\n1.  **お確かめ**: This choice (honorific of 確かめる, 'to verify/confirm') is extremely close in meaning and usage to `ご確認` (honorific of 確認, 'to confirm/check'). In many business contexts, they are interchangeable when asking someone to review or verify information. For example, `お確かめいただけますでしょうか` is a perfectly natural and polite request, just like `ご確認いただけますでしょうか`.\n2.  **ご覧**: This choice (honorific of 見る, 'to see/look at') is also grammatically correct. While `ご覧` suggests a more general 'viewing' or 'looking' compared to `ご確認`'s 'checking' or 'confirming', asking someone to 'look at the content of an attached file' (`添付ファイルの内容をご覧いただけますでしょうか`) is a very common and appropriate request. The suitability depends on whether the sender intends the recipient to merely view/read or actively verify/confirm, but without further context, both interpretations are valid for an attachment.\n\nGiven the strict instruction to flag choices that could work even in a slightly different nuance, the presence of `お確かめ` (which is almost synonymous) and `ご覧` (which is functionally appropriate) makes the designated answer not uniquely correct.",
+    "alternative_valid": "お確かめ",
+    "display": "添付ファイルの内容を___いただけますでしょうか。",
+    "choices": [
+      "ご確認",
+      "ご拝見",
+      "ご覧",
+      "お確かめ"
+    ],
+    "answers": [
+      "ご確認"
+    ]
+  },
+  {
+    "pool": "n2_business",
+    "id": "n2_wk_3",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The subject of the sentence is not specified, leading to ambiguity regarding the correct keigo (honorific/humble language) usage. If the implied subject is the speaker, '伺います' (humble form for 'to go/visit') is correct. However, if the implied subject is a revered third party (e.g., the speaker's superior, a client), then 'いらっしゃいます' or 'お越しになります' (both honorific forms for 'to come/go') would be grammatically and contextually correct. Without clearer context, more than one choice could be considered valid.",
+    "alternative_valid": "いらっしゃいます",
+    "display": "それでは、明日の15時に貴社へ ___ 。",
+    "choices": [
+      "伺います",
+      "いらっしゃいます",
+      "お越しになります",
+      "参られます"
+    ],
+    "answers": [
+      "伺います"
+    ]
+  },
+  {
+    "pool": "n2_business",
+    "id": "n2_wk_7",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The phrase \"そのように\" (in that way / accordingly) refers to an unspecified prior context. Depending on what action was previously discussed or requested (e.g., making specific arrangements vs. general preparations), both \"手配\" and \"準備\" (and potentially \"用意\") could be grammatically and contextually correct in the blank. Without additional context, the intended nuance is unclear, making the question ambiguous.",
+    "alternative_valid": "準備",
+    "display": "承知いたしました。では、そのように___いたします。",
+    "choices": [
+      "手配",
+      "準備",
+      "用意",
+      "計画"
+    ],
+    "answers": [
+      "手配"
+    ]
+  },
+  {
+    "pool": "n2_business",
+    "id": "n2_wk_19",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Both '伺う' and '参る' are grammatically correct and contextually appropriate humble forms for the speaker going to the listener's company. '伺う' specifically means 'to visit/inquire (humbly)', while '参る' is a general humble verb for 'to go/come'. In a business context like this, both are commonly used and perfectly acceptable to express the speaker's plan to go to the listener's company.",
+    "alternative_valid": "参る",
+    "display": "明日の14時に、御社に ___ 予定でございます。",
+    "choices": [
+      "伺う",
+      "いらっしゃる",
+      "参る",
+      "お越しになる"
+    ],
+    "answers": [
+      "伺う"
+    ]
+  },
+  {
+    "pool": "n2_business",
+    "id": "n2_wk_14",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "The choice 'どうか' is also grammatically and contextually correct in this blank, carrying a very similar nuance to '何卒' (an earnest, humble request for cooperation). Both '何卒よろしくお願い申し上げます' and 'どうかよろしくお願い申し上げます' are standard, polite expressions in formal Japanese, especially following a humble opening like 'お忙しいところ恐縮ですが'. This makes the question have at least two correct answers.",
+    "alternative_valid": "どうか",
+    "display": "お忙しいところ恐縮ですが、___ よろしくお願い申し上げます。",
+    "choices": [
+      "何卒",
+      "どうぞ",
+      "ぜひとも",
+      "どうか"
+    ],
+    "answers": [
+      "何卒"
+    ]
+  },
+  {
+    "pool": "n2_business",
+    "id": "n2_wk_18",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both 'お願い申し上げます' and 'お願いいたします' are grammatically correct and contextually appropriate, forming standard polite closing phrases for a request. While 'お願い申し上げます' expresses a slightly higher degree of humility/formality than 'お願いいたします', both are commonly used in business settings for formal requests. The sentence 'ご確認のほど、何とぞよろしくお願いいたします' is perfectly natural and correct, making the question ambiguous as it has two viable answers.",
+    "alternative_valid": "お願いいたします",
+    "display": "お忙しいところ恐縮ですが、ご確認のほど、何とぞよろしく ___ 。",
+    "choices": [
+      "お願い申し上げます",
+      "お越しください",
+      "ご参照ください",
+      "お願いいたします"
+    ],
+    "answers": [
+      "お願い申し上げます"
+    ]
+  },
+  {
+    "pool": "n2_business",
+    "id": "n2_wk_11",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "The choice \"言われた\" is also grammatically and contextually correct. \"言われた\" is a valid respectful passive form (尊敬語の受け身形) used to describe the actions of a superior, similar to specific honorific verbs like \"おっしゃった\". Both convey respect and fit the context of \"As the manager said...\". Therefore, the question has two correct answers.",
+    "alternative_valid": "言われた",
+    "display": "部長が会議で ___ ように、来週から新しいプロジェクトが始まります。",
+    "choices": [
+      "おっしゃった",
+      "申した",
+      "言われた",
+      "話された"
+    ],
+    "answers": [
+      "おっしゃった"
+    ]
+  },
+  {
+    "pool": "n2_business",
+    "id": "n2_wk_16",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "While '拝受いたしました' (I humbly received it) is the most direct and common response to acknowledge receipt of a sent document, '拝見いたしました' (I humbly saw/read it) is also grammatically correct and contextually plausible. The sentence '先日お送りいただいた資料、確かに ___ 。誠にありがとうございました。' could naturally be completed by confirming either the receipt or the reading/viewing of the document, followed by thanks. Confirming one has 'read' the document implicitly means it was 'received'. Given the instruction to flag even slightly different nuances, '拝見いたしました' presents a valid alternative.",
+    "alternative_valid": "拝見いたしました",
+    "display": "先日お送りいただいた資料、確かに ___ 。誠にありがとうございました。",
+    "choices": [
+      "拝受いたしました",
+      "頂戴になりました",
+      "お受け取りになりました",
+      "拝見いたしました"
+    ],
+    "answers": [
+      "拝受いたしました"
+    ]
+  },
+  {
+    "pool": "n2_business",
+    "id": "n2_wk_20",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Choice '見られましたか' (Mi-raremashita ka) is grammatically and contextually plausible as an honorific form of '見る' (to see/read). While 'ご覧になりましたか' is generally considered the more appropriate and polite honorific for a superior (課長) in a business context, the '~れる/られる' form is a recognized type of honorific (尊敬語). Therefore, '見られましたか' could also be considered a correct, albeit slightly less formal/polite, way to ask the question, making the designated correct answer not uniquely unambiguous.",
+    "alternative_valid": "見られましたか",
+    "display": "課長、先日お渡しした企画書は、もう ___ でしょうか。",
+    "choices": [
+      "ご覧になりましたか",
+      "拝見しましたか",
+      "見られましたか",
+      "お見になりましたか"
+    ],
+    "answers": [
+      "ご覧になりましたか"
+    ]
+  },
+  {
+    "pool": "n2_business",
+    "id": "n2_wk_12",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both \"拝見いたしました\" and \"見させていただきました\" are grammatically correct humble/polite forms used by the speaker to indicate they have seen the document. While \"拝見いたしました\" is a standard humble verb, \"見させていただきました\" (from 見る + させていただく) implies a nuance of being 'allowed' to see it or seeing it 'with gratitude/humility'. In a business context where one receives a document, both are acceptable ways to politely state 'I saw it'. The subsequent phrase 'ご確認いただけますと幸いです' (I would appreciate it if you could confirm it) works equally well after either choice, as both indicate the speaker has processed the document and now requires further action/clarification from the sender. The nuance difference is too subtle to make one definitively incorrect while the other is correct, especially for an N2 level question which usually focuses on clearer distinctions in keigo usage (e.g., honorific vs. humble, or incorrect usage).",
+    "alternative_valid": "見させていただきました",
+    "display": "先日お送りいただいた資料、確かに ___ 。ご多忙の折とは存じますが、ご確認いただけますと幸いです。",
+    "choices": [
+      "拝見いたしました",
+      "ご覧になりました",
+      "見させていただきました",
+      "お見えになりました"
+    ],
+    "answers": [
+      "拝見いたしました"
+    ]
+  },
+  {
+    "pool": "n2_adverbs",
+    "id": "n2_wk_50",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice 'びっくり' (surprised) is also a grammatically and contextually plausible reaction to a concert being canceled, especially if the cancellation was sudden or unexpected. While 'がっかり' (disappointed) captures the primary emotion related to having looked forward to the event, 'びっくり' describes a valid immediate reaction to the unexpected event of cancellation itself. A native speaker could naturally say either, making the question ambiguous.",
+    "alternative_valid": "びっくり",
+    "display": "楽しみにしていたコンサートが中止になり、___ した。",
+    "choices": [
+      "がっかり",
+      "びっくり",
+      "うんざり",
+      "はっと"
+    ],
+    "answers": [
+      "がっかり"
+    ]
+  },
+  {
+    "pool": "n2_adverbs",
+    "id": "n2_wk_43",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice 'ぎっしり' (gisshiri) could also be grammatically and contextually correct. While 'ずらり' emphasizes books being lined up neatly in a row, often implying quantity, 'ぎっしり' emphasizes them being tightly packed or densely arranged. Both scenarios are very common for new novels on bookstore shelves (新刊の小説が書店の棚にずらりと並んでいる / ぎっしりと並んでいる). The sentence '並んでいた' (were lined up) can be modified by both adverbs to describe different aspects of their arrangement. Given the strict rule of 'EXACTLY ONE unambiguous correct answer,' 'ぎっしり' serves as a strong alternative that a proficient N2 learner might reasonably choose.",
+    "alternative_valid": "ぎっしり",
+    "display": "書店の棚には、新刊の小説が ___ と並んでいた。",
+    "choices": [
+      "ずらり",
+      "ぐるり",
+      "ぎっしり",
+      "ぽつり"
+    ],
+    "answers": [
+      "ずらり"
+    ]
+  },
+  {
+    "pool": "n2_adverbs",
+    "id": "n2_wk_48",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice 'にこにこ' also grammatically and contextually fits the blank. The sentence '祖母は８０歳を過ぎているが、今でも ___ としている。' uses 'が' to imply a contrast. While 'いきいき' (lively, full of life) is an excellent fit, 'にこにこ' (smiling cheerfully) also represents a positive trait (cheerfulness) that can be unexpected and remarkable for someone over 80, thus fitting the contrast perfectly. Both 'いきいきとしている' and 'にこにことしている' are natural and common expressions describing a person's general state or disposition.",
+    "alternative_valid": "にこにこ",
+    "display": "祖母は８０歳を過ぎているが、今でも ___ としている。",
+    "choices": [
+      "いきいき",
+      "にこにこ",
+      "わくわく",
+      "のろのろ"
+    ],
+    "answers": [
+      "いきいき"
+    ]
+  },
+  {
+    "pool": "n2_adverbs",
+    "id": "n2_wk_45",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "The question is ambiguous because multiple choices could be grammatically and contextually correct, describing different but plausible positive states for an 80-year-old grandmother. While 'いきいき' (lively, vibrant) is a strong fit, 'のびのび' (carefree, at ease), 'はきはき' (clear-speaking, brisk-acting), and 'にこにこ' (smilingly, cheerfully) are also perfectly natural and grammatically sound descriptors of a grandmother maintaining a positive demeanor daily despite her age. The sentence provides insufficient context to definitively exclude these alternatives, as they each represent a commendable aspect of well-being in old age.",
+    "alternative_valid": "はきはき",
+    "display": "祖母は80歳を過ぎても、毎日 ___ としている。",
+    "choices": [
+      "いきいき",
+      "のびのび",
+      "はきはき",
+      "にこにこ"
+    ],
+    "answers": [
+      "いきいき"
+    ]
+  },
+  {
+    "pool": "n2_adverbs",
+    "id": "n2_wk_57",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "While 'ずらりと' (lined up neatly in a row) is a very good fit, 'ぎっしり' (packed tightly, crammed full) is also grammatically correct and contextually plausible for books on shelves. '新刊がぎっしり並んでいた' describes a common scenario where new books fill the shelves densely. Although the nuance differs (ずらりと emphasizes order/length, ぎっしり emphasizes density/fullness), both describe a valid arrangement of books and are natural expressions.",
+    "alternative_valid": "ぎっしり",
+    "display": "書店の棚には、新刊が ___ 並んでいた。",
+    "choices": [
+      "ずらりと",
+      "ぐるりと",
+      "ぎっしり",
+      "ごろごろ"
+    ],
+    "answers": [
+      "ずらりと"
+    ]
+  },
+  {
+    "pool": "n2_adverbs",
+    "id": "n2_wk_55",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice 'おどおど' (timidly, nervously) is also grammatically and contextually correct. The phrase '大勢の前でも' (even in front of a large crowd) can precede both '堂々' (confidently, boldly), implying confidence despite the challenging situation, and 'おどおど' (timidly), implying timidity/nervousness even when performing a public act. Both scenarios are perfectly plausible and create grammatically sound and contextually meaningful sentences.",
+    "alternative_valid": "おどおど",
+    "display": "彼は大勢の前でも、___ と自分の意見を発表した。",
+    "choices": [
+      "堂々",
+      "こっそり",
+      "おどおど",
+      "のろのろ"
+    ],
+    "answers": [
+      "堂々"
+    ]
+  },
+  {
+    "pool": "n2_adverbs",
+    "id": "n2_wk_52",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "While 'めっきり' (noticeably/remarkably) is a very good fit for 'よくなった' (got better/improved), 'さっぱり' (completely/cleanly) could also be grammatically and contextually correct. 'さっぱり良くなった' is an attested phrase used to indicate a complete and clean recovery, often implying a feeling of refreshment. 'よくなった' can mean both 'improved' and 'got completely well' depending on context. Since the sentence doesn't explicitly distinguish between a noticeable improvement versus a complete recovery, both 'めっきり' (focusing on the degree of improvement) and 'さっぱり' (focusing on the completeness of recovery) could be valid, albeit with slightly different nuances. Given the strict requirement for exactly one unambiguous answer, this ambiguity makes the question problematic.",
+    "alternative_valid": "さっぱり",
+    "display": "薬を飲み始めてから、父の病気は ___ よくなった。",
+    "choices": [
+      "めっきり",
+      "さっぱり",
+      "きっぱり",
+      "たっぷり"
+    ],
+    "answers": [
+      "めっきり"
+    ]
+  },
+  {
+    "pool": "n2_adverbs",
+    "id": "n2_wk_54",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both \"着々\" and \"どんどん\" can grammatically and contextually describe positive progress that aligns with a plan. \"着々\" emphasizes steady, reliable, and methodical progress, which is a very strong fit for \"計画通り (as planned)\". However, \"どんどん\" emphasizes quick, continuous, and energetic progress. If the project plan itself calls for rapid advancement, then \"計画通りどんどん進んでいる\" (progressing quickly as planned) would be a perfectly natural and correct description. Since the sentence lacks specific context about the planned pace of the project, it's impossible to unequivocally rule out \"どんどん\" as a valid choice.",
+    "alternative_valid": "どんどん",
+    "display": "新しいプロジェクトは、計画通り ___ と進んでいる。",
+    "choices": [
+      "着々",
+      "次々",
+      "続々",
+      "どんどん"
+    ],
+    "answers": [
+      "着々"
+    ]
+  },
+  {
+    "pool": "n2_adverbs",
+    "id": "n2_wk_58",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "While 'ふと' is the most natural and common choice to express remembering something unexpectedly or by chance, 'さっと' (quickly, swiftly) could also be grammatically and contextually correct. 'さっと思い出した' implies that the memory of childhood came to mind very quickly or flashed swiftly. This describes a different nuance (speed of recall vs. unexpectedness of recall) but is a plausible way for a memory to surface, especially when triggered by an external stimulus like looking out a window. Therefore, 'さっと' cannot be definitively ruled out as incorrect.",
+    "alternative_valid": "さっと",
+    "display": "窓の外を見ていたら、___ 子供の頃を思い出した。",
+    "choices": [
+      "ふと",
+      "じっと",
+      "さっと",
+      "そっと"
+    ],
+    "answers": [
+      "ふと"
+    ]
+  },
+  {
+    "pool": "n2_idioms",
+    "id": "n2_idm_2",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both '試行錯誤' (trial and error) and '悪戦苦闘' (desperate struggle) are grammatically correct and contextually plausible descriptions for the continuous process of developing a new product. '試行錯誤' emphasizes the experimental, iterative nature of development, while '悪戦苦闘' emphasizes the difficulty and hardship involved. Without additional context to favor one nuance over the other, both can fit naturally into the blank: '新しい製品の開発は、まさに試行錯誤の連続だった。' (The development of the new product was truly a continuous series of trial and error.) and '新しい製品の開発は、まさに悪戦苦闘の連続だった。' (The development of the new product was truly a continuous series of desperate struggles.)",
+    "alternative_valid": "悪戦苦闘",
+    "display": "新しい製品の開発は、まさに___の連続だった。",
+    "choices": [
+      "試行錯誤",
+      "一石二鳥",
+      "悪戦苦闘",
+      "自業自得"
+    ],
+    "answers": [
+      "試行錯誤"
+    ]
+  },
+  {
+    "pool": "n2_idioms",
+    "id": "n2_idm_12",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "While '試行錯誤' (trial and error) is a highly natural and fitting choice, '無我夢中' (being absorbed in, lost in thought) and '絶体絶命' (desperate situation) can also be grammatically and contextually plausible under different, but still realistic, interpretations of '製品の開発' (product development). \n\n1.  **試行錯誤の連続**: This describes the inherent nature of product development, where continuous experimentation, failure, and adjustment are common. This is the most direct fit.\n2.  **無我夢中の連続**: This describes the continuous intense dedication and absorption of the people involved in the development. It is common for development teams to work tirelessly and become completely engrossed in their tasks. ('新しい開発プロジェクトは徹夜の連続だった' is a similar, natural expression). Thus, '開発は無我夢中の連続だった' is a valid description of the demanding and engrossing effort.\n3.  **絶体絶命の連続**: This describes a development project that faced a continuous string of critical, near-failure situations (e.g., constant budget issues, major technical roadblocks, threats of cancellation). While dramatic, this is a plausible, albeit extreme, description of a challenging product development project.\n\nSince the instruction requires flagging if another choice could work 'even in a slightly different nuance,' both '無我夢中' and '絶体絶命' meet this criterion.",
+    "alternative_valid": "無我夢中",
+    "display": "新しい製品の開発は、___の連続だった。",
+    "choices": [
+      "試行錯誤",
+      "一石二鳥",
+      "絶体絶命",
+      "無我夢中"
+    ],
+    "answers": [
+      "試行錯誤"
+    ]
+  },
+  {
+    "pool": "n2_idioms",
+    "id": "n2_idm_28",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "The choice '腹を割って' (to speak frankly/openly) is also grammatically and contextually plausible. Speaking frankly about past issues ('昔のことはもう腹を割って') is a common and valid way to clear the air and resolve conflicts, which naturally leads to 'これからは仲良くやっていこう' (let's get along well from now on). While '水に流して' implies letting go of the past without dwelling on it, '腹を割って' implies confronting it through discussion to achieve understanding and reconciliation. Both actions can logically precede and enable '仲良くやっていこう'.",
+    "alternative_valid": "腹を割って",
+    "display": "昔のことはもう ___ 、これからは仲良くやっていこう。",
+    "choices": [
+      "油を売って",
+      "水に流して",
+      "釘を刺して",
+      "腹を割って"
+    ],
+    "answers": [
+      "水に流して"
+    ]
+  },
+  {
+    "pool": "n2_idioms",
+    "id": "n2_idm_30",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The designated correct answer '気が置けない' is an excellent and very direct fit for the phrase '何でも話せる' (can talk about anything), as it implies feeling at ease and unreserved. However, '息が合う' (to be in tune, compatible, get along well) could also be grammatically and contextually plausible. If two friends are '息が合う', it's natural to assume they can '何でも話せる'. While '気が置けない' emphasizes the comfort and lack of reservation, and '息が合う' emphasizes compatibility and mutual understanding, in the context of a long-term friendship ('小学校からの付き合い'), both could lead to or be descriptive of a relationship where one can '何でも話せる'. Thus, '息が合う' works, albeit with a slightly different nuance.",
+    "alternative_valid": "息が合う",
+    "display": "彼は小学校からの付き合いで、何でも話せる ___ 友人だ。",
+    "choices": [
+      "気が置けない",
+      "気が長い",
+      "息が合う",
+      "腑に落ちない"
+    ],
+    "answers": [
+      "気が置けない"
+    ]
+  },
+  {
+    "pool": "n2_kanji_traps",
+    "id": "n2_wk_26",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "The choice \"摸倣\" is an alternative, albeit less common, kanji writing for \"模倣\". Both words have the exact same meaning of \"imitation\" or \"copying\" and fit grammatically and contextually into the sentence. Dictionaries explicitly list \"摸倣\" as a variant of \"模倣\". This makes the question ambiguous as there are two correct answers.",
+    "alternative_valid": "摸倣",
+    "display": "あの画家の独特な画風を___するのは非常に難しい。",
+    "choices": [
+      "模倣",
+      "摸倣",
+      "模範",
+      "摸索"
+    ],
+    "answers": [
+      "模倣"
+    ]
+  },
+  {
+    "pool": "n2_kanji_traps",
+    "id": "n2_wk_29",
+    "verdict": "WRONG_ANSWER",
+    "confidence": 10,
+    "issue": "The designated correct answer '妨害' (ぼうがい), meaning 'to obstruct' or 'to hinder', makes the sentence contradictory. An 'accomplice' (共犯者 - きょうはんしゃ) would typically aid or facilitate a suspect's escape, not obstruct it. Therefore, '犯人の逃走を妨害しようとする共犯者' (an accomplice trying to obstruct the suspect's escape) is contextually illogical. Similarly, '妨止' (ぼうし), meaning 'to prevent', would also contradict the role of an accomplice. '訪害' is not a standard Japanese word. '訪問' (ほうもん) is grammatically incorrect when used with '逃走を'. As such, none of the provided choices are contextually or grammatically correct, rendering the designated answer incorrect and the question flawed.",
+    "alternative_valid": "",
+    "display": "警察は、犯人の逃走を___しようとする共犯者を逮捕した。",
+    "choices": [
+      "妨害",
+      "訪害",
+      "妨止",
+      "訪問"
+    ],
+    "answers": [
+      "妨害"
+    ]
+  },
+  {
+    "pool": "n2_kanji_traps",
+    "id": "n2_wk_33",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice '差遣 (saken)' is a legitimate Japanese word meaning 'to dispatch' or 'to send,' and is often listed as a synonym for 派遣 (haken) in dictionaries. While 派遣 is much more common and natural for 'dispatching a team' in modern Japanese, and 差遣 can have a slightly more formal or archaic nuance, it is grammatically and contextually plausible in the given sentence. Therefore, it could also be considered a correct answer, making the question ambiguous if the aim is for a single unambiguous correct answer.",
+    "alternative_valid": "差遣",
+    "display": "調査チームが現地に ___ され、詳しい状況を調べている。",
+    "choices": [
+      "派遣",
+      "派遺",
+      "差遣",
+      "差遺"
+    ],
+    "answers": [
+      "派遣"
+    ]
+  },
+  {
+    "pool": "n2_kanji_traps",
+    "id": "n2_wk_35",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The generic term \"この機械\" (this machine) is too broad. While \"操作方法\" (operation method) is generally applicable to any machine, the sentence does not preclude \"この機械\" from being a type of machine for which other choices would be equally or even more appropriate. Specifically, if the machine is a vehicle, robot, or heavy equipment, \"操縦方法\" (control/steering method) would be a perfectly natural and contextually correct fit. Similarly, if the machine is a dryer, \"乾燥方法\" (drying method) would be a natural and correct fit. Since the context does not narrow down the type of machine, multiple choices can be grammatically and contextually correct.",
+    "alternative_valid": "操縦",
+    "display": "この機械の ___ 方法は複雑なので、説明書をよく読んでください。",
+    "choices": [
+      "操作",
+      "操燥",
+      "乾燥",
+      "操縦"
+    ],
+    "answers": [
+      "操作"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_36",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Both 介入 (kainyū) and 干渉 (kanshou) are grammatically and contextually appropriate in this sentence. Both '内政不介入' (non-intervention in internal affairs) and '内政不干渉' (non-interference in internal affairs) are established and widely used principles in international relations. A government can declare a policy of 'not intervening' (介入しない) or 'not interfering/meddling' (干渉しない) in the internal affairs of other countries. There is no clear distinction in this general context that would make one exclusively correct over the other.",
+    "alternative_valid": "干渉",
+    "display": "政府は他国の内政問題に ___ しないという基本方針を堅持している。",
+    "choices": [
+      "介入",
+      "干渉",
+      "妨害",
+      "侵害"
+    ],
+    "answers": [
+      "介入"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_33",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "The words '見込み' and '展望' can also be grammatically and contextually correct in this sentence, conveying a similar meaning of 'outlook' or 'prospects' that are 'bright'. While there are subtle nuances between 見通し, 見込み, and 展望, in the context of '株式市場の___は明るい' (the stock market's ___ is bright), all three are widely used by native speakers and are considered natural and appropriate.",
+    "alternative_valid": "見込み",
+    "display": "専門家は、今後の株式市場の＿＿＿は明るいと分析している。",
+    "choices": [
+      "見込み",
+      "見通し",
+      "展望",
+      "予測"
+    ],
+    "answers": [
+      "見通し"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_40",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "While '根強い' is an excellent fit, '強硬な' is also grammatically correct and contextually plausible. '根強い' emphasizes the deep-rooted and persistent nature of the opinions, which aligns well with 'いまだに' (still). However, '強硬な' (firm, resolute, unyielding) also fits; 'いまだに強硬な反対意見がある' means 'there are still strong/firm opposing opinions', which is a perfectly valid and natural statement describing the continued intensity of the opposition. The choice between them depends on a subtle nuance (persistence vs. intensity) that the sentence itself does not definitively disambiguate, making both viable options for a test-taker.",
+    "alternative_valid": "強硬な",
+    "display": "その地域では、いまだに古い慣習に対する ___ 反対意見がある。",
+    "choices": [
+      "強硬な",
+      "深刻な",
+      "頑固な",
+      "根強い"
+    ],
+    "answers": [
+      "根強い"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_35",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Multiple choices are grammatically and contextually correct. Both '調達' (choutatsu - to procure/raise funds) and '獲得' (kakutoku - to obtain/acquire funds) are highly plausible and commonly used terms when discussing the need for funds in a project context, making the designated answer '確保' (kakuho - to secure/ensure funds) not uniquely correct. '資金調達' is a very common and direct phrase for fundraising.",
+    "alternative_valid": "調達",
+    "display": "新プロジェクトの成功には、十分な資金を＿＿＿することが不可欠だ。",
+    "choices": [
+      "獲得",
+      "調達",
+      "確保",
+      "収集"
+    ],
+    "answers": [
+      "確保"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_39",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice '発覚' is also grammatically and contextually correct. Both '発覚' and '露呈' refer to something hidden (especially negative things like '腐敗した実態' - corrupt reality) coming to light or being revealed/discovered. While there might be subtle nuances (発覚 sometimes implies an active discovery, 露呈 sometimes implies a more natural or inevitable surfacing), in the given sentence '大臣の汚職事件をきっかけに、政界の腐敗した実態が ___ した', both options fit perfectly to describe the outcome of the scandal. An N2 learner would likely find both plausible, making the question ambiguous.",
+    "alternative_valid": "発覚",
+    "display": "大臣の汚職事件をきっかけに、政界の腐敗した実態が ___ した。",
+    "choices": [
+      "発覚",
+      "暴露",
+      "出現",
+      "露呈"
+    ],
+    "answers": [
+      "露呈"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_37",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "While 緩和 (kanwa - to relax or ease strictness/severity) is the most natural and idiomatic fit for 厳しい経済規制 (severe economic regulations), 軽減 (keigen - to lighten or alleviate a burden, pain, or impact) could also be considered grammatically and contextually plausible. '厳しい規制' inherently implies a burden or an onerous condition. Therefore, for '厳しい経済規制が大幅に___される', '軽減される' (to be significantly lightened/alleviated) could refer to the burden or severity of the regulations being reduced. Although 緩和 is superior in precision for targeting 'strictness', 軽減 is not strictly incorrect in this context, leading to potential ambiguity.",
+    "alternative_valid": "軽減",
+    "display": "新しい政策により、厳しい経済規制が大幅に ___ される見込みだ。",
+    "choices": [
+      "軽減",
+      "削減",
+      "緩和",
+      "免除"
+    ],
+    "answers": [
+      "緩和"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_34",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The terms '不振' (fushin - slump, poor performance), '停滞' (teitai - stagnation), and '低迷' (teimei - sluggishness, hovering at a low level) are largely synonymous or highly overlapping in the context of '売上' (sales) when combined with '長引く' (prolonged) and '打開する' (to break through). While '低迷' is a perfectly valid and natural fit, '不振' and '停滞' also fit grammatically and contextually with equally common and natural collocations, making them equally correct choices. '後退' (koutai - decline) is also plausible.",
+    "alternative_valid": "不振",
+    "display": "長引く売上の＿＿＿を打開するため、新しい経営戦略が求められている。",
+    "choices": [
+      "不振",
+      "停滞",
+      "後退",
+      "低迷"
+    ],
+    "answers": [
+      "低迷"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_38",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "While 棄権 (kiken - abstention from voting) is the most direct and common term for not voting in an election, 拒否 (kyohi - refusal) is also grammatically and contextually plausible. The phrase '政治への不信感から投票を拒否する若者が増えた' (The number of young people who refuse to vote due to distrust in politics increased) is a natural and commonly understood expression, implying a conscious and often protest-like act of refusal, which fits perfectly with the stated reason of 'distrust in politics'. Therefore, '拒否' could also be considered a correct answer.",
+    "alternative_valid": "拒否",
+    "display": "今回の選挙では、政治への不信感から ___ する若者が増えた。",
+    "choices": [
+      "放棄",
+      "辞退",
+      "拒否",
+      "棄権"
+    ],
+    "answers": [
+      "棄権"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_32",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice \"譲歩\" (jōho - concession) is also grammatically and contextually correct. To succeed in negotiations, listening to the other party's opinion implies that one must be prepared to make a certain degree of concession (譲歩) on one's part, which is an essential component of reaching a mutual compromise (妥協). Both \"ある程度の譲歩が必要だ\" and \"ある程度の妥協が必要だ\" are natural and valid expressions in the context of successful negotiations. While 妥協 emphasizes the mutual nature of the compromise, 譲歩 emphasizes the act of giving ground from one's own side, which is equally necessary for success.",
+    "alternative_valid": "譲歩",
+    "display": "交渉を成功させるには、相手の意見にも耳を傾け、ある程度の＿＿＿が必要だ。",
+    "choices": [
+      "譲歩",
+      "承諾",
+      "和解",
+      "妥協"
+    ],
+    "answers": [
+      "妥協"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_31",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "While '削減' (sakugen - cut, reduction) is the most natural and direct choice for 'budget cuts,' '縮小' (shukushou - reduction, contraction, scaling down) could also be considered grammatically and contextually correct. '予算の縮小' (budget reduction/scaling down of the budget) is a phrase that exists, and '予算は大幅な縮小を迫られている' could be interpreted as the budget being forced to shrink in scale or scope. Although '削減' more precisely refers to the act of cutting numerical amounts, '縮小' describes the budget becoming smaller, which is functionally similar in this context of being 'forced into' a reduction. The nuance difference is subtle but '縮小' is plausible enough to create ambiguity.",
+    "alternative_valid": "縮小",
+    "display": "不景気のため、来年度の予算は大幅な＿＿＿を迫られている。",
+    "choices": [
+      "削減",
+      "縮小",
+      "減少",
+      "低下"
+    ],
+    "answers": [
+      "削減"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_42",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice '不満' (dissatisfaction) is also grammatically correct and contextually plausible in this sentence. While '憤り' (indignation/outrage) is arguably a more precise and intense emotional response to '不公平な制度' (unfair systems), '強い不満' (strong dissatisfaction) is a valid and common sentiment towards such systems. Many citizens could feel strong dissatisfaction with unfair societal systems, making '不満' a plausible alternative that works even if with a slightly different nuance than '憤り'. This violates the requirement for exactly one unambiguous correct answer.",
+    "alternative_valid": "不満",
+    "display": "社会の不公平な制度に対して、多くの市民が強い＿＿＿を感じている。",
+    "choices": [
+      "憤り",
+      "不満",
+      "後悔",
+      "嫉妬"
+    ],
+    "answers": [
+      "憤り"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_49",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both '奨励' (shōrei - encouragement/incentive) and '促進' (sokushin - promotion/facilitation) are grammatically and contextually correct. While '奨励' emphasizes motivating students to go abroad, '促進' emphasizes making the process of going abroad easier and more efficient. A university's active efforts ('積極的にしている') to increase study abroad would typically encompass both aspects, making either word a plausible fit in the blank. The sentence does not provide enough specific nuance to definitively exclude one over the other.",
+    "alternative_valid": "促進",
+    "display": "大学は国際交流を推進するため、学生の海外留学を積極的に（　　）している。",
+    "choices": [
+      "奨励",
+      "推薦",
+      "勧誘",
+      "促進"
+    ],
+    "answers": [
+      "奨励"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_45",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "While '念願' (nengan) is the most idiomatic and perfectly fitting choice for a long-cherished wish that has finally been fulfilled, '願望' (ganbou) is also grammatically and contextually correct. '長年の願望だったマイホーム' (the home that was my long-held desire/aspiration) is a natural and understandable phrase. The nuance difference is subtle: '念願' emphasizes a deep, personal, long-cherished wish strongly associated with its fulfillment, whereas '願望' is a more general term for desire or aspiration. However, given the instruction to be very strict and flag if another choice works 'even in a slightly different nuance', '願望' certainly meets the criteria of being a grammatically and contextually valid option, even if '念願' is the 'best' fit.",
+    "alternative_valid": "願望",
+    "display": "長年の＿＿＿だったマイホームをやっと手に入れることができた。",
+    "choices": [
+      "念願",
+      "希望",
+      "願望",
+      "野心"
+    ],
+    "answers": [
+      "念願"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_47",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice '継承' (keishō) could also be grammatically and contextually correct. While '踏襲' (toushū) means to follow or adhere to an established practice, '継承' means to inherit or succeed to something (e.g., a tradition, skill, or academic method/theory). In the context of '先行研究で確立された実験方法' (experimental methods established in previous research), these methods can be viewed as a form of '技術' (technique) or 'ノウハウ' (know-how) that is being inherited or taken over from previous work. The subsequent phrase 'さらに発展させることを目指している' (aims to further develop them) aligns perfectly with the nuance of '継承', which implies building upon an inherited foundation. Therefore, '継承' is a strong alternative that fits the sentence's meaning.",
+    "alternative_valid": "継承",
+    "display": "我々の研究チームは、先行研究で確立された実験方法を（　　）し、さらに発展させることを目指している。",
+    "choices": [
+      "踏襲",
+      "継承",
+      "継続",
+      "追随"
+    ],
+    "answers": [
+      "踏襲"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_41",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "While \"葛藤\" (internal struggle, dilemma) is the most natural and precise fit for the psychological state of being torn between two conflicting desires, \"衝突\" (clash, conflict) could also be considered grammatically and contextually correct. The sentence describes two opposing \"気持ち\" (desires) that are in conflict. One can interpret these desires as 'clashing' intensely, and suffering from that 'clash' (\"激しい衝突に悩まされている\"). Although \"葛藤\" more specifically captures the nuance of an internal dilemma leading to indecision, \"衝突\" is not definitively incorrect for describing the conflict itself as a source of suffering, especially under the strict rule of flagging even slightly different nuances.",
+    "alternative_valid": "衝突",
+    "display": "留学したい気持ちと、家族と離れたくない気持ちの間で、激しい＿＿＿に悩まされている。",
+    "choices": [
+      "葛藤",
+      "不和",
+      "摩擦",
+      "衝突"
+    ],
+    "answers": [
+      "葛藤"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_56",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "Both '仲裁 (chūsai)' and '調停 (chōtei)' are grammatically and contextually plausible in this sentence. Both refer to the act of a third party intervening to resolve a dispute by listening to both sides, which aligns with '間に入って話を聞いた'. While '仲裁' can sometimes imply a more active role in suggesting or imposing a solution, and '調停' often emphasizes facilitating parties to reach their own agreement, this distinction is subtle and both words are used for resolving conflicts, even informal ones like those between friends. '友人同士のいさかいを調停する' is a valid and common expression.",
+    "alternative_valid": "調停",
+    "display": "友人同士のいさかいを ___ するため、間に入って話を聞いた。",
+    "choices": [
+      "仲裁",
+      "調停",
+      "和解",
+      "交渉"
+    ],
+    "answers": [
+      "仲裁"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_53",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice '低下' and '消耗' could also be grammatically and contextually correct. '体力が低下する' (physical strength declines/decreases) and '体力が消耗する' (physical strength is consumed/exhausted) are both common and natural phrases describing the effect of a long illness on physical strength. While '衰弱' (enfeeblement, weakening) is a very good fit, the others are not strictly incorrect or less appropriate.",
+    "alternative_valid": "低下",
+    "display": "長い闘病生活で、彼の体力はひどく ___ してしまった。",
+    "choices": [
+      "衰弱",
+      "低下",
+      "悪化",
+      "消耗"
+    ],
+    "answers": [
+      "衰弱"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_57",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "While '察して' is an excellent fit, '理解して' is also grammatically and contextually correct and forms a perfectly natural sentence. Both '相手の気持ちを察する' and '相手の気持ちを理解する' are common and valid phrases. '察して' emphasizes sensing or intuiting feelings (often unstated) with an empathetic nuance, which strongly connects to '思いやりのある言葉をかける'. '理解して' emphasizes comprehending or grasping the feelings. If one comprehends another's feelings, they are also able to speak considerately. The nuance difference is subtle, but '理解して' is not incorrect and could be considered a valid answer.",
+    "alternative_valid": "理解して",
+    "display": "彼女はいつも相手の気持ちを ___ 、思いやりのある言葉をかける。",
+    "choices": [
+      "察して",
+      "推測して",
+      "理解して",
+      "判断して"
+    ],
+    "answers": [
+      "察して"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_51",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice \"抑制\" (yokusei) could also be grammatically and contextually correct. While \"緩和\" (kanwa) means to alleviate or relieve pain, \"抑制\" means to suppress or control pain. Both are legitimate and commonly used medical terms to describe the effect of a drug on pain. A drug might be expected to alleviate existing pain (緩和) or to suppress/control the onset or intensity of pain (抑制). Without further context specifying the exact nature of the drug's action (e.g., immediate relief vs. preventative control), both are plausible. \"解消\" is less natural for physical pain compared to abstract problems. \"削減\" is not naturally used with physical pain.",
+    "alternative_valid": "抑制",
+    "display": "新しい薬は、患者の痛みを ___ する効果が期待されている。",
+    "choices": [
+      "緩和",
+      "解消",
+      "削減",
+      "抑制"
+    ],
+    "answers": [
+      "緩和"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_58",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice '距離' (kyori - distance/estrangement) is also grammatically and contextually correct and very natural in this sentence, describing a common outcome of an inheritance dispute. '遺産相続をめぐって、兄弟の間に距離が生じた' (Over the inheritance, emotional distance arose between the brothers) is a perfectly valid and idiomatic expression, making the question ambiguous as there are two plausible correct answers.",
+    "alternative_valid": "距離",
+    "display": "遺産相続をめぐって、兄弟の間に ___ が生じた。",
+    "choices": [
+      "溝",
+      "壁",
+      "距離",
+      "断絶"
+    ],
+    "answers": [
+      "溝"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_55",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "While '経過' (keika - progress, course) is the most natural and idiomatic choice when paired with '順調' (junchō - smoothly, favorably progressing) in the context of post-surgical recovery, '状態' (jōtai - state, condition) could also be considered grammatically and contextually plausible, albeit with a slightly different nuance. '手術後の状態は順調' (the post-surgery condition is smooth/favorable) is less common than '手術後の経過は順調', but '状態が順調' is a construct used in Japanese, especially when referring to an evolving situation (e.g., '経営状態が順調' - business condition is smooth/favorable). Given the instruction to be very strict and flag if another choice could work even in a slightly different nuance, '状態' presents a plausible alternative, making the designated correct answer not entirely unambiguous.",
+    "alternative_valid": "状態",
+    "display": "手術後の ___ は順調なので、明日には退院できるでしょう。",
+    "choices": [
+      "経過",
+      "過程",
+      "状態",
+      "成績"
+    ],
+    "answers": [
+      "経過"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_59",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Both '乗り越えよう' and '切り抜けよう' are grammatically and contextually correct in this blank, making the question ambiguous. All three verbs ('乗り切る', '乗り越える', '切り抜ける') are commonly used with '危機を' (or similar difficult situations) and express the intent of successfully navigating or dealing with the crisis. While subtle nuances exist between them (e.g., '乗り切る' often implies enduring through a period, '乗り越える' implies surmounting an obstacle, '切り抜ける' implies escaping a dangerous situation), these differences are not distinct enough to make '乗り切ろう' unambiguously the *only* correct choice in the given context for an N2 level. '打ち勝とう' is incorrect because '打ち勝つ' typically takes the particle 'に' (e.g., '危機に打ち勝つ') not 'を'.",
+    "alternative_valid": "乗り越えよう",
+    "display": "彼は会社の危機を、たった一人で ___ と決意した。",
+    "choices": [
+      "乗り切ろう",
+      "乗り越えよう",
+      "打ち勝とう",
+      "切り抜けよう"
+    ],
+    "answers": [
+      "乗り切ろう"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_54",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both '兆候' (sign/indication) and '症状' (symptom) are grammatically correct and contextually appropriate. '喉の痛みや咳' are direct medical '症状' of a cold, and '症状が出始めた' (symptoms started to appear) is a natural and common expression. While '兆候' emphasizes the 'early warning' or 'precursory' aspect, which aligns well with '出始めた' (started to appear), '症状' also accurately describes these manifestations as they begin.",
+    "alternative_valid": "症状",
+    "display": "風邪の ___ として、喉の痛みや咳が出始めた。",
+    "choices": [
+      "兆候",
+      "症状",
+      "根拠",
+      "前提"
+    ],
+    "answers": [
+      "兆候"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_60",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "While '真っ二つに分かれた' is the most natural and idiomatic expression, '正反対に分かれた' could also be considered grammatically and contextually correct. '正反対' means 'exact opposite'. When opinions 'divide into exact opposites' (正反対に分かれた), it accurately describes the situation of a couple having fundamentally opposing views on a single issue. The particle 'に' can indicate the state or result of the division, making this phrasing acceptable, even if less common than '真っ二つに分かれた'. Both choices describe a similar outcome of clear opposition between two parties (the husband and wife).",
+    "alternative_valid": "正反対",
+    "display": "子供の教育方針をめぐって、夫婦の意見が ___ に分かれた。",
+    "choices": [
+      "真っ二つ",
+      "ばらばら",
+      "ぐちゃぐちゃ",
+      "正反対"
+    ],
+    "answers": [
+      "真っ二つ"
+    ]
+  },
+  {
+    "pool": "n2_context_vocab_v2",
+    "id": "n2_cv_52",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "The designated correct answer '処方' (shohō - prescribe) is the most common and appropriate verb for a doctor deciding and ordering medicine based on symptoms. However, '提供' (teikyō - provide, supply) could also be grammatically and contextually correct, albeit with a slightly different nuance. If the doctor's clinic dispenses medicine directly, the doctor would be 'providing' (提供する) the medicine to the patient. The sentence does not specify whether the medicine was merely prescribed for a pharmacy to fill, or directly supplied by the doctor. Given the strict instruction to flag if another choice could work 'even in a slightly different nuance', '提供' is a plausible alternative.",
+    "alternative_valid": "提供",
+    "display": "医師は症状に合わせて、適切な薬を ___ した。",
+    "choices": [
+      "処方",
+      "指示",
+      "提供",
+      "投与"
+    ],
+    "answers": [
+      "処方"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_38",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice 'のために' is also grammatically and contextually correct. While '向けに' emphasizes the product being 'directed towards' or 'designed for' young women (target audience), 'のために' emphasizes it being developed 'for the benefit of' or 'for the sake of' young women (purpose/beneficiary). Both interpretations are plausible and common when discussing product development, making the question ambiguous.",
+    "alternative_valid": "のために",
+    "display": "この商品は、若い女性___開発された。",
+    "choices": [
+      "向けに",
+      "向きに",
+      "のために",
+      "にとって"
+    ],
+    "answers": [
+      "向けに"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_31",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice '以来' is also grammatically correct and contextually appropriate. Both 'からというもの' and '以来' can be used to express 'ever since X happened, Y has been the case or Y changed'. While 'からというもの' often emphasizes the cause-and-effect relationship or a significant, often unexpected, change more strongly, '以来' also naturally conveys this meaning, especially when followed by a phrase like '一変した' (completely changed). There isn't a strong enough distinction in nuance to make '以来' incorrect in this context at the N2 level.",
+    "alternative_valid": "以来",
+    "display": "子供が生まれて___、夫婦の生活は一変した。",
+    "choices": [
+      "からというもの",
+      "以来",
+      "からして",
+      "からには"
+    ],
+    "answers": [
+      "からというもの"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_37",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both 'かと思ったら' and 'とたん' are grammatically correct and contextually plausible, conveying a quick succession of events. While 'かと思ったら' emphasizes a sudden, often unexpected or contrasting change after a perceived state (which fits the switch from crying to laughing well), 'とたん' emphasizes the immediate succession of the second event following the first. In this context, the baby stopping crying and immediately starting to laugh loudly can be described effectively by either phrase.",
+    "alternative_valid": "とたん",
+    "display": "赤ちゃんが泣き止んだ___、今度は大声で笑い出した。",
+    "choices": [
+      "かと思ったら",
+      "とたん",
+      "次第",
+      "なり"
+    ],
+    "answers": [
+      "かと思ったら"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_35",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "The expressions 「〜につれて」, 「〜にしたがって」, and 「〜にともなって」 are all grammatically correct and contextually appropriate in this sentence. They all convey the meaning of 'as X happens, Y also happens' or 'in proportion to X, Y changes'. While there are subtle nuances between them (e.g., simultaneous progression, following a progression, accompanying/resulting from), these differences are too fine to make only one definitively correct in this general context of a gradual, parallel change.",
+    "alternative_valid": "したがって",
+    "display": "北へ行くに___、紅葉はますます美しくなった。",
+    "choices": [
+      "つれて",
+      "したがって",
+      "ともなって",
+      "比べて"
+    ],
+    "answers": [
+      "つれて"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_40",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Both 'とはいえ' and 'にしても' are grammatically correct and contextually plausible alternatives to 'ものの'. All three particles express a concessive or contrasting relationship between the two clauses, which fits the meaning of the sentence. The nuances differ slightly, but not enough to render them incorrect or unnatural in this context, especially for an N2 level assessment where such subtle distinctions might be considered too fine for a single correct answer.",
+    "alternative_valid": "とはいえ",
+    "display": "頭では理解している___、心が追いつかない。",
+    "choices": [
+      "ものの",
+      "とはいえ",
+      "にしても",
+      "からといって"
+    ],
+    "answers": [
+      "ものの"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_34",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both 'つつも' and 'ながらも' are grammatically correct and contextually appropriate in this sentence. Both particles express a contradiction or contrast ('even though/despite knowing') and fit well with the nuance of internal conflict and inadvertent action ('つい吸ってしまう'). While 'つつも' might emphasize regret slightly more, the difference is too subtle to render 'ながらも' unambiguously incorrect, especially in an N2 level question.",
+    "alternative_valid": "ながらも",
+    "display": "体に悪いと知り___、ついタバコを吸ってしまう。",
+    "choices": [
+      "つつも",
+      "ながらも",
+      "くせに",
+      "ものか"
+    ],
+    "answers": [
+      "つつも"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_39",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both 「限って」 and 「だけは」 are grammatically correct and contextually plausible, making the question ambiguous. While 「限って」 (designated correct) strongly conveys the nuance of an ironic or unfortunate coincidence ('just when/precisely when'), 「だけは」 also effectively conveys that delays happen 'only when' or 'especially when' one is in a hurry, which is a valid observation and complaint. The difference in nuance is too subtle for one to be definitively correct and the other definitively incorrect in a multiple-choice setting.",
+    "alternative_valid": "だけは",
+    "display": "急いでいる時に___、電車が遅れることが多い。",
+    "choices": [
+      "限って",
+      "限り",
+      "だけは",
+      "ばかりに"
+    ],
+    "answers": [
+      "限って"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_36",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The designated correct answer 「あげく」 is a very good fit, as it conveys the nuance of a negative outcome following a long, often troublesome process (何時間も口論した). However, both 「末に」 and 「結果」 are also grammatically correct and contextually plausible in this sentence, even if they carry slightly different nuances. \n\n1.  **末に (すえに)**: 「何時間も口論した末に、結局二人は別れてしまった。」 (After arguing for many hours, as the final outcome/conclusion, they ended up breaking up.) This describes the breakup as the culmination of the long argument. While 「あげく」 emphasizes the negative consequence more strongly, 「末に」 is also frequently used for negative outcomes after a protracted process or deliberation.\n2.  **結果 (けっか)**: 「何時間も口論した結果、結局二人は別れてしまった。」 (As a result/consequence of arguing for many hours, they ended up breaking up.) This clearly establishes a cause-and-effect relationship between the argument and the breakup, which is undeniably present and grammatically sound.\n\nGiven the strict requirement that 'another choice could work even in a slightly different nuance', the presence of two other viable options makes the question ambiguous.",
+    "alternative_valid": "末に",
+    "display": "何時間も口論した___、結局二人は別れてしまった。",
+    "choices": [
+      "あげく",
+      "末に",
+      "結果",
+      "以上"
+    ],
+    "answers": [
+      "あげく"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_50",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Both 「しょうがない」 and 「ならない」 are also grammatically correct and contextually appropriate choices to express an overwhelming desire, making the question ambiguous with multiple correct answers. All three expressions (~てたまらない, ~てしょうがない, ~てならない) are N2 grammar points used to convey a strong, uncontrollable feeling or desire and are often interchangeable.",
+    "alternative_valid": "しょうがない",
+    "display": "国の家族に会いたくて___。",
+    "choices": [
+      "たまらない",
+      "しょうがない",
+      "ならない",
+      "すぎない"
+    ],
+    "answers": [
+      "たまらない"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_44",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "Both '以来' and 'きり' are grammatically correct and contextually appropriate in this sentence. '以来' means 'ever since' and implies a continuous state or action (or lack thereof) from a specific point in time. 'きり' also means 'ever since' or 'only that time' and implies that an action happened once and nothing has happened since, often emphasizing a definitive break or lack of subsequent events. In the context of '一度も会っていない' (haven't met even once), both perfectly convey the meaning 'ever since graduating, I haven't met him'.",
+    "alternative_valid": "きり",
+    "display": "大学を卒業して___、彼とは一度も会っていない。",
+    "choices": [
+      "以来",
+      "ぶりに",
+      "うちに",
+      "きり"
+    ],
+    "answers": [
+      "以来"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_49",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice 'ともなると' is also grammatically and contextually correct, and largely interchangeable with 'ともなれば' in this type of sentence. Both expressions signify 'when/if something reaches a certain level or status, then a certain situation or outcome occurs.' The distinction between them is often very subtle (e.g., 'ともなれば' sometimes implying a more specific case, 'ともなると' a more general tendency), but in a predictive context with 'だろう' like this, both fit naturally and idiomatically. Therefore, there isn't exactly one unambiguous correct answer.",
+    "alternative_valid": "ともなると",
+    "display": "彼が総理大臣___、この国は大きく変わるだろう。",
+    "choices": [
+      "ともなれば",
+      "ともなると",
+      "ともあろう",
+      "からには"
+    ],
+    "answers": [
+      "ともなれば"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_42",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice 'とは限らない' is also grammatically correct and contextually plausible, creating ambiguity. Both 'わけではない' and 'とは限らない' can convey the meaning of 'not all' or 'not necessarily all' in this context, especially when used with 'すべて' and followed by a concessive 'が' clause highlighting exceptions. While there is a subtle nuance difference (direct negation vs. expressing a lack of certainty/possibility of exceptions), both phrases make sense to contrast the idea of 'all Japanese food suits my taste' with 'I love sushi and tempura'.",
+    "alternative_valid": "とは限らない",
+    "display": "日本の食べ物がすべて口に合う___が、寿司と天ぷらは大好きだ。",
+    "choices": [
+      "わけではない",
+      "とは限らない",
+      "はずがない",
+      "に相違ない"
+    ],
+    "answers": [
+      "わけではない"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_46",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The options \"を契機に\" and \"をきっかけに\" are highly similar and often interchangeable in contexts where a major event serves as an impetus or trigger for significant development. While \"を契機に\" carries a slightly more formal nuance and emphasizes a \"good opportunity\" or \"turning point\" for the rapid infrastructure development, \"をきっかけに\" (meaning \"triggered by\" or \"as a start\") is also grammatically and contextually correct in this sentence. The nuance difference between the two, while present (契機 being a more formal 'good opportunity' type of きっかけ), is too subtle to unambiguously exclude \"をきっかけに\" as a correct answer for an N2 level question, making the question ambiguous.",
+    "alternative_valid": "をきっかけに",
+    "display": "1964年の東京オリンピック開催___、日本のインフラは急速に整備された。",
+    "choices": [
+      "を契機に",
+      "をきっかけに",
+      "をはじめに",
+      "を通して"
+    ],
+    "answers": [
+      "を契機に"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_43",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "While 'にかけては' is the best and most idiomatic choice to emphasize exceptional ability, 'に関しては' is also grammatically and contextually plausible. '料理の腕前に関しては、彼女はプロにも負けない' (Regarding her cooking skills, she is unbeatable even by professionals) makes a complete and understandable sentence, even if 'にかけては' has a stronger nuance of highlighting outstanding skill.",
+    "alternative_valid": "に関しては",
+    "display": "料理の腕前___、彼女はプロにも負けない。",
+    "choices": [
+      "にかけては",
+      "に関しては",
+      "によっては",
+      "の上では"
+    ],
+    "answers": [
+      "にかけては"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_41",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "Both 'だけのことはある' and 'だけに' can be grammatically and contextually correct in this sentence. \n\n1.  **だけのことはある (Designated correct answer):** This phrase means 'it's no wonder that...', 'it lives up to its reputation', or 'it's worth it'. With 'さすが' (as expected), the sentence 'さすが、世界チャンピオン**だけのことはある**、彼の技術は素晴らしい。' means 'As expected, he truly lives up to being a world champion; his skill is wonderful.' This is a very natural and idiomatic fit.\n\n2.  **だけに:** This phrase means 'precisely because...', 'being that X is true, Y is natural/expected/stronger than usual'. With 'さすが', the sentence 'さすが、世界チャンピオン**だけに**、彼の技術は素晴らしい。' means 'As expected, precisely because he is a world champion, his skill is wonderful.' This also expresses a strong cause-effect relationship where the outcome is expected and aligns perfectly with 'さすが'. \n\nThe nuance difference between 'living up to reputation/justifying' (だけのことはある) and 'being the reason for an expected outcome' (だけに) is extremely subtle in this specific context, making both highly plausible. An N2 student could reasonably choose either.",
+    "alternative_valid": "だけに",
+    "display": "さすが、世界チャンピオン___、彼の技術は素晴らしい。",
+    "choices": [
+      "だけのことはある",
+      "だけに",
+      "だけましだ",
+      "だけでは"
+    ],
+    "answers": [
+      "だけのことはある"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_45",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Choice 'を通じて' is also grammatically and contextually correct. Both 'にわたって' and 'を通じて' can express the spatial extent or coverage of an activity (e.g., a survey) across an entire region. '関東地方全域を通じて' means 'throughout the entire Kanto region', which is a natural and valid fit for the sentence, conveying the same meaning as 'spanning the entire Kanto region'. Additionally, 'を限りに' could arguably be considered correct if the intended nuance is that the survey was 'limited to' the entire Kanto region, although this introduces a nuance of restriction not explicitly stated.",
+    "alternative_valid": "を通じて",
+    "display": "この調査は、関東地方全域___、1年かけて行われた。",
+    "choices": [
+      "にわたって",
+      "に至るまで",
+      "を限りに",
+      "を通じて"
+    ],
+    "answers": [
+      "にわたって"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_48",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "Both \"を中心に\" and \"を通して\" can be grammatically and contextually correct, leading to ambiguity. \n- \"を中心に\" (centering on/with... as the center) implies the protagonist is the main focus around which the story's events and themes revolve. This is a very common and fundamental description of a protagonist's role.\n- \"を通して\" (through/via/by means of) implies the story unfolds by means of the protagonist's experiences, perspective, or actions. This is also a very common way to describe how a story develops. \n\nThe verb \"展開していく\" (to unfold/develop) is general enough to accommodate both interpretations without a clear distinction provided by the rest of the sentence. While \"を中心に\" might describe the story's focus and \"を通して\" its mechanism, both are plausible descriptions for how a story relates to its protagonist.",
+    "alternative_valid": "を通して",
+    "display": "この物語は、主人公である彼___展開していく。",
+    "choices": [
+      "を中心に",
+      "をはじめ",
+      "を通して",
+      "にわたって"
+    ],
+    "answers": [
+      "を中心に"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_47",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "While 'に応じて' (in accordance with, depending on, in response to) is the most idiomatic and strongly fitting choice, 'に基づいて' (based on, on the basis of) is also grammatically correct and contextually plausible. 'に応じて' perfectly captures the nuance of adjusting or tailoring content dynamically to varying participant levels. However, 'に基づいて' means to change the content using the participants' level as the foundation or criterion for that change, which is also a valid way to express the same action. The distinction in nuance is subtle, and in this context, both can convey that the level is the determinant for the content change, thus making the question have more than one unambiguous correct answer.",
+    "alternative_valid": "に基づいて",
+    "display": "参加者のレベル___、研修の内容を変更します。",
+    "choices": [
+      "に応じて",
+      "に沿って",
+      "に基づいて",
+      "に際して"
+    ],
+    "answers": [
+      "に応じて"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_60",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "Both 'としたら' and 'とすれば' are grammatically and contextually correct when expressing a hypothetical conditional phrase, especially when preceded by 'もし'. They are often interchangeable in such contexts, conveying the meaning 'if (it is the case that)', 'assuming that', or 'supposing that'. This makes the question ambiguous as two choices could be considered correct.",
+    "alternative_valid": "とすれば",
+    "display": "もし、生まれ変われる___、今度は鳥になって世界中を飛び回りたい。",
+    "choices": [
+      "としたら",
+      "とすれば",
+      "とみえて",
+      "とあって"
+    ],
+    "answers": [
+      "としたら"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_56",
+    "verdict": "AMBIGUOUS",
+    "confidence": 10,
+    "issue": "The choice 'にしたって' is grammatically correct and conveys nearly the exact same meaning and nuance as the designated correct answer 'にしたところで' in this context. Both forms express 'even if (one were to do X), it would be futile/not change Y'. Many grammar resources treat them as interchangeable or very similar in such constructions.",
+    "alternative_valid": "にしたって",
+    "display": "今さら部長に文句を言った___、決定が覆るわけではない。",
+    "choices": [
+      "にしたところで",
+      "にしたって",
+      "ものだから",
+      "おかげで"
+    ],
+    "answers": [
+      "にしたところで"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_57",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice 'みたいに' is also grammatically and contextually correct. Both 'かのように' and 'みたいに' can express 'as if' (まるで〜のように/みたいに), with 'かのように' being more formal/literary and 'みたいに' being more colloquial. In this sentence, both fit perfectly and convey essentially the same meaning. The sentence itself ('自信たっぷりに話す') does not demand a strictly formal register that would disqualify 'みたいに'. Therefore, there isn't exactly one unambiguous correct answer.",
+    "alternative_valid": "みたいに",
+    "display": "彼は、全てを知っている___、自信たっぷりに話す。",
+    "choices": [
+      "かのように",
+      "みたいに",
+      "らしく",
+      "とおりに"
+    ],
+    "answers": [
+      "かのように"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_59",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice 'もかまわず' is also grammatically and contextually correct, and conveys a meaning extremely similar to 'をよそに' in this sentence. Both express the idea of acting despite or without regard for the family's worries. While there can be subtle nuanced differences between the two expressions in other contexts, in the context of '家族の心配' (family's worries), they are largely interchangeable and both fit naturally.",
+    "alternative_valid": "もかまわず",
+    "display": "彼は、家族の心配___、一人で危険な山に登ってしまった。",
+    "choices": [
+      "をよそに",
+      "もかまわず",
+      "を問わず",
+      "はおろか"
+    ],
+    "answers": [
+      "をよそに"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_55",
+    "verdict": "AMBIGUOUS",
+    "confidence": 9,
+    "issue": "The choice 'てはじめて' is also grammatically and contextually plausible. Both 'てこそ' and 'てはじめて' express that a certain state or event occurs only after a preceding action/condition. While 'てこそ' emphasizes the preceding action as the essential means or defining characteristic for the result, and 'てはじめて' emphasizes the initiation or discovery of the result after the preceding action, the distinction is very subtle in this context. The phrase '価値が生まれる' (value is born/emerges) can be interpreted both as a state whose existence is contingent upon an essential means ('てこそ') and as a state that begins to exist only after a certain condition ('てはじめて'). The reinforcing sentence '楽して手に入れた成功に意味はない' (Success obtained easily has no meaning) further strengthens the idea that effort is a unique and necessary condition, which both 'てこそ' and 'てはじめて' can convey effectively. This level of subtlety often leads to ambiguity in a multiple-choice test setting.",
+    "alternative_valid": "てはじめて",
+    "display": "努力し___、成功には価値が生まれる。楽して手に入れた成功に意味はない。",
+    "choices": [
+      "てこそ",
+      "てはじめて",
+      "たうえで",
+      "てからでないと"
+    ],
+    "answers": [
+      "てこそ"
+    ]
+  },
+  {
+    "pool": "n2_grammar_distinction_v2",
+    "id": "n2_gd_51",
+    "verdict": "AMBIGUOUS",
+    "confidence": 8,
+    "issue": "The choice 'あいだに' is also grammatically correct and contextually plausible. While '最中に' emphasizes the event happening 'in the middle of' or 'at the height of' an activity, often implying an interruption, 'あいだに' simply means 'during the period of'. For a sudden, external event like an earthquake interrupting a meeting, both convey a very similar meaning and are natural in Japanese. The nuance difference between '最中に' (at the peak/in the very middle) and 'あいだに' (during the period) for such an event is subtle and might not be considered definitively 'wrong' for 'あいだに' in an N2 context, especially with '突然' (suddenly) clarifying the abruptness in both cases. Therefore, 'あいだに' could be seen as another valid answer.",
+    "alternative_valid": "あいだに",
+    "display": "大事な会議の___、突然、大きな地震が起きた。",
+    "choices": [
+      "最中に",
+      "ところに",
+      "うちに",
+      "あいだに"
+    ],
+    "answers": [
+      "最中に"
+    ]
+  }
+]

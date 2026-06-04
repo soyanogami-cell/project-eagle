@@ -1,0 +1,332 @@
+[
+  {
+    "id": "n3_s_2",
+    "ambiguity_reason": "The phrases 'この問題は' (this problem) and '子供には' (for children) are both adverbial/topical phrases that can precede the main verb. Their order can be swapped without significantly changing the core meaning, only shifting emphasis.",
+    "canonical_sequence": [
+      "問題(もんだい)は、",
+      "子供(こども)",
+      "に",
+      "は"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "子供(こども)",
+        "に",
+        "は",
+        "問題(もんだい)は、"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_4",
+    "ambiguity_reason": "The conditional phrase 'たとえ失敗しても' (even if I fail) and the adverb '絶対に' (absolutely/never) can be swapped in order. Both convey the same core meaning, with only a slight shift in emphasis.",
+    "canonical_sequence": [
+      "たとえ",
+      "失敗(しっぱい)",
+      "しても、",
+      "絶対(ぜったい)に"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "絶対(ぜったい)に",
+        "たとえ",
+        "失敗(しっぱい)",
+        "しても、"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_7",
+    "ambiguity_reason": "The purpose clause '合格できるように' (so that I can pass) and the adverbial phrase 'これからも' (from now on) can be swapped in order. The core meaning remains the same, with only a slight shift in emphasis.",
+    "canonical_sequence": [
+      "できる",
+      "よう",
+      "に、",
+      "これからも"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "これからも",
+        "できる",
+        "よう",
+        "に、"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_8",
+    "ambiguity_reason": "The phrase indicating the recipient of the request ('彼に') and the clause detailing the content of the request ('待ってもらうように') can be swapped in order. Both sequences are grammatically natural and convey the core meaning 'I asked him to wait'.",
+    "canonical_sequence": [
+      "彼(かれ)",
+      "に",
+      "待(ま)って",
+      "もらうように"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "待(ま)って",
+        "もらうように",
+        "彼(かれ)",
+        "に"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_11",
+    "ambiguity_reason": "The two adverbs 'あんなに' (that much) and 'ひどく' (terribly) both modify '怒っている' (is angry). Adverbs modifying the same verb/adjective can often be swapped in order without changing the core meaning, only a slight nuance in emphasis. Both 'あんなにひどく' and 'ひどくあんなに' are natural ways to express 'so terribly'.",
+    "canonical_sequence": [
+      "あんなに",
+      "ひどく",
+      "怒(おこ)って",
+      "いる"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "ひどく",
+        "あんなに",
+        "怒(おこ)って",
+        "いる"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_19",
+    "ambiguity_reason": "The topical phrase '彼らの親は' (their parents) and the perspective-setting phrase '子供にとって' (for children) can be swapped in order. Both are natural and convey the same core meaning, with a slight difference in what is emphasized first.",
+    "canonical_sequence": [
+      "とって、",
+      "彼(かれ)ら",
+      "の",
+      "親(おや)は"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "彼(かれ)ら",
+        "の",
+        "親(おや)は",
+        "とって、"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_20",
+    "ambiguity_reason": "The circumstantial phrase '新しい商品に対して' (regarding the new product) and the subject phrase 'クレームが' (complaints) can be swapped in order. Both are grammatically correct and natural, with a slight shift in emphasis.",
+    "canonical_sequence": [
+      "商品(しょうひん)",
+      "に",
+      "対(たい)して、",
+      "クレームが"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "クレームが",
+        "商品(しょうひん)",
+        "に",
+        "対(たい)して、"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_22",
+    "ambiguity_reason": "The instrumental/means phrase 'アニメを通じて' (through anime) and the direct object phrase '日本の文化を' (Japanese culture) can be swapped in order. Both are natural ways to express the sentence, changing only the emphasis.",
+    "canonical_sequence": [
+      "を",
+      "通(つう)じて、",
+      "日本(にほん)の",
+      "文化(ぶんか)を"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "日本(にほん)の",
+        "文化(ぶんか)を",
+        "を",
+        "通(つう)じて、"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_31",
+    "ambiguity_reason": "The subject of the main clause (`鳥が`) can naturally be placed either after the temporal clause (`Vた途端に`) or before it, as long as it precedes the main verb. Both `窓を開けた途端に、鳥が飛び込んできた。` and `窓を鳥が開けた途端に、飛び込んできた。` are grammatically correct and natural.",
+    "canonical_sequence": [
+      "開けた",
+      "途端",
+      "に、",
+      "鳥が"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "鳥が",
+        "開けた",
+        "途端",
+        "に、"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_32",
+    "ambiguity_reason": "The order of the topic/subject (`私は`) and the reason clause (`病気がちだから`) can be interchanged without significantly altering the meaning or naturalness of the sentence. Both `最近、私は病気がちだから注意だ。` and `最近、病気がちだから、私は注意だ。` are valid.",
+    "canonical_sequence": [
+      "私",
+      "は",
+      "病気がち",
+      "だから"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "病気がち",
+        "だから",
+        "私",
+        "は"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_41",
+    "ambiguity_reason": "The two adverbial phrases `だれでも` (anyone/everyone) and `自由に` (freely) can naturally be interchanged as they both modify the verb `参加できます` without significantly altering the meaning. This flexibility in adverbial order is common in Japanese.",
+    "canonical_sequence": [
+      "を",
+      "とわず、",
+      "だれでも",
+      "自由に"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "を",
+        "とわず、",
+        "自由に",
+        "だれでも"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_49",
+    "ambiguity_reason": "The two adverbial phrases `実話をもとにして` (based on a true story) and `このように` (in this way) can be interchanged as they both modify the verb `つくられた` without significantly altering the meaning or naturalness of the sentence. This is a common flexibility for multiple adverbial phrases modifying the same verb.",
+    "canonical_sequence": [
+      "映画は",
+      "実話",
+      "をもとにして",
+      "このように"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "映画は",
+        "このように",
+        "実話",
+        "をもとにして"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_77",
+    "ambiguity_reason": "The adverb '早く' (quickly) can naturally precede the direct object '準備を' or come between the direct object and the verb 'しないと'. Both placements are grammatically natural and convey a similar meaning.",
+    "canonical_sequence": [
+      "早(はや)く",
+      "準備(じゅんび)",
+      "を",
+      "しない"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "準備(じゅんび)",
+        "を",
+        "早(はや)く",
+        "しない"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_85",
+    "ambiguity_reason": "The adverbial phrase 'お金を払わずに' (without paying money) can naturally precede the subject '彼は' or follow it. Both positions are grammatically correct and common in Japanese.",
+    "canonical_sequence": [
+      "彼(かれ)",
+      "は",
+      "お金(かね)を",
+      "払(はら)わずに"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "お金(かね)を",
+        "払(はら)わずに",
+        "彼(かれ)",
+        "は"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_91",
+    "ambiguity_reason": "The adverb of time '毎朝' (every morning) can be placed in various positions within the predicate, such as before the indirect object, or between the indirect object and the direct object, without significantly changing the core meaning.",
+    "canonical_sequence": [
+      "毎朝(まいあさ)",
+      "子供(こども)に",
+      "牛乳(ぎゅうにゅう)を",
+      "飲(の)ませて"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "子供(こども)に",
+        "毎朝(まいあさ)",
+        "牛乳(ぎゅうにゅう)を",
+        "飲(の)ませて"
+      ],
+      [
+        "子供(こども)に",
+        "牛乳(ぎゅうにゅう)を",
+        "毎朝(まいあさ)",
+        "飲(の)ませて"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_93",
+    "ambiguity_reason": "The interjection/discourse marker 'そういえば' (speaking of which) can naturally precede the topic '今日は' or follow it. Both arrangements are common and convey the same meaning.",
+    "canonical_sequence": [
+      "そう",
+      "いえば、",
+      "今日(きょう)",
+      "は"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "今日(きょう)",
+        "は",
+        "そう",
+        "いえば、"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_95",
+    "ambiguity_reason": "The clause indicating reason '若いだけに' (precisely because he is young) can naturally precede the subject '彼は' or follow it. Both orders are grammatically correct and convey the same logical relationship.",
+    "canonical_sequence": [
+      "彼(かれ)",
+      "は",
+      "若(わか)い",
+      "だけに"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "若(わか)い",
+        "だけに",
+        "彼(かれ)",
+        "は"
+      ]
+    ]
+  },
+  {
+    "id": "n3_s_96",
+    "ambiguity_reason": "The adverb 'いつでも' (anytime) is flexible in its placement. It can precede the conditional clause '謝りさえすれば' or follow it (as in the canonical order), without significantly changing the meaning of 'forgive anytime under that condition'.",
+    "canonical_sequence": [
+      "謝(あやま)り",
+      "さえ",
+      "すれば、",
+      "いつでも"
+    ],
+    "alternate_valid_sequences": [
+      [
+        "いつでも",
+        "謝(あやま)り",
+        "さえ",
+        "すれば、"
+      ]
+    ]
+  }
+]

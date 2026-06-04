@@ -1,0 +1,221 @@
+/**
+ * VIP Sale Email — Cloud Function (Resend)
+ * 
+ * デプロイ: npx firebase-tools deploy --only functions:sendVipSaleEmails
+ * dry-run:  curl "https://<url>?mode=dry-run&minDays=1"
+ * 送信:     curl "https://<url>?mode=send&minDays=1"
+ */
+const { onRequest } = require("firebase-functions/v2/https");
+const admin = require('firebase-admin');
+const cors = require('cors')({ origin: true });
+
+function buildVipSaleHtml(displayName) {
+    const name = displayName || 'Eagle Learner';
+    return `<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"></head>
+<body style="margin: 0; padding: 0; font-family: 'Helvetica Neue', Arial, sans-serif; background: #f0f2f5;">
+<div style="max-width: 600px; margin: 0 auto; padding: 20px;">
+  <div style="background: linear-gradient(135deg, #1a1a2e, #16213e); border-radius: 24px; padding: 40px 30px; color: #fff;">
+    <div style="text-align: center; margin-bottom: 30px;">
+      <h1 style="font-size: 28px; margin: 0 0 8px; color: #FFD700;">🦅✨ Soya Project Eagle</h1>
+      <p style="color: #aaa; font-size: 14px; margin: 0;">Eagle PRO is Launching Soon!</p>
+    </div>
+    <div style="font-size: 15px; line-height: 1.8; color: #ddd; margin: 25px 0;">
+      Hey <strong style="color: #fff;">${name}</strong>! 👋<br><br>
+      Thank you for always using our AI-powered language platform.<br>
+      Today, we have a <strong style="color: #FFD700;">very important and exciting announcement</strong> for you.<br><br>
+      Soon, we will be officially launching <strong>"Eagle PRO"</strong>, our monthly premium subscription plan that unlocks the full potential of our platform!<br><br>
+      To celebrate this upcoming launch, we are offering a <strong>massive, limited-time campaign</strong> exclusively for our active learners who have supported us.
+    </div>
+    <div style="background: rgba(52, 152, 219, 0.1); border-radius: 20px; padding: 25px; margin: 25px 0; border: 2px solid rgba(52, 152, 219, 0.3);">
+      <div style="font-size: 18px; font-weight: 900; color: #3498db; margin-bottom: 10px; text-align: center;">
+        🚀 Just Added: JLPT N2 Full Mock Exam!
+      </div>
+      <div style="font-size: 14px; color: #ccc; line-height: 1.8;">
+        Great news! We have just released a <strong>Full, 107-question Serious Mock Exam</strong> for JLPT N2. Complete with Vocabulary, Grammar, Reading, and a fully narrated Listening section. Test your skills now and share your score on X (Twitter)! Best of all, this mock exam is currently <strong style="color: #fff;">100% Free</strong> to play!
+      </div>
+    </div>
+
+    <div style="background: linear-gradient(135deg, rgba(255,215,0,0.1), rgba(255,165,0,0.05)); border-radius: 20px; padding: 25px; margin: 25px 0; border: 2px solid rgba(255,215,0,0.2);">
+      <div style="font-size: 18px; font-weight: 900; color: #FFD700; margin-bottom: 15px; text-align: center;">
+        👑 Limited-Time 'Lifetime VIP' Sale
+      </div>
+      <div style="font-size: 14px; color: #ccc; line-height: 1.8;">
+        Before we transition to a monthly subscription model, we are offering Lifetime VIP access passes. With a simple one-time payment, you will get permanent, unlimited access to all current and future PRO features forever!
+        <br><br>
+        <span style="text-decoration: line-through; color: #888;">Regular Price: $299</span><br>
+        <strong style="color: #FFD700; font-size: 18px;">🔥 Pre-Launch Special: $49.99 (One-time payment)</strong><br>
+        <strong style="color: #ff6b6b;">⏳ Deadline: Until May 31, 2026 (11:59 PM JST)</strong><br>
+        <strong style="color: #ff6b6b;">🚨 Strict Limit: Only 20 passes available! (1 pass claimed, exactly 19 remaining! The sale will close immediately once all passes are sold, even before the deadline.)</strong>
+      </div>
+    </div>
+
+    <div style="background: rgba(255,255,255,0.05); border-radius: 16px; padding: 20px; margin: 25px 0;">
+      <div style="font-size: 16px; font-weight: 900; color: #fff; margin-bottom: 12px;">✨ Lifetime VIP Benefits</div>
+      <div style="font-size: 14px; color: #ccc; line-height: 1.8;">
+        ✅ <strong style="color: #fff;">No monthly fees</strong> — Pay once, learn forever.
+      </div>
+    </div>
+
+    <div style="background: rgba(255,100,100,0.1); border-radius: 16px; padding: 20px; border: 1px solid rgba(255,100,100,0.2); margin: 25px 0;">
+      <div style="font-size: 14px; color: #fff; font-weight: bold; margin-bottom: 8px;">⚠️ Important Note Regarding Our Unique Ads (CPM)</div>
+      <div style="font-size: 13px; color: #ccc; line-height: 1.6;">
+        To provide you with high-quality AI learning, Soya Project Eagle incurs massive AI server costs every month. To help cover these costs without charging high subscription fees, we are adopting a proprietary advertising system called <strong>CPM (Cost Per Memory)</strong>, which we plan to fully roll out in the future. Unlike traditional display ads, this unique system is designed to integrate with your learning and memory cycles.<br><br>
+        Because of this, <strong>these CPM (Cost Per Memory) ads will continue to be shown on the platform, even for Lifetime VIP members.</strong> This allows us to keep providing and improving our AI learning tools without charging prohibitive subscription fees. We deeply appreciate your understanding and support!
+      </div>
+    </div>
+
+    <div style="font-size: 14px; line-height: 1.8; color: #ddd; text-align: center; margin: 20px 0;">
+      Once we reach 20 buyers or the May 31 deadline passes, this one-time purchase option will be gone forever. This is your absolute best chance to invest in your language learning journey for life!
+    </div>
+
+    <div style="text-align: center; margin: 35px 0 20px;">
+      <a href="https://soya-eagle-online.com" style="display: inline-block; padding: 18px 40px; background: linear-gradient(135deg, #FFD700, #FFA500); color: #1a1a2e; text-decoration: none; border-radius: 30px; font-weight: 900; font-size: 16px; box-shadow: 0 8px 25px rgba(255,165,0,0.4);">👉 Claim Your VIP Access for $49.99 Now</a>
+      <div style="font-size: 12px; color: #aaa; margin-top: 10px;">(Before they run out!)</div>
+    </div>
+
+    <div style="font-size: 13px; color: #999; text-align: center; margin-top: 25px;">
+      We are committed to continuously supporting your language learning journey.<br>
+      Thank you for flying with Soya Project Eagle!
+    </div>
+  </div>
+  <div style="text-align: center; margin-top: 30px; font-size: 12px; color: #666;">
+    <p>Soya Project Eagle — Language Learning Platform</p>
+    <p>You received this email because you have an account on Soya Project Eagle.</p>
+    <p><a href="https://soya-eagle-online.com" style="color: #888;">soya-eagle-online.com</a></p>
+  </div>
+</div>
+</body>
+</html>`;
+}
+
+async function sendWithResend(apiKey, to, subject, html) {
+    const res = await fetch('https://api.resend.com/emails', {
+        method: 'POST',
+        headers: {
+            'Authorization': `Bearer ${apiKey}`,
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+            from: 'Soya Project Eagle <noreply@soya-eagle-online.com>',
+            to: [to],
+            subject,
+            html,
+        }),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(JSON.stringify(data));
+    return data;
+}
+
+exports.sendVipSaleEmails = onRequest({ 
+    region: "us-central1",
+    timeoutSeconds: 300,
+    memory: "512MiB",
+    invoker: "public",
+    secrets: ["RESEND_API_KEY"],
+    serviceAccount: "soya-eagle-online@appspot.gserviceaccount.com"
+}, async (req, res) => {
+    cors(req, res, async () => {
+        try {
+            const mode = req.query.mode || req.body.mode || 'dry-run';
+            const minDays = parseInt(req.query.minDays || '1', 10); // Default to active users (>= 1 study day)
+            const activeToday = req.query.activeToday === 'true' || req.body.activeToday === true;
+            const db = admin.firestore();
+            const auth = admin.auth();
+
+            // Fetch users based on activeToday or minDays filter
+            let usersSnap;
+            let targetDate = '';
+            if (activeToday) {
+                const jstOffset = 9 * 60 * 60 * 1000;
+                const jstDate = new Date(Date.now() + jstOffset);
+                targetDate = jstDate.toISOString().split('T')[0];
+                usersSnap = await db.collection('users')
+                    .where('lastActiveDate', '==', targetDate)
+                    .get();
+            } else if (minDays > 0) {
+                usersSnap = await db.collection('users')
+                    .where('totalStudyDays', '>=', minDays)
+                    .get();
+            } else {
+                usersSnap = await db.collection('users').get();
+            }
+
+            const results = {
+                mode,
+                activeTodayFilter: activeToday,
+                targetDate: targetDate || 'N/A',
+                minDaysFilter: minDays,
+                totalUsersMatched: usersSnap.size,
+                skippedPremium: [],
+                skippedNoEmail: [],
+                targets: [],
+                sent: [],
+                failed: []
+            };
+
+            for (const docSnap of usersSnap.docs) {
+                const data = docSnap.data();
+                
+                // Skip already premium users
+                if (data.isPremium === true || data.isPremiumForever === true) {
+                    results.skippedPremium.push({ uid: docSnap.id, name: data.displayName || 'N/A' });
+                    continue;
+                }
+
+                try {
+                    const userRecord = await auth.getUser(docSnap.id);
+                    const email = userRecord.email;
+
+                    if (!email) {
+                        results.skippedNoEmail.push({ uid: docSnap.id, name: data.displayName || 'N/A' });
+                        continue;
+                    }
+
+                    results.targets.push({
+                        uid: docSnap.id,
+                        email,
+                        displayName: data.displayName || userRecord.displayName || 'Eagle Learner',
+                    });
+                } catch (err) {
+                    results.skippedNoEmail.push({ uid: docSnap.id, name: data.displayName || 'N/A', error: err.message });
+                }
+            }
+
+            if (mode === 'send') {
+                const resendKey = process.env.RESEND_API_KEY;
+
+                if (!resendKey) {
+                    res.status(400).json({ 
+                        error: 'RESEND_API_KEY secret not set.',
+                        hint: 'Run: npx firebase-tools functions:secrets:set RESEND_API_KEY',
+                        ...results 
+                    });
+                    return;
+                }
+
+                for (const target of results.targets) {
+                    try {
+                        await sendWithResend(
+                            resendKey,
+                            target.email,
+                            `🚨 [Final Notice] ⏳ Soya Project Eagle — 'Lifetime VIP' Sale! Last 24 Hours! 👑`,
+                            buildVipSaleHtml(target.displayName)
+                        );
+                        results.sent.push(target.email);
+                        await new Promise(r => setTimeout(r, 500));
+                    } catch (err) {
+                        results.failed.push({ email: target.email, error: err.message });
+                    }
+                }
+            }
+
+            res.json(results);
+        } catch (error) {
+            console.error('sendVipSaleEmails error:', error);
+            res.status(500).json({ error: error.message });
+        }
+    });
+});

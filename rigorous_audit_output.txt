@@ -1,0 +1,87 @@
+📦 Loading data...
+🔬 Rigorously scanning ALL 100 questions for missing valid answers...
+   Scanning batch 1 to 10...
+   Scanning batch 11 to 20...
+   Scanning batch 21 to 30...
+   Scanning batch 31 to 40...
+   Scanning batch 41 to 50...
+   Scanning batch 51 to 60...
+   Scanning batch 61 to 70...
+   Scanning batch 71 to 80...
+   Scanning batch 81 to 90...
+   Scanning batch 91 to 100...
+\n================= RIGOROUS AUDIT RESULTS ==================
+⚠️ AI detected 24 fatal bugs where a correct valid answer is NOT in the answers array!
+\n- ID: n3_s_4
+  Missing valid answer(s) for ★: ["失敗"]
+  Justification: The arrangement 'たとえ 絶対に 失敗 しても、 絶対に あきらめない。' is grammatically natural. In this arrangement, '失敗' occupies the '★' slot, but '失敗' is not included in the 'answers' array.
+\n- ID: n3_s_17
+  Missing valid answer(s) for ★: ["ため"]
+  Justification: 人は 毎日 食べる ため に、 生きている。
+\n- ID: n3_s_18
+  Missing valid answer(s) for ★: ["複雑に"]
+  Justification: 考えれば 考える ほど 複雑に ますます なる。
+\n- ID: n3_s_21
+  Missing valid answer(s) for ★: ["と"]
+  Justification: 彼は 日本へ 留学生 と して、 来た。
+\n- ID: n3_s_23
+  Missing valid answer(s) for ★: ["休む"]
+  Justification: 明日は 絶対 仕事を 休む わけには 行かない。
+\n- ID: n3_s_24
+  Missing valid answer(s) for ★: ["と"]
+  Justification: 先生は お休み だ と 今日、 そうだ。
+\n- ID: n3_s_26
+  Missing valid answer(s) for ★: ["代わり"]
+  Justification: 今日は 出かける 代わり に、 家にいた。
+\n- ID: n3_s_32
+  Missing valid answer(s) for ★: ["私"]
+  Justification: 「最近 病気がち だから 私 は 注意だ。」は自然な日本語の文であり、「私」が「★」の位置に来ますが、「answers」に含まれていません。
+\n- ID: n3_s_33
+  Missing valid answer(s) for ★: ["で調子が"]
+  Justification: 「今日は 風邪 気味 で調子が 少し 悪い。」は自然な日本語の文であり、「で調子が」が「★」の位置に来ますが、「answers」に含まれていません。
+\n- ID: n3_s_37
+  Missing valid answer(s) for ★: ["今も"]
+  Justification: 「私は お化け なんか、 今も 絶対に 信じられない。」は自然な日本語の文であり、「今も」が「★」の位置に来ますが、「answers」に含まれていません。
+\n- ID: n3_s_41
+  Missing valid answer(s) for ★: ["自由に"]
+  Justification: The sentence '年齢 を とわず、 自由に だれでも 参加できます。' is grammatically natural, and in this arrangement, '自由に' lands in the '★' slot, but '自由に' is not included in the 'answers' array.
+\n- ID: n3_s_47
+  Missing valid answer(s) for ★: ["に","絶対に"]
+  Justification: The sentence '彼が 絶対に 犯人 に 違い ない。' is grammatically natural, and in this arrangement, 'に' lands in the '★' slot, but 'に' is not included in the 'answers' array. Also, the sentence '彼が 犯人 に 絶対に 違い ない。' is grammatically natural, and in this arrangement, '絶対に' lands in the '★' slot, but '絶対に' is not included in the 'answers' array.
+\n- ID: n3_s_56
+  Missing valid answer(s) for ★: ["ない"]
+  Justification: The arrangement '意見が 二人は まとまら ない まま、 分かれた。' is grammatically natural. In this arrangement, 'ない' falls into the ★ slot, but 'ない' is not included in the 'answers' array.
+\n- ID: n3_s_57
+  Missing valid answer(s) for ★: ["いい"]
+  Justification: The arrangement '彼は とても 頭が いい だけでなく、 やさしい。' is grammatically natural. In this arrangement, 'いい' falls into the ★ slot, but 'いい' is not included in the 'answers' array.
+\n- ID: n3_s_60
+  Missing valid answer(s) for ★: []
+  Justification: It is impossible to construct a grammatically natural Japanese sentence using all four provided choices ('あまり', 'たくさん', '飲む', '物だ、') within the given 'display' structure 'お酒は ＿＿ ＿＿ ★ ＿＿ べきではない。'. The choice '物だ、' cannot be naturally integrated into the sentence while maintaining grammatical correctness and naturalness, especially in conjunction with 'べきではない'.
+\n- ID: n3_s_66
+  Missing valid answer(s) for ★: ["に"]
+  Justification: The sentence '今年は 去年 に 比べて、 暑い。' is a perfectly natural Japanese sentence using all provided choices. In this arrangement, 'に' lands in the '★' (3rd) slot, but 'に' is not included in the 'answers' array.
+\n- ID: n3_s_71
+  Missing valid answer(s) for ★: ["ない"]
+  Justification: The sentence '私は 疲れて、 歩け ない くらい 大変だ。' is a perfectly natural Japanese sentence. In this arrangement, 'ない' lands in the '★' slot, but 'ない' is not included in the 'answers' array.
+\n- ID: n3_s_75
+  Missing valid answer(s) for ★: []
+  Justification: The quiz is structurally flawed. The 'display' string already contains '鍵は', but '鍵は' is also provided as one of the 'choices'. It is impossible to construct a perfectly natural Japanese sentence using all four 'choices' in the four blank slots without creating a redundant and unnatural phrase like '鍵は 鍵は'.
+\n- ID: n3_s_77
+  Missing valid answer(s) for ★: []
+  Justification: The quiz is structurally flawed. The 'display' string already contains '早く', but '早く' is also provided as one of the 'choices'. It is impossible to construct a perfectly natural Japanese sentence using all four 'choices' in the four blank slots without creating a redundant and unnatural phrase like '早く 早く'.
+\n- ID: n3_s_78
+  Missing valid answer(s) for ★: []
+  Justification: The quiz is structurally flawed. The 'display' string already contains '止んだ', but '止んだ' is also provided as one of the 'choices'. It is impossible to construct a perfectly natural Japanese sentence using all four 'choices' in the four blank slots without creating a redundant and unnatural phrase like '止んだ 止んだ'.
+\n- ID: n3_s_79
+  Missing valid answer(s) for ★: []
+  Justification: The quiz is structurally flawed. The 'display' string already contains '私', but '私' is also provided as one of the 'choices'. It is impossible to construct a perfectly natural Japanese sentence using all four 'choices' in the four blank slots without creating a redundant and unnatural phrase like '私 私'.
+\n- ID: n3_s_81
+  Missing valid answer(s) for ★: []
+  Justification: The choices array contains '日本人' and '漢字を', which are already present in the display string. It is impossible to form a grammatically natural sentence by placing all 4 choices into the 4 blank slots without repetition or grammatical errors. The provided hiragana 'にほんじん の ように かんじを かく。' only uses two of the choices ('の', 'ように') to fill the blanks, contradicting the requirement to use all 4 choices for 4 blanks.
+\n- ID: n3_s_85
+  Missing valid answer(s) for ★: ["彼"]
+  Justification: The sentence 'お金を 払わずに 彼 は 出ていった。' is a perfectly natural Japanese sentence. In this arrangement, '彼' lands in the ★ slot, but '彼' is not included in the 'answers' array.
+\n- ID: n3_s_92
+  Missing valid answer(s) for ★: ["全て","飛行機が"]
+  Justification: The sentence '台風の 影響で、 飛行機が 全て 欠航に なった。' is grammatically natural. In this arrangement, '全て' lands in the '★' slot, but it is not included in the 'answers' array. Additionally, the sentence '台風の 影響で、 全て 飛行機が 欠航に なった。' is also grammatically natural. In this arrangement, '飛行機が' lands in the '★' slot, but it is not included in the 'answers' array.
+===========================================================\n

@@ -1,0 +1,33 @@
+[2026-05-24 00:48:44] 🔑 Successfully loaded GEMINI_TTS_API_KEY from .env
+[2026-05-24 00:48:44] ==================================================
+[2026-05-24 00:48:44] 🚀 STARTING HARUKA-BUCHO ANIME TTS REGENERATION
+[2026-05-24 00:48:44]    Model: gemini-2.5-pro-preview-tts  |  Voice: Aoede (Moe Anime Voice)
+[2026-05-24 00:48:44]    Target: 20 files ➔ frontend/public/assets/audio/haruka
+[2026-05-24 00:48:44] ==================================================
+[2026-05-24 00:48:44] [1/20] ⚡ Skipping haruka_correct_lvl1_1.mp3 (Already exists and is valid)
+[2026-05-24 00:48:44] [2/20] ⚡ Skipping haruka_correct_lvl1_2.mp3 (Already exists and is valid)
+[2026-05-24 00:48:44] [3/20] Processing haruka_correct_lvl1_3.mp3...
+[2026-05-24 00:48:52]   ✅ Saved to frontend/public/assets/audio/haruka/haruka_correct_lvl1_3.mp3 (435904 bytes)
+[2026-05-24 00:48:56] [4/20] ⚡ Skipping haruka_correct_lvl2_1.mp3 (Already exists and is valid)
+[2026-05-24 00:48:56] [5/20] ⚡ Skipping haruka_correct_lvl2_2.mp3 (Already exists and is valid)
+[2026-05-24 00:48:56] [6/20] Processing haruka_correct_lvl2_3.mp3...
+[2026-05-24 00:49:04]   ✅ Saved to frontend/public/assets/audio/haruka/haruka_correct_lvl2_3.mp3 (499904 bytes)
+[2026-05-24 00:49:08] [7/20] ⚡ Skipping haruka_correct_lvl3_1.mp3 (Already exists and is valid)
+[2026-05-24 00:49:08] [8/20] ⚡ Skipping haruka_correct_lvl3_2.mp3 (Already exists and is valid)
+[2026-05-24 00:49:08] [9/20] ⚡ Skipping haruka_incorrect_lvl1_1.mp3 (Already exists and is valid)
+[2026-05-24 00:49:08] [10/20] ⚡ Skipping haruka_incorrect_lvl1_2.mp3 (Already exists and is valid)
+[2026-05-24 00:49:08] [11/20] Processing haruka_incorrect_lvl1_3.mp3...
+[2026-05-24 00:49:16]   ✅ Saved to frontend/public/assets/audio/haruka/haruka_incorrect_lvl1_3.mp3 (471744 bytes)
+[2026-05-24 00:49:20] [12/20] ⚡ Skipping haruka_incorrect_lvl2_1.mp3 (Already exists and is valid)
+[2026-05-24 00:49:20] [13/20] ⚡ Skipping haruka_incorrect_lvl2_2.mp3 (Already exists and is valid)
+[2026-05-24 00:49:20] [14/20] Processing haruka_incorrect_lvl2_3.mp3...
+[2026-05-24 00:49:28]   ✅ Saved to frontend/public/assets/audio/haruka/haruka_incorrect_lvl2_3.mp3 (481984 bytes)
+[2026-05-24 00:49:32] [15/20] ⚡ Skipping haruka_incorrect_lvl3_1.mp3 (Already exists and is valid)
+[2026-05-24 00:49:32] [16/20] ⚡ Skipping haruka_tap_lvl1.mp3 (Already exists and is valid)
+[2026-05-24 00:49:32] [17/20] ⚡ Skipping haruka_tap_lvl2.mp3 (Already exists and is valid)
+[2026-05-24 00:49:32] [18/20] ⚡ Skipping haruka_tap_lvl3.mp3 (Already exists and is valid)
+[2026-05-24 00:49:32] [19/20] ⚡ Skipping haruka_levelup.mp3 (Already exists and is valid)
+[2026-05-24 00:49:32] [20/20] ⚡ Skipping haruka_promotion.mp3 (Already exists and is valid)
+[2026-05-24 00:49:32] 
+🎉 Generation cycle finished.
+[2026-05-24 00:49:32] ==================================================

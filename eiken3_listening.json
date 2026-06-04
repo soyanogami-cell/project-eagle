@@ -1,0 +1,427 @@
+[
+  {
+    "id": "eiken3_listening_p1_0",
+    "type": "listening_quick",
+    "examSection": "LISTENING",
+    "taskLabel": "Part 1: Conversational Responses",
+    "lines": [
+      {
+        "speaker": "Woman",
+        "text": "Excuse me, how can I get to the station?"
+      },
+      {
+        "speaker": "Option 1",
+        "text": "1. By train."
+      },
+      {
+        "speaker": "Option 2",
+        "text": "2. Go straight and turn right."
+      },
+      {
+        "speaker": "Option 3",
+        "text": "3. It's very big."
+      }
+    ],
+    "options": [
+      "1. By train.",
+      "2. Go straight and turn right.",
+      "3. It's very big."
+    ],
+    "correct": "2. Go straight and turn right.",
+    "explanation": "駅への行き方（how can I get to...）を尋ねる質問です。道を案内している「まっすぐ進んで右に曲がってください」という2が正解です。"
+  },
+  {
+    "id": "eiken3_listening_p1_1",
+    "type": "listening_quick",
+    "examSection": "LISTENING",
+    "taskLabel": "Part 1: Conversational Responses",
+    "lines": [
+      {
+        "speaker": "Boy",
+        "text": "I passed the math test!"
+      },
+      {
+        "speaker": "Option 1",
+        "text": "1. Congratulations!"
+      },
+      {
+        "speaker": "Option 2",
+        "text": "2. You're welcome."
+      },
+      {
+        "speaker": "Option 3",
+        "text": "3. I'm sorry to hear that."
+      }
+    ],
+    "options": [
+      "1. Congratulations!",
+      "2. You're welcome.",
+      "3. I'm sorry to hear that."
+    ],
+    "correct": "1. Congratulations!",
+    "explanation": "「数学のテストに合格したよ！」という嬉しい報告に対する返答です。「おめでとう！」と祝福する1が正解です。"
+  },
+  {
+    "id": "eiken3_listening_p1_2",
+    "type": "listening_quick",
+    "examSection": "LISTENING",
+    "taskLabel": "Part 1: Conversational Responses",
+    "lines": [
+      {
+        "speaker": "Man",
+        "text": "Would you like some more coffee?"
+      },
+      {
+        "speaker": "Option 1",
+        "text": "1. Yes, I like it."
+      },
+      {
+        "speaker": "Option 2",
+        "text": "2. No, thank you."
+      },
+      {
+        "speaker": "Option 3",
+        "text": "3. I'm drinking water."
+      }
+    ],
+    "options": [
+      "1. Yes, I like it.",
+      "2. No, thank you.",
+      "3. I'm drinking water."
+    ],
+    "correct": "2. No, thank you.",
+    "explanation": "「コーヒーをもう少しどうですか？」と勧める表現（Would you like...?）です。丁寧にお断りをする「いいえ、結構です」という2が正解です。"
+  },
+  {
+    "id": "eiken3_listening_p1_3",
+    "type": "listening_quick",
+    "examSection": "LISTENING",
+    "taskLabel": "Part 1: Conversational Responses",
+    "lines": [
+      {
+        "speaker": "Girl",
+        "text": "What are you going to do this weekend?"
+      },
+      {
+        "speaker": "Option 1",
+        "text": "1. I went to the park."
+      },
+      {
+        "speaker": "Option 2",
+        "text": "2. I'm going to visit my grandmother."
+      },
+      {
+        "speaker": "Option 3",
+        "text": "3. It was sunny."
+      }
+    ],
+    "options": [
+      "1. I went to the park.",
+      "2. I'm going to visit my grandmother.",
+      "3. It was sunny."
+    ],
+    "correct": "2. I'm going to visit my grandmother.",
+    "explanation": "「今週末は何をする予定ですか？」と未来の予定（are you going to do）を聞かれています。未来の予定を答えている「祖母を訪ねる予定です」という2が正解です。1と3は過去形なので不適切です。"
+  },
+  {
+    "id": "eiken3_listening_p1_4",
+    "type": "listening_quick",
+    "examSection": "LISTENING",
+    "taskLabel": "Part 1: Conversational Responses",
+    "lines": [
+      {
+        "speaker": "Woman",
+        "text": "Thank you for helping me with my homework."
+      },
+      {
+        "speaker": "Option 1",
+        "text": "1. No problem."
+      },
+      {
+        "speaker": "Option 2",
+        "text": "2. Here you are."
+      },
+      {
+        "speaker": "Option 3",
+        "text": "3. Me too."
+      }
+    ],
+    "options": [
+      "1. No problem.",
+      "2. Here you are.",
+      "3. Me too."
+    ],
+    "correct": "1. No problem.",
+    "explanation": "「宿題を手伝ってくれてありがとう」という感謝の言葉に対する返答です。「どういたしまして／問題ないよ」という意味の No problem. が正解です。"
+  },
+  {
+    "id": "eiken3_listening_p2_0",
+    "type": "listening_task",
+    "examSection": "LISTENING",
+    "taskLabel": "Part 2: Conversations",
+    "lines": [
+      {
+        "speaker": "Boy",
+        "text": "Are you free this Saturday, Yumi?"
+      },
+      {
+        "speaker": "Girl",
+        "text": "Yes, I am. Why?"
+      },
+      {
+        "speaker": "Boy",
+        "text": "Let's go to the new movie theater in front of the station."
+      },
+      {
+        "speaker": "Girl",
+        "text": "Sounds great! I want to see an action movie."
+      }
+    ],
+    "question": "Where will the boy and girl go this Saturday?",
+    "options": [
+      "To the station.",
+      "To a movie theater.",
+      "To a video store.",
+      "To the girl's house."
+    ],
+    "correct": "To a movie theater.",
+    "explanation": "男の子が「駅前の新しい映画館に行こう」と誘い、女の子が「いいわね」と答えているため、正解は「映画館に行く（To a movie theater.）」です。"
+  },
+  {
+    "id": "eiken3_listening_p2_1",
+    "type": "listening_task",
+    "examSection": "LISTENING",
+    "taskLabel": "Part 2: Conversations",
+    "lines": [
+      {
+        "speaker": "Woman",
+        "text": "Excuse me. I'm looking for a winter coat."
+      },
+      {
+        "speaker": "Man",
+        "text": "They are on the third floor, ma'am."
+      },
+      {
+        "speaker": "Woman",
+        "text": "Thank you. Can I use the elevator?"
+      },
+      {
+        "speaker": "Man",
+        "text": "Yes, it's right over there, next to the stairs."
+      }
+    ],
+    "question": "What does the woman want to buy?",
+    "options": [
+      "A winter coat.",
+      "An elevator.",
+      "Some stairs.",
+      "A winter hat."
+    ],
+    "correct": "A winter coat.",
+    "explanation": "女性は最初に「冬用のコートを探しています（I'm looking for a winter coat.）」と言っているため、正解は「冬用のコート（A winter coat.）」です。"
+  },
+  {
+    "id": "eiken3_listening_p2_2",
+    "type": "listening_task",
+    "examSection": "LISTENING",
+    "taskLabel": "Part 2: Conversations",
+    "lines": [
+      {
+        "speaker": "Girl",
+        "text": "Ken, I forgot my dictionary. Can I use yours?"
+      },
+      {
+        "speaker": "Boy",
+        "text": "Sorry, I left mine at home today."
+      },
+      {
+        "speaker": "Girl",
+        "text": "Oh, no. We have an English class next."
+      },
+      {
+        "speaker": "Boy",
+        "text": "Why don't you ask Mr. Smith? He has a lot of dictionaries in the library."
+      }
+    ],
+    "question": "Why can't the girl use Ken's dictionary?",
+    "options": [
+      "Because Ken is using it now.",
+      "Because Ken left it at home.",
+      "Because Mr. Smith has it.",
+      "Because it is in the library."
+    ],
+    "correct": "Because Ken left it at home.",
+    "explanation": "女の子が辞書を貸してほしいと頼んだのに対し、ケンは「今日は家に置いてきたんだ（I left mine at home today.）」と答えているため、正解は「ケンが家に置いてきたから（Because Ken left it at home.）」です。"
+  },
+  {
+    "id": "eiken3_listening_p2_3",
+    "type": "listening_task",
+    "examSection": "LISTENING",
+    "taskLabel": "Part 2: Conversations",
+    "lines": [
+      {
+        "speaker": "Man",
+        "text": "Mary, can you help me wash the car?"
+      },
+      {
+        "speaker": "Girl",
+        "text": "I'm reading a book right now, Dad."
+      },
+      {
+        "speaker": "Man",
+        "text": "Please? It's very dirty, and we are going to drive to Grandma's house this afternoon."
+      },
+      {
+        "speaker": "Girl",
+        "text": "All right. I'll be there in a minute."
+      }
+    ],
+    "question": "What will Mary do next?",
+    "options": [
+      "Read a book.",
+      "Go to Grandma's house.",
+      "Wash the car.",
+      "Drive a car."
+    ],
+    "correct": "Wash the car.",
+    "explanation": "父親に「車を洗うのを手伝って」と頼まれ、メアリーは最終的に「わかった。すぐ行くわ（All right. I'll be there in a minute.）」と承諾しているため、正解は「車を洗う（Wash the car.）」です。"
+  },
+  {
+    "id": "eiken3_listening_p2_4",
+    "type": "listening_task",
+    "examSection": "LISTENING",
+    "taskLabel": "Part 2: Conversations",
+    "lines": [
+      {
+        "speaker": "Man",
+        "text": "Are you ready to order?"
+      },
+      {
+        "speaker": "Woman",
+        "text": "Yes. I'll have the chicken sandwich and a cup of coffee."
+      },
+      {
+        "speaker": "Man",
+        "text": "I'm sorry, but we don't have any chicken today. How about a beef sandwich?"
+      },
+      {
+        "speaker": "Woman",
+        "text": "Okay, I'll have that."
+      }
+    ],
+    "question": "What will the woman eat?",
+    "options": [
+      "A chicken sandwich.",
+      "A beef sandwich.",
+      "A cup of coffee.",
+      "Some fish."
+    ],
+    "correct": "A beef sandwich.",
+    "explanation": "女性は最初チキンサンドイッチを注文しましたが、店員に「今日はチキンがありません。ビーフサンドイッチはいかがですか」と提案され、「それにします」と答えているため、正解は「ビーフサンドイッチ（A beef sandwich.）」です。"
+  },
+  {
+    "id": "eiken3_listening_p3_0",
+    "type": "listening_task",
+    "examSection": "LISTENING",
+    "taskLabel": "Part 3: Short Passages",
+    "lines": [
+      {
+        "speaker": "Woman",
+        "text": "Welcome to the city museum. Today, we have a special exhibition about dinosaurs on the second floor. Please do not take pictures inside the museum. Enjoy your visit."
+      }
+    ],
+    "question": "What is on the second floor?",
+    "options": [
+      "A restaurant.",
+      "A gift shop.",
+      "A dinosaur exhibition.",
+      "A picture gallery."
+    ],
+    "correct": "A dinosaur exhibition.",
+    "explanation": "女性は「今日は2階で恐竜に関する特別展があります（we have a special exhibition about dinosaurs on the second floor）」と説明しています。したがって正解は「A dinosaur exhibition.」です。"
+  },
+  {
+    "id": "eiken3_listening_p3_1",
+    "type": "listening_task",
+    "examSection": "LISTENING",
+    "taskLabel": "Part 3: Short Passages",
+    "lines": [
+      {
+        "speaker": "Man",
+        "text": "Ken likes playing soccer. He usually plays with his friends in the park on Saturdays. But this weekend, it will rain, so he is going to read a book at home."
+      }
+    ],
+    "question": "What is Ken going to do this weekend?",
+    "options": [
+      "Play soccer in the park.",
+      "Read a book at home.",
+      "Buy a new book.",
+      "Go to his friend's house."
+    ],
+    "correct": "Read a book at home.",
+    "explanation": "ケンは普段土曜日に公園でサッカーをしますが、「今週末は雨が降るので、家で本を読むつもりです（he is going to read a book at home）」と述べられています。したがって正解は「Read a book at home.」です。"
+  },
+  {
+    "id": "eiken3_listening_p3_2",
+    "type": "listening_task",
+    "examSection": "LISTENING",
+    "taskLabel": "Part 3: Short Passages",
+    "lines": [
+      {
+        "speaker": "Man",
+        "text": "Attention, students. Tomorrow is the school sports day. Please come to school by 8:30 a.m. Don't forget to bring your water bottles and a towel. We will have lunch in the gym."
+      }
+    ],
+    "question": "What time should the students come to school tomorrow?",
+    "options": [
+      "By 8:00 a.m.",
+      "By 8:30 a.m.",
+      "By 9:00 a.m.",
+      "By 9:30 a.m."
+    ],
+    "correct": "By 8:30 a.m.",
+    "explanation": "男性は生徒たちに向けて「午前8時30分までに学校に来てください（Please come to school by 8:30 a.m.）」とアナウンスしています。したがって正解は「By 8:30 a.m.」です。"
+  },
+  {
+    "id": "eiken3_listening_p3_3",
+    "type": "listening_task",
+    "examSection": "LISTENING",
+    "taskLabel": "Part 3: Short Passages",
+    "lines": [
+      {
+        "speaker": "Woman",
+        "text": "Yumi went to the supermarket to buy some apples and milk. However, there were no apples left. So, she bought some oranges and milk instead. She went back home and made some juice."
+      }
+    ],
+    "question": "What did Yumi buy at the supermarket?",
+    "options": [
+      "Apples and milk.",
+      "Apples and oranges.",
+      "Oranges and milk.",
+      "Only milk."
+    ],
+    "correct": "Oranges and milk.",
+    "explanation": "由美はリンゴと牛乳を買いに行きましたが、リンゴが売り切れていたため、「代わりにオレンジと牛乳を買いました（she bought some oranges and milk instead）」。したがって正解は「Oranges and milk.」です。"
+  },
+  {
+    "id": "eiken3_listening_p3_4",
+    "type": "listening_task",
+    "examSection": "LISTENING",
+    "taskLabel": "Part 3: Short Passages",
+    "lines": [
+      {
+        "speaker": "Woman",
+        "text": "Next week, my family is going to travel to Hokkaido. We are going to stay there for three days. My brother wants to eat delicious seafood, and I want to go skiing. I can't wait."
+      }
+    ],
+    "question": "How long will the family stay in Hokkaido?",
+    "options": [
+      "For two days.",
+      "For three days.",
+      "For four days.",
+      "For a week."
+    ],
+    "correct": "For three days.",
+    "explanation": "話し手は家族での北海道旅行について、「私たちはそこに3日間滞在する予定です（We are going to stay there for three days.）」と言っています。したがって正解は「For three days.」です。"
+  }
+]

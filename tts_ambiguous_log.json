@@ -1,0 +1,223 @@
+[
+  {
+    "q": {
+      "id": "n3_s_24",
+      "type": "syntax",
+      "english": "Teacher, today, due to a cold, is absent, that, it is said. [Syntax]",
+      "display": "先生(せんせい)は 今日(きょう)、 ＿＿ ＿＿ ★ ＿＿ そうだ。",
+      "choices": [
+        "風邪(かぜ)",
+        "で",
+        "お休(やす)みだ",
+        "と"
+      ],
+      "answers": [
+        "お休(やす)みだ"
+      ],
+      "hiragana": "せんせいは きょう、 かぜ で おやすみだ と そうだ。",
+      "explanation": "[普通形(ふつうけい)] + [とそうだ] = I heard that ~ / It seems that ~ (reporting what one heard)",
+      "audio_pronunciation": "せんせいわ きょう、 かぜ で おやすみだ と そうだ。"
+    },
+    "data": {
+      "status": "AMBIGUOUS",
+      "word": "かぜ",
+      "fix": "せんせいは きょう、 風邪 で おやすみだ と そうだ。"
+    }
+  },
+  {
+    "q": {
+      "id": "n3_s_30",
+      "type": "syntax",
+      "english": "Why are you taking a day off when it's not even just a cold? [Syntax]",
+      "display": "ただの ＿＿ ＿＿ ★ ＿＿ 休(やす)むのか。",
+      "choices": [
+        "風邪(かぜ)",
+        "で",
+        "さえ",
+        "ないのに、"
+      ],
+      "answers": [
+        "さえ"
+      ],
+      "hiragana": "ただの かぜ で さえ ないのに、 やすむのか。",
+      "explanation": "[名詞(めいし)] + [でさえないのに] = Not even ~ / Let alone ~ (implies something is even less likely or acceptable)"
+    },
+    "data": {
+      "status": "AMBIGUOUS",
+      "word": "かぜ",
+      "fix": "ただの風邪でさえ無いのに、休むのか。"
+    }
+  },
+  {
+    "q": {
+      "id": "n3_s_33",
+      "type": "syntax",
+      "english": "I'm feeling a bit under the weather today, like I'm coming down with a cold. [Syntax]",
+      "display": "今日(きょう)は ＿＿ ＿＿ ★ ＿＿ 悪(わる)い。",
+      "choices": [
+        "少(すこ)し",
+        "風邪(かぜ)",
+        "気味(ぎみ)",
+        "で調子(ちょうし)が"
+      ],
+      "answers": [
+        "気味(ぎみ)",
+        "で調子(ちょうし)が"
+      ],
+      "hiragana": "きょうは すこし かぜ ぎみ でちょうしが わるい。",
+      "explanation": "[名詞(めいし)] + [気味(ぎみ)] = A little ~ / Somewhat ~ (feeling/tendency)",
+      "audio_pronunciation": "きょうわ すこし かぜ ぎみ でちょうしが わるい。"
+    },
+    "data": {
+      "status": "AMBIGUOUS",
+      "word": "かぜ",
+      "fix": "今日は少し風邪気味で調子が悪い。"
+    }
+  },
+  {
+    "q": {
+      "id": "n3_s_36",
+      "type": "syntax",
+      "english": "In addition to the rain, the wind has also become strong. [Syntax]",
+      "display": "雨(あめ)に ＿＿ ＿＿ ★ ＿＿ 強(つよ)くなってきた。",
+      "choices": [
+        "加(くわ)え",
+        "て、",
+        "風(かぜ)",
+        "も"
+      ],
+      "answers": [
+        "風(かぜ)"
+      ],
+      "hiragana": "あめに くわえ て、 かぜ も つやくなってきた。",
+      "explanation": "[名詞(めいし)] + [に加(くわ)えて] = In addition to ~ / Besides ~"
+    },
+    "data": {
+      "status": "AMBIGUOUS",
+      "word": "あめ, かぜ",
+      "fix": "雨に加え て、風も強くなってきた。"
+    }
+  },
+  {
+    "q": {
+      "id": "n3_s_38",
+      "type": "syntax",
+      "english": "Every time I listen to this song, I remember my hometown. [Syntax]",
+      "display": "この ＿＿ ＿＿ ★ ＿＿ 思(おも)い出(だ)す。",
+      "choices": [
+        "曲(きょく)",
+        "を聞(き)く",
+        "度(たび)",
+        "に、故郷(こきょう)を"
+      ],
+      "answers": [
+        "度(たび)"
+      ],
+      "hiragana": "この きょく をきく たび に、ふるさとを おもいだす。",
+      "explanation": "[動詞(どうし)辞書形(じしょけい)] + [たびに] = Every time ~ / Whenever ~"
+    },
+    "data": {
+      "status": "AMBIGUOUS",
+      "word": "たび",
+      "fix": "この曲を聴く度に、故郷を思い出す。"
+    }
+  },
+  {
+    "q": {
+      "id": "n3_s_44",
+      "type": "syntax",
+      "english": "He hasn't come back ever since he went outside. [Syntax]",
+      "display": "彼(かれ)は ＿＿ ＿＿ ★ ＿＿ こない。",
+      "choices": [
+        "外(そと)に",
+        "出(で)た",
+        "きり、",
+        "帰(かえ)って"
+      ],
+      "answers": [
+        "きり、"
+      ],
+      "hiragana": "かれは そとに でた きり、 かえって こない。",
+      "explanation": "[動詞(どうし)た形(かたち) + きり] = Ever since ~ (and nothing else happened) / Only ~",
+      "audio_pronunciation": "かれわ そとに でた きり、 かえって こない。"
+    },
+    "data": {
+      "status": "AMBIGUOUS",
+      "word": "かえって",
+      "fix": "彼は外に出たきり、帰ってこない。"
+    }
+  },
+  {
+    "q": {
+      "id": "n3_s_81",
+      "type": "syntax",
+      "english": "That person writes as if they were Japanese. [Syntax]",
+      "display": "あの人(ひと)は ＿＿ ＿＿ ★ ＿＿ 書(か)く。",
+      "choices": [
+        "まるで",
+        "日本(にほん)人(じん)",
+        "の",
+        "ように"
+      ],
+      "answers": [
+        "の"
+      ],
+      "hiragana": "にほんじん の ように かんじを かく。",
+      "explanation": "[まるで + 名詞(めいし) + のように] = As if ~ / Just like ~"
+    },
+    "data": {
+      "status": "AMBIGUOUS",
+      "word": "かんじ",
+      "fix": "にほんじん の ように 漢字を かく。"
+    }
+  },
+  {
+    "q": {
+      "id": "n3_s_84",
+      "type": "syntax",
+      "english": "The cake that is currently being made is not yet complete. [Syntax]",
+      "display": "作(つく)っている ＿＿ ＿＿ ★ ＿＿ まだだ。",
+      "choices": [
+        "最中(さいちゅう)",
+        "の",
+        "ケーキは",
+        "完成(かんせい)が"
+      ],
+      "answers": [
+        "ケーキは"
+      ],
+      "hiragana": "つくっている さいちゅう の ケーキは かんせいが まだだ。",
+      "explanation": "[動詞(どうし)て形(かたち)いる + 最中(さいちゅう)] = In the middle of ~ing / While ~ing",
+      "audio_pronunciation": "つくっている さいちゅう の ケーキわ かんせいが まだだ。"
+    },
+    "data": {
+      "status": "AMBIGUOUS",
+      "word": "かんせい",
+      "fix": "つくっている さいちゅう の ケーキわ 完成が まだだ。"
+    }
+  },
+  {
+    "q": {
+      "id": "n3_s_92",
+      "type": "syntax",
+      "english": "Typhoon's strong influence by reason of, airplanes became into cancellation. [Syntax]",
+      "display": "台風(たいふう)の ＿＿ ＿＿ ★ ＿＿ なった。",
+      "choices": [
+        "強(つよ)い",
+        "影響(えいきょう)で、",
+        "飛行機(ひこうき)が",
+        "欠航(けっこう)に"
+      ],
+      "answers": [
+        "飛行機(ひこうき)が"
+      ],
+      "hiragana": "たいふうの つよい えいきょうで ひこうきが けっこうになった。",
+      "explanation": "[名詞(めいし)] + [で] = Due to / Because of ~"
+    },
+    "data": {
+      "status": "AMBIGUOUS",
+      "word": "けっこう",
+      "fix": "たいふうの つよい えいきょうで ひこうきが 欠航になった。"
+    }
+  }
+]

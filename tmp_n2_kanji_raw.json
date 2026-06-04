@@ -1,0 +1,1668 @@
+[
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "貢献"
+    ],
+    "hiragana": [
+      "こうけん"
+    ],
+    "english": [
+      "contribution",
+      "service"
+    ],
+    "reading_options": [
+      "こうけん",
+      "こうげん",
+      "こんけん",
+      "こうかん"
+    ],
+    "meaning_options": [
+      "contribution",
+      "compensation",
+      "cooperation",
+      "competition"
+    ],
+    "exampleSentence": "彼は会社の発展に大きく貢献した。",
+    "exampleTranslation": "He made a great contribution to the company's development."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "妥協"
+    ],
+    "hiragana": [
+      "だきょう"
+    ],
+    "english": [
+      "compromise"
+    ],
+    "reading_options": [
+      "だきょう",
+      "たきょう",
+      "だきょお",
+      "だこう"
+    ],
+    "meaning_options": [
+      "compromise",
+      "agreement",
+      "negotiation",
+      "conflict"
+    ],
+    "exampleSentence": "お互いに妥協点を見つける必要がある。",
+    "exampleTranslation": "We need to find a point of compromise with each other."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "錯覚"
+    ],
+    "hiragana": [
+      "さっかく"
+    ],
+    "english": [
+      "optical illusion",
+      "delusion",
+      "misconception"
+    ],
+    "reading_options": [
+      "さっかく",
+      "さくかく",
+      "ざっかく",
+      "さっがく"
+    ],
+    "meaning_options": [
+      "optical illusion",
+      "realization",
+      "misunderstanding",
+      "hallucination"
+    ],
+    "exampleSentence": "それは目の錯覚だった。",
+    "exampleTranslation": "That was an optical illusion."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "摩擦"
+    ],
+    "hiragana": [
+      "まさつ"
+    ],
+    "english": [
+      "friction",
+      "rubbing",
+      "conflict"
+    ],
+    "reading_options": [
+      "まさつ",
+      "まざつ",
+      "まそつ",
+      "まかつ"
+    ],
+    "meaning_options": [
+      "friction",
+      "tension",
+      "pressure",
+      "harmony"
+    ],
+    "exampleSentence": "文化の違いから国際的な摩擦が生じた。",
+    "exampleTranslation": "International friction arose from cultural differences."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "頻繁"
+    ],
+    "hiragana": [
+      "ひんぱん"
+    ],
+    "english": [
+      "frequent",
+      "often"
+    ],
+    "reading_options": [
+      "ひんぱん",
+      "ひんばん",
+      "はんぱん",
+      "ひんぽん"
+    ],
+    "meaning_options": [
+      "frequent",
+      "rare",
+      "occasional",
+      "constant"
+    ],
+    "exampleSentence": "彼は最近、海外出張が頻繁だ。",
+    "exampleTranslation": "He has been on frequent overseas business trips recently."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "獲得"
+    ],
+    "hiragana": [
+      "かくとく"
+    ],
+    "english": [
+      "acquisition",
+      "obtainment",
+      "gain"
+    ],
+    "reading_options": [
+      "かくとく",
+      "かくどく",
+      "がくとく",
+      "かっくとく"
+    ],
+    "meaning_options": [
+      "acquisition",
+      "loss",
+      "creation",
+      "distribution"
+    ],
+    "exampleSentence": "彼は新しいスキルを獲得した。",
+    "exampleTranslation": "He acquired new skills."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "検討"
+    ],
+    "hiragana": [
+      "けんとう"
+    ],
+    "english": [
+      "consideration",
+      "examination",
+      "investigation"
+    ],
+    "reading_options": [
+      "けんとう",
+      "げんとう",
+      "かんとう",
+      "けんどう"
+    ],
+    "meaning_options": [
+      "consideration",
+      "decision",
+      "rejection",
+      "prediction"
+    ],
+    "exampleSentence": "その提案は現在検討中だ。",
+    "exampleTranslation": "That proposal is currently under consideration."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "促進"
+    ],
+    "hiragana": [
+      "そくしん"
+    ],
+    "english": [
+      "promotion",
+      "acceleration",
+      "facilitation"
+    ],
+    "reading_options": [
+      "そくしん",
+      "ぞくしん",
+      "そくじゅん",
+      "しょくしん"
+    ],
+    "meaning_options": [
+      "promotion",
+      "prevention",
+      "reduction",
+      "delay"
+    ],
+    "exampleSentence": "政府は経済の成長を促進する政策を発表した。",
+    "exampleTranslation": "The government announced policies to promote economic growth."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "維持"
+    ],
+    "hiragana": [
+      "いじ"
+    ],
+    "english": [
+      "maintenance",
+      "preservation",
+      "retention"
+    ],
+    "reading_options": [
+      "いじ",
+      "いぢ",
+      "ゆいじ",
+      "いし"
+    ],
+    "meaning_options": [
+      "maintenance",
+      "destruction",
+      "creation",
+      "change"
+    ],
+    "exampleSentence": "健康を維持するために運動している。",
+    "exampleTranslation": "I exercise to maintain my health."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "普及"
+    ],
+    "hiragana": [
+      "ふきゅう"
+    ],
+    "english": [
+      "spread",
+      "popularization",
+      "diffusion"
+    ],
+    "reading_options": [
+      "ふきゅう",
+      "ふきゅー",
+      "ふくゆう",
+      "ふきょう"
+    ],
+    "meaning_options": [
+      "spread",
+      "restriction",
+      "decline",
+      "concentration"
+    ],
+    "exampleSentence": "インターネットは世界中に普及した。",
+    "exampleTranslation": "The internet has spread worldwide."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "募集"
+    ],
+    "hiragana": [
+      "ぼしゅう"
+    ],
+    "english": [
+      "recruitment",
+      "invitation for applications"
+    ],
+    "reading_options": [
+      "ぼしゅう",
+      "ぼしゅ",
+      "ほうしゅう",
+      "ぼうしゅう"
+    ],
+    "meaning_options": [
+      "recruitment",
+      "dismissal",
+      "promotion",
+      "training"
+    ],
+    "exampleSentence": "会社は新しいプロジェクトのメンバーを募集している。",
+    "exampleTranslation": "The company is recruiting members for a new project."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "尊敬"
+    ],
+    "hiragana": [
+      "そんけい"
+    ],
+    "english": [
+      "respect",
+      "esteem",
+      "reverence"
+    ],
+    "reading_options": [
+      "そんけい",
+      "そんきょう",
+      "そうけい",
+      "そんけ"
+    ],
+    "meaning_options": [
+      "respect",
+      "envy",
+      "admiration",
+      "contempt"
+    ],
+    "exampleSentence": "彼は教師として多くの学生から尊敬されている。",
+    "exampleTranslation": "He is respected by many students as a teacher."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "姿勢"
+    ],
+    "hiragana": [
+      "しせい"
+    ],
+    "english": [
+      "posture",
+      "stance",
+      "attitude"
+    ],
+    "reading_options": [
+      "しせい",
+      "しぜい",
+      "せいせい",
+      "しせ"
+    ],
+    "meaning_options": [
+      "posture",
+      "position",
+      "opinion",
+      "feeling"
+    ],
+    "exampleSentence": "彼の仕事に対する真剣な姿勢は素晴らしい。",
+    "exampleTranslation": "His serious attitude towards work is wonderful."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "把握"
+    ],
+    "hiragana": [
+      "はあく"
+    ],
+    "english": [
+      "grasp",
+      "understand",
+      "comprehend"
+    ],
+    "reading_options": [
+      "はあく",
+      "はく",
+      "はやく",
+      "はーく"
+    ],
+    "meaning_options": [
+      "grasp",
+      "release",
+      "reject",
+      "ignore"
+    ],
+    "exampleSentence": "状況を正確に把握することが重要だ。",
+    "exampleTranslation": "It's important to accurately grasp the situation."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "展開"
+    ],
+    "hiragana": [
+      "てんかい"
+    ],
+    "english": [
+      "development",
+      "expansion",
+      "unfolding"
+    ],
+    "reading_options": [
+      "てんかい",
+      "てんがい",
+      "でんかい",
+      "てんか"
+    ],
+    "meaning_options": [
+      "development",
+      "contraction",
+      "stagnation",
+      "conclusion"
+    ],
+    "exampleSentence": "物語の意外な展開に驚いた。",
+    "exampleTranslation": "I was surprised by the unexpected development of the story."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "効率"
+    ],
+    "hiragana": [
+      "こうりつ"
+    ],
+    "english": [
+      "efficiency"
+    ],
+    "reading_options": [
+      "こうりつ",
+      "こうりっ",
+      "こりつ",
+      "こうりゅう"
+    ],
+    "meaning_options": [
+      "efficiency",
+      "effectiveness",
+      "effort",
+      "cost"
+    ],
+    "exampleSentence": "作業の効率を上げるために新しいシステムを導入した。",
+    "exampleTranslation": "We introduced a new system to increase work efficiency."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "考慮"
+    ],
+    "hiragana": [
+      "こうりょ"
+    ],
+    "english": [
+      "consideration",
+      "taking into account"
+    ],
+    "reading_options": [
+      "こうりょ",
+      "こうろ",
+      "こりょ",
+      "こうりゅう"
+    ],
+    "meaning_options": [
+      "consideration",
+      "disregard",
+      "judgment",
+      "decision"
+    ],
+    "exampleSentence": "お客様の意見を十分に考慮して計画を立てる。",
+    "exampleTranslation": "We will make a plan taking the customers' opinions into full consideration."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "傾向"
+    ],
+    "hiragana": [
+      "けいこう"
+    ],
+    "english": [
+      "tendency",
+      "trend",
+      "inclination"
+    ],
+    "reading_options": [
+      "けいこう",
+      "けいごう",
+      "けこう",
+      "けいこ"
+    ],
+    "meaning_options": [
+      "tendency",
+      "exception",
+      "rule",
+      "standard"
+    ],
+    "exampleSentence": "最近の若者の消費傾向は多様化している。",
+    "exampleTranslation": "The consumption trends of young people nowadays are diversifying."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "達成"
+    ],
+    "hiragana": [
+      "たっせい"
+    ],
+    "english": [
+      "achievement",
+      "accomplishment",
+      "attainment"
+    ],
+    "reading_options": [
+      "たっせい",
+      "たせい",
+      "だっせい",
+      "たっせ"
+    ],
+    "meaning_options": [
+      "achievement",
+      "failure",
+      "attempt",
+      "goal"
+    ],
+    "exampleSentence": "彼は長年の夢をようやく達成した。",
+    "exampleTranslation": "He finally achieved his long-cherished dream."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "対処"
+    ],
+    "hiragana": [
+      "たいしょ"
+    ],
+    "english": [
+      "deal with",
+      "cope with",
+      "handle"
+    ],
+    "reading_options": [
+      "たいしょ",
+      "たいしょう",
+      "だいしょ",
+      "たいちょ"
+    ],
+    "meaning_options": [
+      "deal with",
+      "avoid",
+      "ignore",
+      "create"
+    ],
+    "exampleSentence": "問題が発生した際には、迅速に対処する必要がある。",
+    "exampleTranslation": "When a problem occurs, it is necessary to deal with it quickly."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "代替"
+    ],
+    "hiragana": [
+      "だいたい"
+    ],
+    "english": [
+      "substitute",
+      "alternative"
+    ],
+    "reading_options": [
+      "だいたい",
+      "だいがえ",
+      "たいだい",
+      "だいがい"
+    ],
+    "meaning_options": [
+      "substitute",
+      "original",
+      "addition",
+      "choice"
+    ],
+    "exampleSentence": "古いシステムを代替する新しいソフトウェアを導入した。",
+    "exampleTranslation": "We introduced new software to substitute for the old system."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "克服"
+    ],
+    "hiragana": [
+      "こくふく"
+    ],
+    "english": [
+      "overcome",
+      "conquer",
+      "get over"
+    ],
+    "reading_options": [
+      "こくふく",
+      "こくぶく",
+      "こくふう",
+      "こくふくう"
+    ],
+    "meaning_options": [
+      "overcome",
+      "create",
+      "avoid",
+      "accept"
+    ],
+    "exampleSentence": "彼は長年の困難を克服し、成功を収めた。",
+    "exampleTranslation": "He overcame many years of difficulty and achieved success."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "強調"
+    ],
+    "hiragana": [
+      "きょうちょう"
+    ],
+    "english": [
+      "emphasize",
+      "stress",
+      "highlight"
+    ],
+    "reading_options": [
+      "きょうちょう",
+      "きょうじょう",
+      "きょうてん",
+      "きょうちゅう"
+    ],
+    "meaning_options": [
+      "emphasize",
+      "reduce",
+      "ignore",
+      "compare"
+    ],
+    "exampleSentence": "会議で、彼はその点の重要性を強調した。",
+    "exampleTranslation": "In the meeting, he emphasized the importance of that point."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "承認"
+    ],
+    "hiragana": [
+      "しょうにん"
+    ],
+    "english": [
+      "approval",
+      "recognition",
+      "assent"
+    ],
+    "reading_options": [
+      "しょうにん",
+      "しょうじん",
+      "しょうみん",
+      "しょうりん"
+    ],
+    "meaning_options": [
+      "approval",
+      "rejection",
+      "request",
+      "doubt"
+    ],
+    "exampleSentence": "新しいプロジェクトは上層部の承認を得た。",
+    "exampleTranslation": "The new project received approval from upper management."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "供給"
+    ],
+    "hiragana": [
+      "きょうきゅう"
+    ],
+    "english": [
+      "supply",
+      "provision"
+    ],
+    "reading_options": [
+      "きょうきゅう",
+      "こうきゅう",
+      "きょうぐう",
+      "きょうきゅ"
+    ],
+    "meaning_options": [
+      "supply",
+      "demand",
+      "storage",
+      "distribution"
+    ],
+    "exampleSentence": "石油の供給が不安定になっている。",
+    "exampleTranslation": "The supply of oil has become unstable."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "需要"
+    ],
+    "hiragana": [
+      "じゅよう"
+    ],
+    "english": [
+      "demand"
+    ],
+    "reading_options": [
+      "じゅよう",
+      "じゅうよう",
+      "じゅおう",
+      "じゅよお"
+    ],
+    "meaning_options": [
+      "demand",
+      "supply",
+      "profit",
+      "loss"
+    ],
+    "exampleSentence": "この製品は市場で高い需要がある。",
+    "exampleTranslation": "This product has high demand in the market."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "構成"
+    ],
+    "hiragana": [
+      "こうせい"
+    ],
+    "english": [
+      "composition",
+      "structure",
+      "organization"
+    ],
+    "reading_options": [
+      "こうせい",
+      "こうぜい",
+      "こうてい",
+      "こうせえ"
+    ],
+    "meaning_options": [
+      "composition",
+      "destruction",
+      "addition",
+      "separation"
+    ],
+    "exampleSentence": "このチームは様々な専門家で構成されている。",
+    "exampleTranslation": "This team is composed of various specialists."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "省略"
+    ],
+    "hiragana": [
+      "しょうりゃく"
+    ],
+    "english": [
+      "omission",
+      "abbreviation",
+      "simplification"
+    ],
+    "reading_options": [
+      "しょうりゃく",
+      "しょうらく",
+      "しょうりゃう",
+      "しょうりょく"
+    ],
+    "meaning_options": [
+      "omission",
+      "addition",
+      "emphasis",
+      "explanation"
+    ],
+    "exampleSentence": "詳細な説明は省略して、要点だけを伝えた。",
+    "exampleTranslation": "I omitted the detailed explanation and only conveyed the main points."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "解決"
+    ],
+    "hiragana": [
+      "かいけつ"
+    ],
+    "english": [
+      "solution",
+      "settlement",
+      "resolution"
+    ],
+    "reading_options": [
+      "かいけつ",
+      "かいげつ",
+      "かいけつう",
+      "かいけつる"
+    ],
+    "meaning_options": [
+      "solution",
+      "problem",
+      "cause",
+      "delay"
+    ],
+    "exampleSentence": "この問題は早急に解決する必要がある。",
+    "exampleTranslation": "This problem needs to be solved urgently."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "漠然"
+    ],
+    "hiragana": [
+      "ばくぜん"
+    ],
+    "english": [
+      "vague",
+      "obscure",
+      "indefinite"
+    ],
+    "reading_options": [
+      "ばくぜん",
+      "ばくぜんん",
+      "ばくせん",
+      "ぼくぜん"
+    ],
+    "meaning_options": [
+      "vague",
+      "clear",
+      "specific",
+      "concrete"
+    ],
+    "exampleSentence": "彼の説明は漠然としていて、理解しにくかった。",
+    "exampleTranslation": "His explanation was vague and difficult to understand."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "見当"
+    ],
+    "hiragana": [
+      "けんとう"
+    ],
+    "english": [
+      "estimate",
+      "guess",
+      "aim"
+    ],
+    "reading_options": [
+      "けんとう",
+      "げんとう",
+      "けんと",
+      "きんとう"
+    ],
+    "meaning_options": [
+      "estimate",
+      "truth",
+      "doubt",
+      "fact"
+    ],
+    "exampleSentence": "明日の天気の見当がつかない。",
+    "exampleTranslation": "I can't guess what tomorrow's weather will be like."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "順応"
+    ],
+    "hiragana": [
+      "じゅんのう"
+    ],
+    "english": [
+      "adaptation",
+      "adjustment"
+    ],
+    "reading_options": [
+      "じゅんのう",
+      "じゅんおう",
+      "じゅんのうう",
+      "じゅんのお"
+    ],
+    "meaning_options": [
+      "adaptation",
+      "rejection",
+      "conflict",
+      "creation"
+    ],
+    "exampleSentence": "彼は新しい環境にすぐに順応した。",
+    "exampleTranslation": "He quickly adapted to the new environment."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "冒頭"
+    ],
+    "hiragana": [
+      "ぼうとう"
+    ],
+    "english": [
+      "beginning",
+      "outset",
+      "opening"
+    ],
+    "reading_options": [
+      "ぼうとう",
+      "ほうとう",
+      "ぼうどう",
+      "ぼうと"
+    ],
+    "meaning_options": [
+      "beginning",
+      "end",
+      "middle",
+      "summary"
+    ],
+    "exampleSentence": "スピーチの冒頭で自己紹介をした。",
+    "exampleTranslation": "I introduced myself at the beginning of the speech."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "推測"
+    ],
+    "hiragana": [
+      "すいそく"
+    ],
+    "english": [
+      "guess",
+      "conjecture",
+      "surmise"
+    ],
+    "reading_options": [
+      "すいそく",
+      "すいさく",
+      "すいそくう",
+      "すいそっく"
+    ],
+    "meaning_options": [
+      "guess",
+      "fact",
+      "evidence",
+      "conclusion"
+    ],
+    "exampleSentence": "彼の行動からその意図を推測した。",
+    "exampleTranslation": "I inferred his intention from his actions."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "蓄積"
+    ],
+    "hiragana": [
+      "ちくせき"
+    ],
+    "english": [
+      "accumulation",
+      "storage",
+      "build-up"
+    ],
+    "reading_options": [
+      "ちくせき",
+      "ちゅうせき",
+      "ちくせきい",
+      "ちくぜき"
+    ],
+    "meaning_options": [
+      "accumulation",
+      "dispersal",
+      "decrease",
+      "consumption"
+    ],
+    "exampleSentence": "知識の蓄積が重要だ。",
+    "exampleTranslation": "Accumulation of knowledge is important."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "着手"
+    ],
+    "hiragana": [
+      "ちゃくしゅ"
+    ],
+    "english": [
+      "embarkation",
+      "start",
+      "undertake"
+    ],
+    "reading_options": [
+      "ちゃくしゅ",
+      "ちゃくじゅ",
+      "ちゃくしゅう",
+      "ちゃくしゅー"
+    ],
+    "meaning_options": [
+      "start",
+      "finish",
+      "pause",
+      "delay"
+    ],
+    "exampleSentence": "新しいプロジェクトに着手した。",
+    "exampleTranslation": "We started a new project."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "逸脱"
+    ],
+    "hiragana": [
+      "いつだつ"
+    ],
+    "english": [
+      "deviation",
+      "departure",
+      "digression"
+    ],
+    "reading_options": [
+      "いつだつ",
+      "いちだつ",
+      "いつたつ",
+      "いちたつ"
+    ],
+    "meaning_options": [
+      "deviation",
+      "conformity",
+      "agreement",
+      "connection"
+    ],
+    "exampleSentence": "彼はルールから逸脱した行動をとった。",
+    "exampleTranslation": "He acted in deviation from the rules."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "見込み"
+    ],
+    "hiragana": [
+      "みこみ"
+    ],
+    "english": [
+      "prospect",
+      "outlook",
+      "expectation"
+    ],
+    "reading_options": [
+      "みこみ",
+      "めこみ",
+      "みこめ",
+      "みっくみ"
+    ],
+    "meaning_options": [
+      "prospect",
+      "past",
+      "reality",
+      "doubt"
+    ],
+    "exampleSentence": "来年の経済成長の見込みは明るい。",
+    "exampleTranslation": "The economic growth outlook for next year is bright."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "抵触"
+    ],
+    "hiragana": [
+      "ていしょく"
+    ],
+    "english": [
+      "infringement",
+      "conflict",
+      "contravention"
+    ],
+    "reading_options": [
+      "ていしょく",
+      "ていしょっく",
+      "ていそく",
+      "ていしょくう"
+    ],
+    "meaning_options": [
+      "infringement",
+      "agreement",
+      "cooperation",
+      "harmony"
+    ],
+    "exampleSentence": "その行為は法律に抵触する可能性がある。",
+    "exampleTranslation": "That act may infringe upon the law."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "踏襲"
+    ],
+    "hiragana": [
+      "とうしゅう"
+    ],
+    "english": [
+      "follow",
+      "adhere to",
+      "trace",
+      "conform to"
+    ],
+    "reading_options": [
+      "とうしゅう",
+      "どうしゅう",
+      "とうじゅう",
+      "とうしょ"
+    ],
+    "meaning_options": [
+      "follow",
+      "change",
+      "abandon",
+      "innovate"
+    ],
+    "exampleSentence": "伝統的な方法を踏襲して物事を進めた。",
+    "exampleTranslation": "We proceeded by following traditional methods."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "見解"
+    ],
+    "hiragana": [
+      "けんかい"
+    ],
+    "english": [
+      "viewpoint",
+      "opinion",
+      "standpoint"
+    ],
+    "reading_options": [
+      "けんかい",
+      "けんがい",
+      "みかい",
+      "げんかい"
+    ],
+    "meaning_options": [
+      "viewpoint",
+      "solution",
+      "forecast",
+      "agreement"
+    ],
+    "exampleSentence": "彼の見解は、他のメンバーとは大きく異なっていた。",
+    "exampleTranslation": "His viewpoint differed greatly from the other members."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "潜在"
+    ],
+    "hiragana": [
+      "せんざい"
+    ],
+    "english": [
+      "potential",
+      "latent",
+      "dormant"
+    ],
+    "reading_options": [
+      "せんざい",
+      "せんさい",
+      "ぜんざい",
+      "せんがい"
+    ],
+    "meaning_options": [
+      "potential",
+      "obvious",
+      "future",
+      "immediate"
+    ],
+    "exampleSentence": "この製品には、まだ潜在的な市場がある。",
+    "exampleTranslation": "This product still has a latent market."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "顕著"
+    ],
+    "hiragana": [
+      "けんちょ"
+    ],
+    "english": [
+      "remarkable",
+      "striking",
+      "prominent"
+    ],
+    "reading_options": [
+      "けんちょ",
+      "けんしょ",
+      "げんちょ",
+      "けんじょ"
+    ],
+    "meaning_options": [
+      "remarkable",
+      "ordinary",
+      "hidden",
+      "difficult"
+    ],
+    "exampleSentence": "彼の努力は顕著な成果として現れた。",
+    "exampleTranslation": "His efforts appeared as remarkable results."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "推移"
+    ],
+    "hiragana": [
+      "すいい"
+    ],
+    "english": [
+      "transition",
+      "change",
+      "progress"
+    ],
+    "reading_options": [
+      "すいい",
+      "すいひ",
+      "すうい",
+      "ついひ"
+    ],
+    "meaning_options": [
+      "transition",
+      "conclusion",
+      "beginning",
+      "stagnation"
+    ],
+    "exampleSentence": "過去数年間の売上の推移をグラフで示した。",
+    "exampleTranslation": "I showed the sales transition over the past few years in a graph."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "懸念"
+    ],
+    "hiragana": [
+      "けねん"
+    ],
+    "english": [
+      "concern",
+      "apprehension",
+      "worry"
+    ],
+    "reading_options": [
+      "けねん",
+      "けんねん",
+      "けいねん",
+      "かねん"
+    ],
+    "meaning_options": [
+      "concern",
+      "hope",
+      "solution",
+      "agreement"
+    ],
+    "exampleSentence": "環境問題に対する懸念が高まっている。",
+    "exampleTranslation": "Concern about environmental issues is growing."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "課題"
+    ],
+    "hiragana": [
+      "かだい"
+    ],
+    "english": [
+      "task",
+      "challenge",
+      "issue"
+    ],
+    "reading_options": [
+      "かだい",
+      "かたい",
+      "がだい",
+      "かだいん"
+    ],
+    "meaning_options": [
+      "task",
+      "answer",
+      "rest",
+      "hobby"
+    ],
+    "exampleSentence": "今日の会議の主要な課題は、コスト削減です。",
+    "exampleTranslation": "The main task for today's meeting is cost reduction."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "主張"
+    ],
+    "hiragana": [
+      "しゅちょう"
+    ],
+    "english": [
+      "assertion",
+      "claim",
+      "insistence"
+    ],
+    "reading_options": [
+      "しゅちょう",
+      "しゅおちょう",
+      "しゅうちょう",
+      "しゅじょう"
+    ],
+    "meaning_options": [
+      "assertion",
+      "question",
+      "doubt",
+      "apology"
+    ],
+    "exampleSentence": "彼は自分の意見を強く主張した。",
+    "exampleTranslation": "He strongly asserted his opinion."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "根拠"
+    ],
+    "hiragana": [
+      "こんきょ"
+    ],
+    "english": [
+      "basis",
+      "ground",
+      "foundation",
+      "evidence"
+    ],
+    "reading_options": [
+      "こんきょ",
+      "こんご",
+      "こんきょく",
+      "こんぎょ"
+    ],
+    "meaning_options": [
+      "basis",
+      "conclusion",
+      "hypothesis",
+      "exception"
+    ],
+    "exampleSentence": "その主張には何の根拠もない。",
+    "exampleTranslation": "There is no basis for that claim."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "前提"
+    ],
+    "hiragana": [
+      "ぜんてい"
+    ],
+    "english": [
+      "premise",
+      "prerequisite",
+      "assumption"
+    ],
+    "reading_options": [
+      "ぜんてい",
+      "ぜんたい",
+      "ぜんていん",
+      "せんてい"
+    ],
+    "meaning_options": [
+      "premise",
+      "result",
+      "exception",
+      "solution"
+    ],
+    "exampleSentence": "その計画は、成功を前提に進められた。",
+    "exampleTranslation": "The plan was carried out on the premise of success."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "対応"
+    ],
+    "hiragana": [
+      "たいおう"
+    ],
+    "english": [
+      "correspondence",
+      "dealing with",
+      "response"
+    ],
+    "reading_options": [
+      "たいおう",
+      "だいおう",
+      "たいお",
+      "たいおー"
+    ],
+    "meaning_options": [
+      "response",
+      "ignoring",
+      "question",
+      "avoidance"
+    ],
+    "exampleSentence": "お客様からの問い合わせに対応する。",
+    "exampleTranslation": "Respond to inquiries from customers."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "携わる"
+    ],
+    "hiragana": [
+      "たずさわる"
+    ],
+    "english": [
+      "to be involved in",
+      "to participate in"
+    ],
+    "reading_options": [
+      "たずさわる",
+      "たすさわる",
+      "たずわわる",
+      "たつさわる"
+    ],
+    "meaning_options": [
+      "to be involved in",
+      "to manage",
+      "to assist",
+      "to observe"
+    ],
+    "exampleSentence": "彼は長年、医療の仕事に携わってきた。",
+    "exampleTranslation": "He has been involved in medical work for many years."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "施す"
+    ],
+    "hiragana": [
+      "ほどこす"
+    ],
+    "english": [
+      "to give",
+      "to donate",
+      "to provide"
+    ],
+    "reading_options": [
+      "ほどこす",
+      "ほどこする",
+      "ほうこす",
+      "ほどす"
+    ],
+    "meaning_options": [
+      "to give/provide",
+      "to decorate",
+      "to apply",
+      "to forgive"
+    ],
+    "exampleSentence": "貧しい人々に食料を施した。",
+    "exampleTranslation": "They provided food to the poor."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "措置"
+    ],
+    "hiragana": [
+      "そち"
+    ],
+    "english": [
+      "measure",
+      "step",
+      "action"
+    ],
+    "reading_options": [
+      "そち",
+      "そじ",
+      "そっち",
+      "そし"
+    ],
+    "meaning_options": [
+      "measure/step",
+      "arrangement",
+      "decision",
+      "agreement"
+    ],
+    "exampleSentence": "政府は経済対策として新たな措置を発表した。",
+    "exampleTranslation": "The government announced new measures as an economic policy."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "配慮"
+    ],
+    "hiragana": [
+      "はいりょ"
+    ],
+    "english": [
+      "consideration",
+      "concern",
+      "care"
+    ],
+    "reading_options": [
+      "はいりょ",
+      "はいいりょ",
+      "はいろう",
+      "はいりょく"
+    ],
+    "meaning_options": [
+      "consideration",
+      "arrangement",
+      "support",
+      "preference"
+    ],
+    "exampleSentence": "お客様への配慮を忘れないように。",
+    "exampleTranslation": "Please don't forget to show consideration for customers."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "趣旨"
+    ],
+    "hiragana": [
+      "しゅし"
+    ],
+    "english": [
+      "purpose",
+      "gist",
+      "point"
+    ],
+    "reading_options": [
+      "しゅし",
+      "しゅうし",
+      "しゅじ",
+      "しゅっし"
+    ],
+    "meaning_options": [
+      "purpose/gist",
+      "summary",
+      "opinion",
+      "style"
+    ],
+    "exampleSentence": "この会議の趣旨は、今後の計画を話し合うことです。",
+    "exampleTranslation": "The purpose of this meeting is to discuss future plans."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "着目"
+    ],
+    "hiragana": [
+      "ちゃくもく"
+    ],
+    "english": [
+      "focus attention on",
+      "pay attention to"
+    ],
+    "reading_options": [
+      "ちゃくもく",
+      "じゃくもく",
+      "ちゃくぼく",
+      "ちゃくめい"
+    ],
+    "meaning_options": [
+      "focus attention on",
+      "start a task",
+      "achieve a goal",
+      "understand deeply"
+    ],
+    "exampleSentence": "彼はその問題の新しい側面に着目した。",
+    "exampleTranslation": "He focused attention on a new aspect of the problem."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "着実"
+    ],
+    "hiragana": [
+      "ちゃくじつ"
+    ],
+    "english": [
+      "steady",
+      "reliable",
+      "sound"
+    ],
+    "reading_options": [
+      "ちゃくじつ",
+      "ちゃくしつ",
+      "ちゃくじゅつ",
+      "ちゃくざつ"
+    ],
+    "meaning_options": [
+      "steady/reliable",
+      "speedy",
+      "creative",
+      "difficult"
+    ],
+    "exampleSentence": "コツコツと着実に努力を続ければ、目標は達成できる。",
+    "exampleTranslation": "If you continue to make steady efforts, you can achieve your goal."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "偏見"
+    ],
+    "hiragana": [
+      "へんけん"
+    ],
+    "english": [
+      "prejudice",
+      "bias"
+    ],
+    "reading_options": [
+      "へんけん",
+      "へんげん",
+      "へんかん",
+      "へんこん"
+    ],
+    "meaning_options": [
+      "prejudice/bias",
+      "insight",
+      "agreement",
+      "opinion"
+    ],
+    "exampleSentence": "彼は人に対して偏見を持たない。",
+    "exampleTranslation": "He doesn't have prejudice against people."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "即座に"
+    ],
+    "hiragana": [
+      "そくざに"
+    ],
+    "english": [
+      "immediately",
+      "on the spot",
+      "instantly"
+    ],
+    "reading_options": [
+      "そくざに",
+      "そくさに",
+      "そくたに",
+      "そくぜに"
+    ],
+    "meaning_options": [
+      "immediately",
+      "carefully",
+      "secretly",
+      "eventually"
+    ],
+    "exampleSentence": "彼は質問に即座に答えた。",
+    "exampleTranslation": "He answered the question immediately."
+  },
+  {
+    "id": "n2_k_PLACEHOLDER",
+    "kanji": [
+      "恒例"
+    ],
+    "hiragana": [
+      "こうれい"
+    ],
+    "english": [
+      "established practice",
+      "customary",
+      "annual event"
+    ],
+    "reading_options": [
+      "こうれい",
+      "こおれい",
+      "こうらい",
+      "こおらい"
+    ],
+    "meaning_options": [
+      "established practice/custom",
+      "new rule",
+      "temporary measure",
+      "special occasion"
+    ],
+    "exampleSentence": "毎年恒例の夏祭りが開催された。",
+    "exampleTranslation": "The annual summer festival was held."
+  }
+]

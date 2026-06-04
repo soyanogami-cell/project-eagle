@@ -1,0 +1,13 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+Allow: /guide/
+Disallow: /app/admin
+Disallow: /app/dashboard
+Disallow: /app/exam
+
+# Sitemaps
+Sitemap: https://soya-eagle-online.web.app/sitemap.xml
+
+# Crawl-delay (be nice to server)
+Crawl-delay: 1

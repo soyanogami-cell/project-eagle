@@ -1,0 +1,496 @@
+
+=================== FILE: n5_listening.json (Count: 25) ===================
+
+[1] ID: n5_listening_official_001
+Question: 男の人と 女の人が 話しています。男の人は、何を 持っていきますか。
+Options: ["かさ だけ","おべんとう だけ","かさと おべんとう","なにも もっていかない"]
+Correct Answer: かさ だけ
+Explanation: The man suggests, "Shall I take an umbrella?" and the woman says, "I will take the bento (lunch box)." Since their roles are clearly divided, the correct answer for what the man takes is "Only an umbrella" (かさ だけ).
+Script:
+  男: あっ、雨(あめ)が 降(ふ)っていますね。私(わたし)が 傘(かさ)を 持(も)っていきましょうか。
+  女: はい、お願(ねが)いします。あっ、お弁当(べんとう)は 私(わたし)が 持(も)っていきますね。
+  男: はい、わかりました。
+
+[2] ID: n5_listening_official_002
+Question: 男の人と 女の人が お店で 話しています。女の人は、りんごを いくつ 買いますか。
+Options: ["３つ","４つ","５つ","８つ"]
+Correct Answer: ４つ
+Explanation: The woman initially asked for "3" apples but changed her mind halfway, saying "Actually, please make it 4." Therefore, the correct answer is "4" (４つ).
+Script:
+  女: すみません、この りんごを ３つと、みかんを ５つ ください。
+  男: はい。りんご ３つと、みかん ５つですね。
+  女: あっ、やっぱり、りんごは ４つに して ください。
+  男: かしこまりました。りんご ４つですね。
+
+[3] ID: n5_listening_official_003
+Question: 男の学生と 女の学生が 電話で 話しています。二人は、何時に 会いますか。
+Options: ["３時","３時半","４時","４時半"]
+Correct Answer: ３時半
+Explanation: The original appointment was at "3 o'clock," but since the female student was going to be late, it was changed to "3:30." Therefore, the correct answer is "3:30" ([３時半](さんじはん)).
+Script:
+  男: もしもし、今日(きょう)の 約束(やくそく)、午後(ごご) [３時](さんじ)でしたよね？
+  女: はい。でも、少(すこ)し 遅(おく)れそうです。[３時半](さんじはん)でも いいですか？
+  男: わかりました。じゃあ、[３時半](さんじはん)に 駅(えき)の 前(まえ)で 待(ま)ちましょう。
+  女: ありがとうございます。よろしくお願(ねが)いします。
+
+[4] ID: n5_listening_004
+Question: 男の人と女の人が話しています。男の人は何を飲みますか。
+Options: ["コーヒー","紅茶","ジュース","水"]
+Correct Answer: コーヒー
+Explanation: The man chose coffee (black, no milk).
+Script:
+  女: 何を飲みますか。コーヒーと紅茶(こうちゃ)がありますよ。
+  男: じゃ、コーヒーをください。
+  女: ミルクはいりますか。
+  男: いいえ、ブラックでお願(ねが)いします。
+
+[5] ID: n5_listening_005
+Question: 女の人はどこに行きますか。
+Options: ["図書館","本屋","学校","家"]
+Correct Answer: 図書館
+Explanation: The woman says she is going to the library to return a book.
+Script:
+  男: 今日(きょう)はどこに行きますか。
+  女: 図書館(としょかん)に本(ほん)を返(かえ)しに行(い)きます。
+  男: そうですか。
+
+[6] ID: n5_listening_006
+Question: 二人は何曜日に会いますか。
+Options: ["土曜日","日曜日","月曜日","金曜日"]
+Correct Answer: 日曜日
+Explanation: Saturday was busy, so they agreed on Sunday.
+Script:
+  男: 土曜日(どようび)に会(あ)いませんか。
+  女: 土曜日は用事(ようじ)があります。日曜日(にちようび)はどうですか。
+  男: 日曜日はいいですよ。
+
+[7] ID: n5_listening_007
+Question: 男の人は朝ごはんに何を食べましたか。
+Options: ["パンと卵","ご飯と味噌汁","おにぎり","何も食べなかった"]
+Correct Answer: パンと卵
+Explanation: The man ate bread and eggs for breakfast.
+Script:
+  女: 朝(あさ)ごはんは何(なに)を食(た)べましたか。
+  男: パンと卵(たまご)を食べました。
+  女: 飲(の)み物(もの)は？
+  男: 牛乳(ぎゅうにゅう)を飲みました。
+
+[8] ID: n5_listening_008
+Question: 女の人の趣味は何ですか。
+Options: ["写真を撮ること","料理","読書","音楽"]
+Correct Answer: 写真を撮ること
+Explanation: The woman's hobby is taking photos.
+Script:
+  男: 趣味(しゅみ)は何(なん)ですか。
+  女: 写真(しゃしん)を撮(と)ることです。
+  男: いいですね。
+
+[9] ID: n5_listening_009
+Question: 男の人は何時に起きますか。
+Options: ["5時","6時","7時","8時"]
+Correct Answer: 6時
+Explanation: The man wakes up at 6 o'clock.
+Script:
+  女: 毎朝(まいあさ)何時(なんじ)に起(お)きますか。
+  男: 6時(ろくじ)に起きます。
+  女: 早(はや)いですね。
+
+[10] ID: n5_listening_010
+Question: 女の人は何を買いますか。
+Options: ["赤い傘","青い傘","赤いかばん","帽子"]
+Correct Answer: 赤い傘
+Explanation: The woman buys a red umbrella.
+Script:
+  女: すみません。この赤(あか)い傘(かさ)をください。
+  男: はい。500円(えん)です。
+  女: じゃ、これをお願(ねが)いします。
+
+[11] ID: n5_listening_011
+Question: 男の人の家族は何人ですか。
+Options: ["3人","4人","5人","6人"]
+Correct Answer: 4人
+Explanation: The man's family has 4 members: father, mother, older sister, and himself.
+Script:
+  女: 家族(かぞく)は何人(なんにん)ですか。
+  男: 4人(よにん)です。父(ちち)と母(はは)と姉(あね)と私(わたし)です。
+
+[12] ID: n5_listening_012
+Question: 二人はどこで食べますか。
+Options: ["ラーメン屋","家","コンビニ","カフェ"]
+Correct Answer: ラーメン屋
+Explanation: They decided to eat at the new ramen shop.
+Script:
+  男: 昼(ひる)ごはん、どこで食(た)べましょうか。
+  女: あの新(あたら)しいラーメン屋(や)はどうですか。
+  男: いいですね。行(い)きましょう。
+
+[13] ID: n5_listening_013
+Question: 明日の天気はどうですか。
+Options: ["晴れ","雨","雪","曇り"]
+Correct Answer: 雨
+Explanation: Tomorrow's weather will be rainy.
+Script:
+  男: 明日(あした)の天気(てんき)はどうですか。
+  女: 明日は雨(あめ)です。傘(かさ)を持(も)っていってください。
+
+[14] ID: n5_listening_014
+Question: 男の人は何語を勉強していますか。
+Options: ["日本語","中国語","英語","韓国語"]
+Correct Answer: 中国語
+Explanation: The man is studying Chinese.
+Script:
+  女: 何語(なにご)を勉強(べんきょう)していますか。
+  男: 中国語(ちゅうごくご)を勉強しています。
+  女: すごいですね。
+
+[15] ID: n5_listening_015
+Question: 女の人はいつ日本に来ましたか。
+Options: ["去年の4月","今年の4月","去年の1月","3年前"]
+Correct Answer: 去年の4月
+Explanation: The woman came to Japan last April.
+Script:
+  男: いつ日本(にほん)に来(き)ましたか。
+  女: 去年(きょねん)の4月(しがつ)に来ました。
+  男: もう1年(いちねん)ですね。
+
+[16] ID: n5_listening_016
+Question: 男の人はどうやって学校に行きますか。
+Options: ["バス","電車","自転車","歩いて"]
+Correct Answer: 自転車
+Explanation: The man goes to school by bicycle, about 15 minutes.
+Script:
+  女: 学校(がっこう)まで何(なに)で行(い)きますか。
+  男: 自転車(じてんしゃ)で行きます。15分(ふん)ぐらいです。
+
+[17] ID: n5_listening_017
+Question: 女の人は何がほしいですか。
+Options: ["かばん","靴","時計","服"]
+Correct Answer: かばん
+Explanation: The woman wants a new bag (black) for her birthday.
+Script:
+  男: 誕生日(たんじょうび)に何(なに)がほしいですか。
+  女: 新(あたら)しいかばんがほしいです。
+  男: どんな色(いろ)がいいですか。
+  女: 黒(くろ)がいいです。
+
+[18] ID: n5_listening_018
+Question: テストは何時からですか。
+Options: ["9時","10時","11時","12時"]
+Correct Answer: 10時
+Explanation: The test starts at 10 o'clock.
+Script:
+  女: テストは何時(なんじ)からですか。
+  男: 10時(じゅうじ)からです。
+  女: 何時に終(お)わりますか。
+  男: 12時(じゅうにじ)に終わります。
+
+[19] ID: n5_listening_019
+Question: 男の人は昨日何をしましたか。
+Options: ["映画を見ました","買い物をしました","勉強しました","料理をしました"]
+Correct Answer: 映画を見ました
+Explanation: The man watched a movie with a friend yesterday.
+Script:
+  女: 昨日(きのう)は何(なに)をしましたか。
+  男: 友達(ともだち)と映画(えいが)を見(み)ました。とてもおもしろかったです。
+
+[20] ID: n5_listening_020
+Question: 女の人はどこに住んでいますか。
+Options: ["渋谷","新宿","池袋","上野"]
+Correct Answer: 新宿
+Explanation: The woman lives in Shinjuku, Tokyo.
+Script:
+  男: どこに住(す)んでいますか。
+  女: 東京(とうきょう)の新宿(しんじゅく)に住んでいます。
+  男: 便利(べんり)ですね。
+
+[21] ID: n5_listening_021
+Question: 男の人は何人兄弟ですか。
+Options: ["一人っ子","二人兄弟","三人兄弟","四人兄弟"]
+Correct Answer: 二人兄弟
+Explanation: The man has one younger brother, so they are two siblings.
+Script:
+  女: 兄弟(きょうだい)はいますか。
+  男: はい、弟(おとうと)が一人(ひとり)います。
+  女: じゃ、二人兄弟(ふたりきょうだい)ですね。
+
+[22] ID: n5_listening_022
+Question: 女の人はコーヒーに何を入れますか。
+Options: ["砂糖だけ","ミルクだけ","砂糖とミルク","何も入れない"]
+Correct Answer: ミルクだけ
+Explanation: The woman only wants milk in her coffee, no sugar.
+Script:
+  男: コーヒーに砂糖(さとう)を入(い)れますか。
+  女: 砂糖はいりません。ミルクだけお願(ねが)いします。
+
+[23] ID: n5_listening_023
+Question: 二人は何時に待ち合わせますか。
+Options: ["1時","2時","3時","4時"]
+Correct Answer: 3時
+Explanation: They agreed to meet at 3 o'clock instead of 2.
+Script:
+  男: 明日(あした)、2時(にじ)に会(あ)いましょう。
+  女: 2時は少(すこ)し早(はや)いです。3時(さんじ)はどうですか。
+  男: わかりました。3時にしましょう。
+
+[24] ID: n5_listening_024
+Question: 男の人の好きな食べ物は何ですか。
+Options: ["ラーメン","寿司","カレー","うどん"]
+Correct Answer: 寿司
+Explanation: The man's favorite food is sushi.
+Script:
+  女: 好(す)きな食(た)べ物(もの)は何(なん)ですか。
+  男: 寿司(すし)が一番(いちばん)好きです。毎週(まいしゅう)食べます。
+
+[25] ID: n5_listening_025
+Question: 女の人は何を忘れましたか。
+Options: ["ノート","教科書","ペン","お弁当"]
+Correct Answer: 教科書
+Explanation: The woman forgot her textbook.
+Script:
+  女: あっ、教科書(きょうかしょ)を忘(わす)れました。
+  男: 大丈夫(だいじょうぶ)ですよ。一緒(いっしょ)に見(み)ましょう。
+
+=================== FILE: n5_listening_pics.json (Count: 11) ===================
+
+[1] ID: task_comp_001
+Question: 男の学生と女の学生が話しています。男の学生は何時に来ますか。
+Options: ["1","2","3","4"]
+Correct Answer: 1
+Explanation: 女性は明日のテストのために「8時半」に来るように指示しました。正解は8:30を指している時計（1）です。
+Script:
+  男: 明日は９時ですね。
+  女: いいえ、明日はテストがありますから、８時半に来てください。
+  男: わかりました。
+
+[2] ID: task_comp_002
+Question: 先生が話しています。テストは何日ですか。
+Options: ["1","2","3","4"]
+Correct Answer: 3
+Explanation: テストは「14日」です。8日ではないと注意されています。正解は14に丸がついているカレンダー（3）です。
+Script:
+  先生: 次のテストは１４日です。８日ではありませんから、間違えないでくださいね。
+  学生: はい。
+
+[3] ID: task_comp_003
+Question: 男の人と女の人が話しています。猫はどこにいますか。
+Options: ["1","2","3","4"]
+Correct Answer: 2
+Explanation: 猫は「テーブルの下」にいると言っています。猫がテーブルの下にある絵（2）が正解です。
+Script:
+  男: あれ？猫がいませんね。
+  女: あ、あそこにいますよ。テーブルの下です。
+
+[4] ID: task_comp_004
+Question: 男の人が駅員と話しています。切符はいくらですか。
+Options: ["1","2","3","4"]
+Correct Answer: 3
+Explanation: 駅員は「250円です」と答えています。¥250と書かれた値札（3）が正解です。
+Script:
+  男: 東京駅まで、切符はいくらですか。
+  駅員: ２５０円です。
+
+[5] ID: task_comp_005
+Question: お母さんと男の子が話しています。りんごをいくつ買いますか。
+Options: ["1","2","3","4"]
+Correct Answer: 2
+Explanation: 最初は4つの予定でしたが、妹が食べないため「3つ」に変更しました。りんごが3つ描かれている絵（2）が正解です。
+Script:
+  母: ええと、りんごを４つ買います。
+  男の子: お母さん、妹は食べないと言っていましたよ。
+  母: そうですか。じゃあ、３つにします。
+
+[6] ID: task_comp_006
+Question: 天気について話しています。明日の天気はどうですか。
+Options: ["1","2","3","4"]
+Correct Answer: 3
+Explanation: 明日の天気は「雨」だと言っています。雨のアイコン（3）が正解です。
+Script:
+  男: 明日は晴れますか？
+  女: うーん、天気予報では雨だそうです。
+
+[7] ID: task_comp_007
+Question: 女の人がお店の人と話しています。女の人の鞄はどれですか。
+Options: ["1","2","3","4"]
+Correct Answer: 1
+Explanation: 鞄の特徴は「黒い」「リュックサック（backpack）」です。黒く塗りつぶされたリュックサックの絵（1）が正解です。
+Script:
+  女: すみません、私の鞄がありません。
+  店員: どんな鞄ですか？
+  女: 黒いリュックサックです。
+
+[8] ID: task_comp_008
+Question: 男の人と女の人が話しています。山田さんはどの人ですか。
+Options: ["1","2","3","4"]
+Correct Answer: 1
+Explanation: 帽子はかぶっておらず、「眼鏡をかけている」と説明しています。眼鏡だけのアイコン（1）が正解です。
+Script:
+  男: 山田さんはどの人ですか。あの、帽子をかぶっている人ですか？
+  女: いいえ、帽子はかぶっていません。眼鏡をかけている人ですよ。
+
+[9] ID: task_comp_009
+Question: 男の人と女の人が話しています。２人は何で図書館へ行きますか。
+Options: ["1","2","3","4"]
+Correct Answer: 3
+Explanation: 天気がいいので「自転車で行く」ことに決まりました。自転車のアイコン（3）が正解です。
+Script:
+  男: 図書館へはバスで行きましょうか。
+  女: うーん、今日は天気がいいですから、自転車で行きましょう。
+  男: そうですね。
+
+[10] ID: task_comp_010
+Question: 男の人が話しています。男の人は家に帰ってから一番はじめに何をしますか。
+Options: ["1","2","3","4"]
+Correct Answer: 1
+Explanation: 帰宅後はまず勉強（📚）、そのあとにテレビ（📺）を見ると言っています。「📚 -> 📺」のフローになっている絵（1）が正解です。
+Script:
+  男: 家に帰ったら、まず勉強をします。それからテレビを見ます。
+
+[11] ID: task_comp_011
+Question: 先生が話しています。学生は本のどこを読みますか。
+Options: ["1","2","3","4"]
+Correct Answer: 4
+Explanation: 読むページは「11ページ」で、その「下半分」だけと言っています。11ページの下側がハイライトされている絵（4）が正解です。
+Script:
+  先生: みなさん、本を開いてください。１０ページではなく、１１ページです。１１ページの、下半分だけでいいですよ。上半分は読みませんからね。
+  学生: はい。
+
+=================== FILE: n5_listening_point.json (Count: 10) ===================
+
+[1] ID: n5_listening_point_001
+Question: 男の人と女の人が話しています。山田さんはどの人ですか。
+Options: ["1","2","3","4"]
+Correct Answer: 2
+Explanation: 山田さんは眼鏡をかけています。
+Script:
+  narrator: 男の人と女の人が話しています。山田さんはどの人ですか。
+  male: あの眼鏡をかけている人は誰ですか。
+  female: 山田さんですよ。
+  narrator: 山田さんはどの人ですか。
+
+[2] ID: n5_listening_point_002
+Question: 男の人と女の人がカバンを見ています。女の人が買うカバンはどれですか。
+Options: ["1","2","3","4"]
+Correct Answer: 3
+Explanation: 女の人のカバンは、白くて、リボンがついています。
+Script:
+  narrator: 男の人と女の人がカバンを見ています。女の人のカバンはどれですか。
+  male: あ、この黒いカバン、いいね。
+  female: うーん、私は黒より白いカバンがいいな。
+  male: じゃあ、この白いのはどう？大きいよ。
+  female: もう少し可愛いのがいいな。あ、あれがいい！リボンがついてるカバン。
+  male: なるほど、リボンがついている白いカバンだね。
+  narrator: 女の人のカバンはどれですか。
+
+[3] ID: n5_listening_point_003
+Question: 男の人と女の人が犬を見ています。男の人の犬はどれですか。
+Options: ["1","2","3","4"]
+Correct Answer: 1
+Explanation: 男の人の犬は、木の下で寝ています。
+Script:
+  narrator: 男の人と女の人が犬を見ています。男の人の犬はどれですか。
+  female: わあ、犬がたくさんいますね。山田さんの犬はどれですか。あの走っている犬ですか。
+  male: いえ、私の犬は走るのが嫌いなんです。
+  female: じゃあ、あそこでボールで遊んでいる犬ですか。
+  male: いえ、遊んでいません。木の下で寝ている犬です。
+  female: ああ、あの寝ている犬ですね。可愛いですね。
+  narrator: 男の人の犬はどれですか。
+
+[4] ID: n5_listening_point_004
+Question: お店で男の人がケーキを買います。男の人が買うケーキはどれですか。
+Options: ["1","2","3","4"]
+Correct Answer: 4
+Explanation: 男の人は、四角いチョコレートのケーキを買います。
+Script:
+  narrator: お店で男の人がケーキを買います。男の人が買うケーキはどれですか。
+  male: すみません、チョコレートケーキを一つください。
+  female: はい。チョコレートケーキは２つあります。丸いケーキと四角いケーキです。
+  male: うーん。丸いケーキにはイチゴが乗っていますね。
+  female: はい。四角いケーキには何も乗っていません。
+  male: じゃあ、イチゴがない方をお願いします。四角いケーキです。
+  female: かしこまりました。
+  narrator: 男の人が買うケーキはどれですか。
+
+[5] ID: n5_listening_point_005
+Question: 男の学生と女の学生が話しています。男の学生のノートはどれですか。
+Options: ["1","2","3","4"]
+Correct Answer: 2
+Explanation: 男の学生のノートは、厚くて、花の絵が描いてあります。
+Script:
+  narrator: 男の学生と女の学生が話しています。男の学生が借りるノートはどれですか。
+  male: あ、しまった。ノートを忘れました。
+  female: え？じゃあ、私のノートを貸しましょうか。どれがいいですか？
+  male: すみません。たくさん書くので、厚いノートがいいです。
+  female: 厚いノートですね。星の絵と、花の絵がありますよ。
+  male: 花の絵のノートをお願いします。
+  narrator: 男の学生のノートはどれですか。
+
+[6] ID: n5_listening_point_006
+Question: 男の人と女の人が写真を見ています。女の人の妹はどの人ですか。
+Options: ["1","2","3","4"]
+Correct Answer: 3
+Explanation: 女の人の妹は、帽子をかぶって、スカートをはいています。
+Script:
+  narrator: 男の人と女の人が写真を見ています。女の人の妹はどの人ですか。
+  male: これ、家族の写真ですか？
+  female: はい。これが妹です。
+  male: 妹さんは、このズボンをはいている人ですか。
+  female: いえ、妹はスカートをはいています。
+  male: あ、スカートをはいている人ですね。眼鏡をかけていますか。
+  female: いえ、眼鏡はかけていません。帽子をかぶっています。
+  narrator: 女の人の妹はどの人ですか。
+
+[7] ID: n5_listening_point_007
+Question: 先生が学生に話しています。学生は明日、どの本を読みますか。
+Options: ["1","2","3","4"]
+Correct Answer: 1
+Explanation: 明日は、薄い辞書を読みます。
+Script:
+  narrator: 先生が学生に話しています。学生は明日、どの本を読みますか。
+  male: えー、明日の授業では本を読みます。ええと、大きい本じゃなくて、小さい本です。
+  female: 先生、小さい辞書ですか。小さい教科書ですか。
+  male: 辞書です。辞書は厚い辞書と薄い辞書がありますが、明日は薄い辞書を読みます。厚い辞書は来週使います。
+  narrator: 学生は明日、どの本を読みますか。
+
+[8] ID: n5_listening_point_008
+Question: 女の人と男の人が部屋の掃除をしています。テレビはどこに置きますか。
+Options: ["1","2","3","4"]
+Correct Answer: 2
+Explanation: テレビは、ドアの横に置きます。
+Script:
+  narrator: 女の人と男の人が部屋の掃除をしています。テレビはどこに置きますか。
+  female: テレビはどこに置きましょうか。窓の前に置きますか。
+  male: 窓の前は明るいですから、見にくいですよ。
+  female: じゃあ、ベッドの横はどうですか。
+  male: うーん、それより、ドアの横がいいです。
+  female: ドアの横ですね。わかりました。そこに置きましょう。
+  narrator: テレビはどこに置きますか。
+
+[9] ID: n5_listening_point_009
+Question: 男の人と女の人が傘を見ています。男の人が買う傘はどれですか。
+Options: ["1","2","3","4"]
+Correct Answer: 3
+Explanation: 男の人は、黒い折りたたみ傘（短い傘）を買います。
+Script:
+  narrator: 男の人と女の人が傘を見ています。男の人が買う傘はどれですか。
+  male: 雨が降ってきましたね。傘を買います。
+  female: 長い傘と短い傘がありますよ。
+  male: カバンに入れたいですから、短い傘がいいです。
+  female: 短い傘は、白と黒があります。
+  male: 私のカバンは黒ですから、傘も黒にします。
+  female: いいですね。
+  narrator: 男の人が買う傘はどれですか。
+
+[10] ID: n5_listening_point_010
+Question: 男の人が駅員と話しています。男の人が乗る電車はどれですか。
+Options: ["1","2","3","4"]
+Correct Answer: 4
+Explanation: 男の人が乗る電車は、9時15分に出発します。
+Script:
+  narrator: 男の人が駅員と話しています。男の人が乗る電車はどれですか。
+  male: すみません。東京に行く電車はどれですか。
+  female: 東京行きですね。一番早い電車は9時ちょうどに出発します。
+  male: 9時ですか。もう時間がないですね。
+  female: 次の電車は9時15分です。その次は9時半です。
+  male: じゃあ、9時15分の電車に乗ります。
+  female: わかりました。
+  narrator: 男の人が乗る電車はどれですか。

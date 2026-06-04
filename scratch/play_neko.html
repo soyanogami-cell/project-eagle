@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Neko Anime Voice Preview</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; margin-top: 50px; background: #222; color: #fff; }
+        button { font-size: 20px; padding: 15px 30px; margin: 10px; cursor: pointer; border-radius: 10px; border: none; background: #f0c330; color: #333; font-weight: bold; }
+        button:hover { background: #ffe16b; }
+    </style>
+</head>
+<body>
+    <h1>🐱 Neko Anime Voice Preview 🐱</h1>
+    <p>Click the buttons below to hear the newly generated Google TTS voices!</p>
+
+    <button onclick="document.getElementById('happy').play()">にゃおっ！ (Happy)</button>
+    <button onclick="document.getElementById('sad').play()">にゃ〜ん... (Sad)</button>
+    <button onclick="document.getElementById('purr').play()">ごろごろ... (Purr)</button>
+
+    <!-- Use relative file paths -->
+    <audio id="happy" src="../frontend/public/assets/audio/meow_happy.mp3"></audio>
+    <audio id="sad" src="../frontend/public/assets/audio/meow_sad.mp3"></audio>
+    <audio id="purr" src="../frontend/public/assets/audio/neko_purr.mp3"></audio>
+
+</body>
+</html>

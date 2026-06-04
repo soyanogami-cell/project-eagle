@@ -1,0 +1,422 @@
+[
+  {
+    "id": "task_comp_001",
+    "type": "listening_image_parent",
+    "question": "男の学生と女の学生が話しています。男の学生は何時に来ますか。",
+    "script": [
+      {
+        "speaker": "男",
+        "text": "明日は９時ですね。"
+      },
+      {
+        "speaker": "女",
+        "text": "いいえ、明日はテストがありますから、８時半に来てください。"
+      },
+      {
+        "speaker": "男",
+        "text": "わかりました。"
+      }
+    ],
+    "audioText": "男: 明日は９時ですね。\n女: いいえ、明日はテストがありますから、８時半に来てください。\n男: わかりました。",
+    "observationTimeMs": 6000,
+    "choice_svg_data": {
+      "visualType": "clock",
+      "options": [
+        "08:30",
+        "09:00",
+        "09:30",
+        "10:00"
+      ]
+    },
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "1",
+    "explanation": "女性は明日のテストのために「8時半」に来るように指示しました。正解は8:30を指している時計（1）です。",
+    "audioUrl": "n5_listening_pics/task_comp_001.mp3",
+    "hint_keyword": "８時半に来てください"
+  },
+  {
+    "id": "task_comp_002",
+    "type": "listening_image_parent",
+    "question": "先生が話しています。テストは何日ですか。",
+    "script": [
+      {
+        "speaker": "先生",
+        "text": "次のテストは１４日です。８日ではありませんから、間違えないでくださいね。"
+      },
+      {
+        "speaker": "学生",
+        "text": "はい。"
+      }
+    ],
+    "audioText": "先生: 次のテストは１４日です。８日ではありませんから、間違えないでくださいね。\n学生: はい。",
+    "observationTimeMs": 5000,
+    "choice_svg_data": {
+      "visualType": "calendar",
+      "options": [
+        "4",
+        "8",
+        "14",
+        "24"
+      ]
+    },
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "テストは「14日」です。8日ではないと注意されています。正解は14に丸がついているカレンダー（3）です。",
+    "audioUrl": "n5_listening_pics/task_comp_002.mp3",
+    "hint_keyword": "次のテストは１４日です"
+  },
+  {
+    "id": "task_comp_003",
+    "type": "listening_image_parent",
+    "question": "男の人と女の人が話しています。猫はどこにいますか。",
+    "script": [
+      {
+        "speaker": "男",
+        "text": "あれ？猫がいませんね。"
+      },
+      {
+        "speaker": "女",
+        "text": "あ、あそこにいますよ。テーブルの下です。"
+      }
+    ],
+    "audioText": "男: あれ？猫がいませんね。\n女: あ、あそこにいますよ。テーブルの下です。",
+    "observationTimeMs": 4000,
+    "choice_svg_data": {
+      "visualType": "position",
+      "options": [
+        "top",
+        "bottom",
+        "left",
+        "right"
+      ]
+    },
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "猫は「テーブルの下」にいると言っています。猫がテーブルの下にある絵（2）が正解です。",
+    "audioUrl": "n5_listening_pics/task_comp_003.mp3",
+    "hint_keyword": "テーブルの下です"
+  },
+  {
+    "id": "task_comp_004",
+    "type": "listening_image_parent",
+    "question": "男の人が駅員と話しています。切符はいくらですか。",
+    "script": [
+      {
+        "speaker": "男",
+        "text": "東京駅まで、切符はいくらですか。"
+      },
+      {
+        "speaker": "駅員",
+        "text": "２５０円です。"
+      }
+    ],
+    "audioText": "男: 東京駅まで、切符はいくらですか。\n駅員: ２５０円です。",
+    "observationTimeMs": 4500,
+    "choice_svg_data": {
+      "visualType": "price",
+      "options": [
+        "150",
+        "210",
+        "250",
+        "500"
+      ]
+    },
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "駅員は「250円です」と答えています。¥250と書かれた値札（3）が正解です。",
+    "audioUrl": "n5_listening_pics/task_comp_004.mp3",
+    "hint_keyword": "２５０円です"
+  },
+  {
+    "id": "task_comp_005",
+    "type": "listening_image_parent",
+    "question": "お母さんと男の子が話しています。りんごをいくつ買いますか。",
+    "script": [
+      {
+        "speaker": "母",
+        "text": "ええと、りんごを４つ買います。"
+      },
+      {
+        "speaker": "男の子",
+        "text": "お母さん、妹は食べないと言っていましたよ。"
+      },
+      {
+        "speaker": "母",
+        "text": "そうですか。じゃあ、３つにします。"
+      }
+    ],
+    "audioText": "母: ええと、りんごを４つ買います。\n男の子: お母さん、妹は食べないと言っていましたよ。\n母: そうですか。じゃあ、３つにします。",
+    "observationTimeMs": 6500,
+    "choice_svg_data": {
+      "visualType": "quantity",
+      "options": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "最初は4つの予定でしたが、妹が食べないため「3つ」に変更しました。りんごが3つ描かれている絵（2）が正解です。",
+    "audioUrl": "n5_listening_pics/task_comp_005.mp3",
+    "hint_keyword": "３つにします"
+  },
+  {
+    "id": "task_comp_006",
+    "type": "listening_image_parent",
+    "question": "天気について話しています。明日の天気はどうですか。",
+    "script": [
+      {
+        "speaker": "男",
+        "text": "明日は晴れますか？"
+      },
+      {
+        "speaker": "女",
+        "text": "うーん、天気予報では雨だそうです。"
+      }
+    ],
+    "audioText": "男: 明日は晴れますか？\n女: うーん、天気予報では雨だそうです。",
+    "observationTimeMs": 4000,
+    "choice_svg_data": {
+      "visualType": "weather",
+      "options": [
+        "sun",
+        "cloud",
+        "rain",
+        "snow"
+      ]
+    },
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "明日の天気は「雨」だと言っています。雨のアイコン（3）が正解です。",
+    "audioUrl": "n5_listening_pics/task_comp_006.mp3",
+    "hint_keyword": "天気予報では雨だそうです"
+  },
+  {
+    "id": "task_comp_007",
+    "type": "listening_image_parent",
+    "question": "女の人がお店の人と話しています。女の人の鞄はどれですか。",
+    "script": [
+      {
+        "speaker": "女",
+        "text": "すみません、私の鞄がありません。"
+      },
+      {
+        "speaker": "店員",
+        "text": "どんな鞄ですか？"
+      },
+      {
+        "speaker": "女",
+        "text": "黒いリュックサックです。"
+      }
+    ],
+    "audioText": "女: すみません、私の鞄がありません。\n店員: どんな鞄ですか？\n女: 黒いリュックサックです。",
+    "observationTimeMs": 5500,
+    "choice_svg_data": {
+      "visualType": "bag",
+      "options": [
+        "backpack_black",
+        "backpack_white",
+        "bag_black",
+        "bag_white"
+      ]
+    },
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "1",
+    "explanation": "鞄の特徴は「黒い」「リュックサック（backpack）」です。黒く塗りつぶされたリュックサックの絵（1）が正解です。",
+    "audioUrl": "n5_listening_pics/task_comp_007.mp3",
+    "hint_keyword": "黒いリュックサックです"
+  },
+  {
+    "id": "task_comp_008",
+    "type": "listening_image_parent",
+    "question": "男の人と女の人が話しています。山田さんはどの人ですか。",
+    "script": [
+      {
+        "speaker": "男",
+        "text": "山田さんはどの人ですか。あの、帽子をかぶっている人ですか？"
+      },
+      {
+        "speaker": "女",
+        "text": "いいえ、帽子はかぶっていません。眼鏡をかけている人ですよ。"
+      }
+    ],
+    "audioText": "男: 山田さんはどの人ですか。あの、帽子をかぶっている人ですか？\n女: いいえ、帽子はかぶっていません。眼鏡をかけている人ですよ。",
+    "observationTimeMs": 6500,
+    "choice_svg_data": {
+      "visualType": "person",
+      "options": [
+        "glasses",
+        "hat",
+        "glasses_hat",
+        "none"
+      ]
+    },
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "1",
+    "explanation": "帽子はかぶっておらず、「眼鏡をかけている」と説明しています。眼鏡だけのアイコン（1）が正解です。",
+    "audioUrl": "n5_listening_pics/task_comp_008.mp3",
+    "hint_keyword": "眼鏡をかけている人ですよ"
+  },
+  {
+    "id": "task_comp_009",
+    "type": "listening_image_parent",
+    "question": "男の人と女の人が話しています。２人は何で図書館へ行きますか。",
+    "script": [
+      {
+        "speaker": "男",
+        "text": "図書館へはバスで行きましょうか。"
+      },
+      {
+        "speaker": "女",
+        "text": "うーん、今日は天気がいいですから、自転車で行きましょう。"
+      },
+      {
+        "speaker": "男",
+        "text": "そうですね。"
+      }
+    ],
+    "audioText": "男: 図書館へはバスで行きましょうか。\n女: うーん、今日は天気がいいですから、自転車で行きましょう。\n男: そうですね。",
+    "observationTimeMs": 6000,
+    "choice_svg_data": {
+      "visualType": "transport",
+      "options": [
+        "bus",
+        "train",
+        "bicycle",
+        "taxi"
+      ]
+    },
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "天気がいいので「自転車で行く」ことに決まりました。自転車のアイコン（3）が正解です。",
+    "audioUrl": "n5_listening_pics/task_comp_009.mp3",
+    "hint_keyword": "自転車で行きましょう"
+  },
+  {
+    "id": "task_comp_010",
+    "type": "listening_image_parent",
+    "question": "男の人が話しています。男の人は家に帰ってから一番はじめに何をしますか。",
+    "script": [
+      {
+        "speaker": "男",
+        "text": "家に帰ったら、まず勉強をします。それからテレビを見ます。"
+      }
+    ],
+    "audioText": "男: 家に帰ったら、まず勉強をします。それからテレビを見ます。",
+    "observationTimeMs": 5500,
+    "choice_svg_data": {
+      "visualType": "schedule",
+      "options": [
+        "study->tv",
+        "study->bath",
+        "eat->tv",
+        "eat->bath"
+      ]
+    },
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "1",
+    "explanation": "帰宅後はまず勉強（📚）、そのあとにテレビ（📺）を見ると言っています。「📚 -> 📺」のフローになっている絵（1）が正解です。",
+    "audioUrl": "n5_listening_pics/task_comp_010.mp3",
+    "hint_keyword": "まず勉強をします。それからテレビを見ます"
+  },
+  {
+    "id": "task_comp_011",
+    "type": "listening_image_parent",
+    "question": "先生が話しています。学生は本のどこを読みますか。",
+    "script": [
+      {
+        "speaker": "先生",
+        "text": "みなさん、本を開いてください。１０ページではなく、１１ページです。１１ページの、下半分だけでいいですよ。上半分は読みませんからね。"
+      },
+      {
+        "speaker": "学生",
+        "text": "はい。"
+      }
+    ],
+    "audioText": "先生: みなさん、本を開いてください。１０ページではなく、１１ページです。１１ページの、下半分だけでいいですよ。上半分は読みませんからね。\n学生: はい。",
+    "observationTimeMs": 8500,
+    "choice_svg_data": {
+      "visualType": "book_page",
+      "options": [
+        {
+          "page": "10",
+          "region": "top"
+        },
+        {
+          "page": "10",
+          "region": "bottom"
+        },
+        {
+          "page": "11",
+          "region": "top"
+        },
+        {
+          "page": "11",
+          "region": "bottom"
+        }
+      ]
+    },
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "読むページは「11ページ」で、その「下半分」だけと言っています。11ページの下側がハイライトされている絵（4）が正解です。",
+    "audioUrl": "n5_listening_pics/task_comp_011.mp3",
+    "hint_keyword": "１１ページの、下半分だけでいいですよ"
+  }
+]

@@ -1,0 +1,1669 @@
+// src/data/questions_n3_contextual_nouns.js
+// JLPT N3 Contextual Nouns (Lv 1): 文脈名詞とコロケーション
+// [The Ultimate Adaptive Structure] - ニュアンス解説・リカバリー罠問題・シナリオ属性・4択データ付き
+// 25 Master Patterns + 25 Follow-ups (Total 50 highly rigorous questions - All explanations in English)
+
+export const n3_contextual_nouns = [
+    // --- 1. 日程 vs 日付 ---
+    {
+        id: "n3_noun_001", type: "grammar_adaptive", baseGrammar: "日程 / 日付", scenarioCategory: "business_planning", audioKey: "voice_n3_noun_001",
+        japanese: "来週(らいしゅう)までに、海外(かいがい)出張(しゅっちょう)の（　　　）を組(く)んで、私(わたし)に提出(ていしゅつ)してください。",
+        english: "Please put together the schedule for the overseas business trip by next week and submit it to me.",
+        options: ["日程", "日付", "期間", "時間割"], ruby_options: ["日(にっ)程(てい)", "日(ひ)付(づけ)", "期(き)間(かん)", "時(じ)間(かん)割(わり)"], correct: "日程",
+        distractors: {
+            "日付": {
+                nuanceExplanation: "❌ 'Hizuke' simply refers to the 'date' (the number on a calendar, like mm/dd). You cannot use the verb 'kumu' (to put together/organize) with 'hizuke'. When organizing an entire itinerary or plan, you must use the collocation 'nittei (schedule) o kumu'.",
+                followUpQuestion: {
+                    id: "n3_noun_001_followup_hizuke", type: "grammar_recovery",
+                    japanese: "申込書(もうしこみしょ)の右(みぎ)上(うえ)に、今日(きょう)の（　　　）を忘(わす)れずに入(にゅう)力(りょく)してください。",
+                    english: "Please do not forget to fill in today's date in the upper right corner of the application form.",
+                    options: ["日付", "日程", "期間", "カレンダー"], ruby_options: ["日(ひ)付(づけ)", "日(にっ)程(てい)", "期(き)間(かん)", "カレンダー"], correct: "日付",
+                    distractors: { "日程": { nuanceExplanation: "❌ What you 'write down' (kinyuu suru) on a document is the calendar number, so 'hizuke' (date) is the absolute correct answer, not an entire 'schedule' (nittei)." } }
+                }
+            },
+            "期間": { nuanceExplanation: "❌ 'Kikan' refers to 'period/duration'. While you can say 'extend a period' (noba-su), you do not 'kumu' (organize) a duration." },
+            "時間割": { nuanceExplanation: "❌ 'Jikan-wari' is only used for school class schedules or exam timetables, never for business trips." }
+        }
+    },
+    // --- 2. 物価 vs 値段 ---
+    {
+        id: "n3_noun_002", type: "grammar_adaptive", baseGrammar: "値段 / 物価", scenarioCategory: "daily_economy", audioKey: "voice_n3_noun_002",
+        japanese: "最近(さいきん)は世(よ)の中(なか)の（　　　）がどんどん上(あ)がって、同(おな)じ給料(きゅうりょう)では生活(せいかつ)が大変(たいへん)になってきた。",
+        english: "Recently, prices in the world generally have been rising steadily, making it difficult to live on the same salary.",
+        options: ["物価", "値段", "料金", "金額"], ruby_options: ["物(ぶっ)価(か)", "値(ね)段(だん)", "料(りょう)金(きん)", "金(きん)額(がく)"], correct: "物価",
+        distractors: {
+            "値段": {
+                nuanceExplanation: "❌ 'Nedan' is used for the price of 'a specific, individual item' (like an apple at the supermarket). When talking about inflation or the general cost of living in society ('yononaka no...'), you must strictly use 'bukka' (commodity prices).",
+                followUpQuestion: {
+                    id: "n3_noun_002_followup_nedan", type: "grammar_recovery",
+                    japanese: "このカバン、すごく高(たか)そうに見(み)えるけど、本当(ほんとう)の（　　　）はいくらなの？",
+                    english: "This bag looks really expensive, but what is its actual price?",
+                    options: ["値段", "物価", "料金", "金額"], ruby_options: ["値(ね)段(だん)", "物(ぶっ)価(か)", "料(りょう)金(きん)", "金(きん)額(がく)"], correct: "値段",
+                    distractors: { "物価": { nuanceExplanation: "❌ You are asking about the cost of a specific physical item (the bag), so 'bukka' (general societal prices) is incorrect." } }
+                }
+            },
+            "料金": { nuanceExplanation: "❌ 'Ryoukin' refers to fees or charges you pay 'for a service received' (like electricity bills or taxi fares)." },
+            "金額": { nuanceExplanation: "❌ 'Kingaku' simply refers to the 'numerical amount of money' (e.g., total sum)." }
+        }
+    },
+    // --- 3. きっかけ vs 原因 ---
+    {
+        id: "n3_noun_003", type: "grammar_adaptive", baseGrammar: "きっかけ / 原因", scenarioCategory: "friends_invitation", audioKey: "voice_n3_noun_003",
+        japanese: "私(わたし)たちが仲良(なかよ)くなった（　　　）は、飛行機(ひこうき)で隣(となり)の席(せき)に座(すわ)ったことです。",
+        english: "The trigger (how it started) for us becoming good friends was sitting next to each other on an airplane.",
+        options: ["きっかけ", "原因", "理由", "最初"], ruby_options: ["きっかけ", "原(げん)因(いん)", "理(り)由(ゆう)", "最(さい)初(しょ)"], correct: "きっかけ",
+        distractors: {
+            "原因": {
+                nuanceExplanation: "❌ 'Gen-in' acts as 'cause' and is fundamentally used for the source of negative results or problems (like accidents or failures). For the start of something positive, like becoming friends, you must use 'kikkake' (trigger/opportunity).",
+                followUpQuestion: {
+                    id: "n3_noun_003_followup_genin", type: "grammar_recovery",
+                    japanese: "昨日(きのう)発生(はっせい)した交通(こうつう)事故(じこ)の（　　　）は、運転手(うんてんしゅ)の居眠(いねむ)りだったそうだ。",
+                    english: "I heard that the cause of the traffic accident that occurred yesterday was the driver falling asleep.",
+                    options: ["原因", "きっかけ", "理由", "最初"], ruby_options: ["原(げん)因(いん)", "きっかけ", "理(り)由(ゆう)", "最(さい)初(しょ)"], correct: "原因",
+                    distractors: { "きっかけ": { nuanceExplanation: "❌ Since this deals with the source of a negative result (a car accident), 'gen-in' is the correct and natural word." } }
+                }
+            },
+            "理由": { nuanceExplanation: "❌ 'Riyuu' (reason) would require a motive, such as 'because he was kind'. 'Just sitting next to someone' is primarily an opportunity/trigger." },
+            "最初": { nuanceExplanation: "❌ Using the phrase '〜shita saisho wa' (the first time doing ~) does not structurally or logically fit here." }
+        }
+    },
+    // --- 4. 注文 vs 予約 ---
+    {
+        id: "n3_noun_004", type: "grammar_adaptive", baseGrammar: "注文 / 予約", scenarioCategory: "restaurant_ordering", audioKey: "voice_n3_noun_004",
+        japanese: "レストランの席(せき)に座(すわ)ってメニューを確(たし)かめ、すぐにウェイターに料理(りょうり)の（　　　）をした。",
+        english: "I sat down at the restaurant, checked the menu, and immediately placed an order for food with the waiter.",
+        options: ["注文", "予約", "お願い", "計画"], ruby_options: ["注(ちゅう)文(もん)", "予(よ)約(やく)", "お願(ねが)い", "計(けい)画(かく)"], correct: "注文",
+        distractors: {
+            "予約": {
+                nuanceExplanation: "❌ 'Yoyaku' (reservation) means securing something 'in advance for the future'. Since you are already sitting at the table in the restaurant and speaking directly to the waiter in front of you, you must use 'chuumon' (order).",
+                followUpQuestion: {
+                    id: "n3_noun_004_followup_yoyaku", type: "grammar_recovery",
+                    japanese: "明日(あした)は彼女(かのじょ)の誕生日(たんじょうび)だから、景色(けしき)のいいレストランを（　　　）しておこう。",
+                    english: "Tomorrow is my girlfriend's birthday, so I should book a restaurant with a nice view.",
+                    options: ["予約", "注文", "お願い", "計画"], ruby_options: ["予(よ)約(やく)", "注(ちゅう)文(もん)", "お願(ねが)い", "計(けい)画(かく)"], correct: "予約",
+                    distractors: { "注文": { nuanceExplanation: "❌ Securing a spot at a restaurant beforehand for an event in the future is always a 'yoyaku' (reservation), not an order." } }
+                }
+            },
+            "お願い": { nuanceExplanation: "❌ In Japanese collocations, the noun phrase 'ryouri no onegai o shita' (literally: made a food's favor) is highly unnatural. Instead, 'chuumon o onegai shita' is correct." },
+            "計画": { nuanceExplanation: "❌ 'Planning a meal' while sitting at a table with a waiter right in front of you breaks logical context." }
+        }
+    },
+    // --- 5. 発見 vs 発明 ---
+    {
+        id: "n3_noun_005", type: "grammar_adaptive", baseGrammar: "発見 / 発明", scenarioCategory: "science_history", audioKey: "voice_n3_noun_005",
+        japanese: "人間(にんげん)が初(はじ)めて電気(でんき)を（　　　）したおかげで、今(いま)の便利(べんり)な生活(せいかつ)がある。",
+        english: "Thanks to humans inventing electricity for the first time, we have the convenient life we do today.",
+        options: ["発明", "発見", "発展", "発生"], ruby_options: ["発(はつ)明(めい)", "発(はっ)見(けん)", "発(はっ)展(てん)", "発(はっ)生(せい)"], correct: "発明",
+        distractors: {
+            "発見": {
+                nuanceExplanation: "❌ [発見] (hakken) is discovering something that already exists in nature (like a star or an island). [発明] (hatsumei) is inventing a new machine or system that did not exist before from zero.",
+                followUpQuestion: {
+                    id: "n3_noun_005_followup_hakken", type: "grammar_recovery",
+                    japanese: "宇宙(うちゅう)の遠(とお)くにある、地球(ちきゅう)とよく似(に)た新(あたら)しい星(ほし)が（　　　）された。",
+                    english: "A new planet very similar to Earth has been discovered far away in the universe.",
+                    options: ["発見", "発明", "発展", "発生"], ruby_options: ["発(はっ)見(けん)", "発(はつ)明(めい)", "発(はっ)展(てん)", "発(はっ)生(せい)"], correct: "発見",
+                    distractors: { "発明": { nuanceExplanation: "❌ Since the star already existed and was simply found by people, you use 'hakken' (discovery), not 'hatsumei' (invention)." } }
+                }
+            },
+            "発展": { nuanceExplanation: "❌ 'Hatten' means to develop or grow (like an economy or city). Humans did not 'develop' electricity into existence." },
+            "発生": { nuanceExplanation: "❌ 'Hassei' means for something to occur or arise naturally (like a typhoon or a problem). Humans do not intentionally 'hassei' electricity as an achievement." }
+        }
+    },
+    // --- 6. 修理 vs 修正 ---
+    {
+        id: "n3_noun_006", type: "grammar_adaptive", baseGrammar: "修理 / 修正", scenarioCategory: "fixing_things", audioKey: "voice_n3_noun_006",
+        japanese: "電源(でんげん)が入(はい)らなくなったので、パソコンを（　　　）に出(だ)す予定(よてい)だ。",
+        english: "Since the power won't turn on, I plan to send my computer for repair.",
+        options: ["修理", "修正", "休養", "修復"], ruby_options: ["修(しゅう)理(り)", "修(しゅう)正(せい)", "休(きゅう)養(よう)", "修(しゅう)復(ふく)"], correct: "修理",
+        distractors: {
+            "修正": {
+                nuanceExplanation: "❌ [修理] (shuuri) is used for fixing physical objects or machines that are broken. [修正] (shuusei) is used for correcting mistakes in documents, data, or plans.",
+                followUpQuestion: {
+                    id: "n3_noun_006_followup_shuusei", type: "grammar_recovery",
+                    japanese: "提出(ていしゅつ)する前(まえ)に、レポートの誤字(ごじ)や脱字(だつじ)がないか（　　　）してください。",
+                    english: "Before submitting, please correct any typos or omitted characters in the report.",
+                    options: ["修正", "修理", "休養", "修復"], ruby_options: ["修(しゅう)正(せい)", "修(しゅう)理(り)", "休(きゅう)養(よう)", "修(しゅう)復(ふく)"], correct: "修正",
+                    distractors: { "修理": { nuanceExplanation: "❌ Since you are fixing text/data in a document, you must use 'shuusei' (correction), not 'shuuri' (repair)." } }
+                }
+            },
+            "休養": { nuanceExplanation: "❌ 'Kyuuyou' means rest or recuperation for a human body. Computers do not take rests." },
+            "修復": { nuanceExplanation: "❌ 'Shuufuku' is used for restoring art, ancient ruins, or damaged relationships, but 'shuuri' is the absolute standard for everyday machines like computers." }
+        }
+    },
+    // --- 7. 被害 vs 損害 ---
+    {
+        id: "n3_noun_007", type: "grammar_adaptive", baseGrammar: "被害 / 損害", scenarioCategory: "news_disaster", audioKey: "voice_n3_noun_007",
+        japanese: "昨日(きのう)の大雨(おおあめ)で、多(おお)くの家(いえ)が浸水(しんすい)するという甚大(じんだい)な（　　　）を受(う)けた。",
+        english: "Due to yesterday's heavy rain, many houses suffered tremendous damage by being flooded.",
+        options: ["被害", "損害", "公害", "災害"], ruby_options: ["被(ひ)害(がい)", "損(そん)害(がい)", "公(こう)害(がい)", "災(さい)害(がい)"], correct: "被害",
+        distractors: {
+            "損害": {
+                nuanceExplanation: "❌ 'Songai' focuses on 'a large financial or business loss'. When describing direct physical pain or structural damage suffered due to natural disasters, 'higai' (damage/harm suffered) is the most appropriate and strictly used term.",
+                followUpQuestion: {
+                    id: "n3_noun_007_followup_songai", type: "grammar_recovery",
+                    japanese: "あのIT企業(きぎょう)はシステム（　　　）の不具合(ふぐあい)により、数十(すうじゅう)億円(おくえん)の（　　　）を出(だ)した。",
+                    english: "That IT company caused billions of yen in losses due to a system malfunction.",
+                    options: ["損害", "被害", "公害", "災害"], ruby_options: ["損(そん)害(がい)", "被(ひ)害(がい)", "公(こう)害(がい)", "災(さい)害(がい)"], correct: "損害",
+                    distractors: { "被害": { nuanceExplanation: "❌ Since this represents a massive monetary and business loss resulting from an error, 'songai' is the most natural term." } }
+                }
+            },
+            "公害": { nuanceExplanation: "❌ 'Kougai' signifies 'public pollution' caused by corporate activities, not sudden rain damage." },
+            "災害": { nuanceExplanation: "❌ The disaster ('saigai') is the event itself that happened. You do not say 'received a disaster' ('saigai o uketa'); you say 'received damage from it'." }
+        }
+    },
+    // --- 8. 不満 vs 不足 ---
+    {
+        id: "n3_noun_008", type: "grammar_adaptive", baseGrammar: "往復 / 片道", scenarioCategory: "travel_transportation", audioKey: "voice_n3_noun_008",
+        japanese: "帰(かえ)りは友達(ともだち)の車(くるま)に乗(の)せてもらう予定(よてい)なので、新幹線(しんかんせん)のチケットは（　　　）だけ買(か)いました。",
+        english: "I plan to get a ride in my friend's car on the way back, so I only bought a one-way Shinkansen ticket.",
+        options: ["片道", "往復", "指定", "自由"], ruby_options: ["片(かた)道(みち)", "往(おう)復(ふく)", "指(し)定(てい)", "自(じ)由(ゆう)"], correct: "片道",
+        distractors: {
+            "往復": {
+                nuanceExplanation: "❌ The context explicitly states 'I'll get a ride on the way back' (kaeri wa). Since you don't need a return ticket, you only buy 'katamichi' (one-way), not 'oufuku' (round-trip).",
+                followUpQuestion: {
+                    id: "n3_noun_008_followup_oufuku", type: "grammar_recovery",
+                    japanese: "大阪(おおさか)での会議(かいぎ)が終わ(おわ)ったらその日(ひ)のうちに東京(とうきょう)に帰(かえ)るので、（　　　）のチケットをお願(ねが)いします。",
+                    english: "I will return to Tokyo on the same day after the meeting in Osaka, so please get me a round-trip ticket.",
+                    options: ["往復", "片道", "指定", "自由"], ruby_options: ["往(おう)復(ふく)", "片(かた)道(みち)", "指(し)定(てい)", "自(じ)由(ゆう)"], correct: "往復",
+                    distractors: { "片道": { nuanceExplanation: "❌ The sentence states you are going to Osaka and returning to Tokyo, which means you need a 'oufuku' (round-trip) ticket." } }
+                }
+            },
+            "指定": { nuanceExplanation: "❌ 'Shitei' (reserved) doesn't contrast logically with 'only going one way'." },
+            "自由": { nuanceExplanation: "❌ 'Jiyuu' (unreserved) does not match the reason provided in the first clause." }
+        }
+    },
+    // --- 9. 違反 vs 犯罪 ---
+    {
+        id: "n3_noun_009", type: "grammar_adaptive", baseGrammar: "違反 / 犯罪", scenarioCategory: "breaking_rules", audioKey: "voice_n3_noun_009",
+        japanese: "銀行(ぎんこう)の強盗(ごうとう)や人(ひと)を傷(きず)つけるような行為(こうい)は、絶対(ぜったい)に許(ゆる)されない（　　　）だ。",
+        english: "Acts like bank robbery or hurting people are absolute crimes that cannot be forgiven.",
+        options: ["犯罪", "違反", "反省", "反対"], ruby_options: ["犯(はん)罪(ざい)", "違(い)反(はん)", "反(はん)省(せい)", "反(はん)対(たい)"], correct: "犯罪",
+        distractors: {
+            "違反": {
+                nuanceExplanation: "❌ [違反] (ihan) is breaking a rule, regulation, or a minor law (like a parking violation). [犯罪] (hanzai) refers to a severe, serious crime against the law (like robbery or murder) that gets you arrested by police.",
+                followUpQuestion: {
+                    id: "n3_noun_009_followup_ihan", type: "grammar_recovery",
+                    japanese: "ここ(ここ)に車(くるま)を止(と)めると、駐車(ちゅうしゃ)（　　　）の切符(きっぷ)を切(き)られて罰金(ばっきん)を払(はら)うことになる。",
+                    english: "If you park your car here, you will get a parking violation ticket and have to pay a fine.",
+                    options: ["違反", "犯罪", "反省", "反対"], ruby_options: ["違(い)反(はん)", "犯(はん)罪(ざい)", "反(はん)省(せい)", "反(はん)対(たい)"], correct: "違反",
+                    distractors: { "犯罪": { nuanceExplanation: "❌ Parking in the wrong spot is breaking a traffic rule (ihan), but you don't usually call it a heavy 'hanzai' (crime)." } }
+                }
+            },
+            "反省": { nuanceExplanation: "❌ 'Hansei' means self-reflection or regret. It doesn't mean a criminal act." },
+            "反対": { nuanceExplanation: "❌ 'Hantai' means opposite or objection." }
+        }
+    },
+    // --- 10. 現金 vs 貯金 ---
+    {
+        id: "n3_noun_010", type: "grammar_adaptive", baseGrammar: "現金 / 貯金", scenarioCategory: "shopping_money", audioKey: "voice_n3_noun_010",
+        japanese: "この店(みせ)はクレジットカードが使(つか)えないので、支払(しはら)いは（　　　）でお願(ねが)いします。",
+        english: "This store does not accept credit cards, so please pay in cash.",
+        options: ["現金", "貯金", "代金", "賞金"], ruby_options: ["現(げん)金(きん)", "貯(ちょ)金(きん)", "代(だい)金(きん)", "賞(しょう)金(きん)"], correct: "現金",
+        distractors: {
+            "貯金": {
+                nuanceExplanation: "❌ 'Chokin' means savings (money kept in a bank). You don't use the 'savings' itself directly for an immediate physical payment method; you use 'genkin' (cash).",
+                followUpQuestion: {
+                    id: "n3_noun_010_followup_chokin", type: "grammar_recovery",
+                    japanese: "将来(しょうらい)、家(いえ)を建(た)てるために少(すこ)しずつ銀行(ぎんこう)に（　　　）をしている。",
+                    english: "I am slowly saving money in the bank to build a house in the future.",
+                    options: ["貯金", "現金", "代金", "賞金"], ruby_options: ["貯(ちょ)金(きん)", "現(げん)金(きん)", "代(だい)金(きん)", "賞(しょう)金(きん)"], correct: "貯金",
+                    distractors: { "現金": { nuanceExplanation: "❌ For the act of setting aside money in a bank account, 'chokin' (saving money) is the absolute correct action." } }
+                }
+            },
+            "代金": { nuanceExplanation: "❌ 'Daikin' means 'the price to be paid', but 'pay BY price' doesn't fit the sentence 'X de onegaishimasu', which demands a payment method like cash/genkin." },
+            "賞金": { nuanceExplanation: "❌ 'Shoukin' refers to prize money from a contest." }
+        }
+    },
+    // --- 11. 入場 vs 出席 ---
+    {
+        id: "n3_noun_011", type: "grammar_adaptive", baseGrammar: "入場 / 出席", scenarioCategory: "events", audioKey: "voice_n3_noun_011",
+        japanese: "あの遊園地(ゆうえんち)は、週末(しゅうまつ)になると（　　　）するための券(けん)を買(か)う人(ひと)で大行列(だいぎょうれつ)ができる。",
+        english: "On weekends, that amusement park has a huge line of people buying tickets to enter.",
+        options: ["入場", "出席", "入学", "入国"], ruby_options: ["入(にゅう)場(じょう)", "出(しゅっ)席(せき)", "入(にゅう)学(がく)", "入(にゅう)国(こく)"], correct: "入場",
+        distractors: {
+            "出席": {
+                nuanceExplanation: "❌ 'Shusseki' means attendance at an event or meeting. You do not 'attend' a physical place like an amusement park; you physically 'enter' it (nyuujou).",
+                followUpQuestion: {
+                    id: "n3_noun_011_followup_shusseki", type: "grammar_recovery",
+                    japanese: "明日(あした)の午後(ごご)、重要(じゅうよう)な会議(かいぎ)があるので、必(かなら)ず（　　　）してください。",
+                    english: "There is an important meeting tomorrow afternoon, so please be sure to attend.",
+                    options: ["出席", "入場", "入学", "入国"], ruby_options: ["出(しゅっ)席(せき)", "入(にゅう)場(じょう)", "入(にゅう)学(がく)", "入(にゅう)国(こく)"], correct: "出席",
+                    distractors: { "入場": { nuanceExplanation: "❌ A meeting is not a facility. You 'attend' (shusseki) a meeting, rather than just 'entering' (nyuujou) it." } }
+                }
+            },
+            "入学": { nuanceExplanation: "❌ 'Nyuugaku' means entering a school." },
+            "入国": { nuanceExplanation: "❌ 'Nyuukoku' means entering a country." }
+        }
+    },
+    // --- 12. 実物 vs 本物 ---
+    {
+        id: "n3_noun_012", type: "grammar_adaptive", baseGrammar: "実物 / 本物", scenarioCategory: "online_shopping", audioKey: "voice_n3_noun_012",
+        japanese: "ネットの通信(つうしん)販売(はんばい)は、届(とど)いた（　　　）を見(み)ると写真(しゃしん)で見(み)た色(いろ)よりも少(すこ)し暗(くら)いことがある。",
+        english: "In online shopping, when you look at the actual item that arrives, the color might be a little darker than what you saw in the photo.",
+        options: ["実物", "本物", "人物", "真実"], ruby_options: ["実(じつ)物(ぶつ)", "本(ほん)物(もの)", "人(じん)物(ぶつ)", "真(しん)実(じつ)"], correct: "実物",
+        distractors: {
+            "本物": {
+                nuanceExplanation: "❌ 'Honmono' means 'genuine or authentic' (as opposed to a fake/knockoff). When comparing a picture in a catalog to the 'actual physical item you can hold', you must use 'jitsubutsu' (the real item).",
+                followUpQuestion: {
+                    id: "n3_noun_012_followup_honmono", type: "grammar_recovery",
+                    japanese: "このカバンはブランド品(ひん)の（　　　）ではなく、非常(ひじょう)によくできた偽物(にせもの)（コピー品(ひん)）だ。",
+                    english: "This bag is not a real brand-name product, but a very well-made fake (copy).",
+                    options: ["本物", "実物", "人物", "真実"], ruby_options: ["本(ほん)物(もの)", "実(じつ)物(ぶつ)", "人(じん)物(ぶつ)", "真(しん)実(じつ)"], correct: "本物",
+                    distractors: { "実物": { nuanceExplanation: "❌ This is a direct contrast against 'nisemono' (fake), so 'honmono' (genuine) is the absolute correct answer." } }
+                }
+            },
+            "人物": { nuanceExplanation: "❌ 'Jinbutsu' means 'person'. It cannot be used when talking about an internet shopping product." },
+            "真実": { nuanceExplanation: "❌ 'Shinjitsu' refers to 'the truth of a story/fact', never a physical object like clothing." }
+        }
+    },
+    // --- 13. 返品 vs 返却 vs 返金 vs 交換 ---
+    {
+        id: "n3_noun_013", type: "grammar_adaptive", baseGrammar: "返品 / 返却", scenarioCategory: "shopping_claims", audioKey: "voice_n3_noun_013",
+        japanese: "買(か)ったシャツのサイズが合(あ)わなかったので、商品(しょうひん)をお店(みせ)に（　　　）した。",
+        english: "The shirt I bought didn't fit, so I returned the product to the store.",
+        options: ["返品", "返却", "返金", "交換"], ruby_options: ["返(へん)品(ぴん)", "返(へん)却(きゃく)", "返(へん)金(きん)", "交(こう)換(かん)"], correct: "返品",
+        distractors: {
+            "返却": {
+                nuanceExplanation: "❌ 'Henkyaku' is returning borrowed items (e.g., DVDs, library books). For items you bought, use 'Henpin' (return goods).",
+                followUpQuestion: {
+                    id: "n3_noun_013_followup_henkyaku", type: "grammar_recovery",
+                    japanese: "図書館(としょかん)で借(か)りた本(ほん)を、明日(あした)までに（　　　）しなければならない。",
+                    english: "I have to return the book I borrowed from the library by tomorrow.",
+                    options: ["返却", "返品", "返金", "交換"], ruby_options: ["返(へん)却(きゃく)", "返(へん)品(ぴん)", "返(へん)金(きん)", "交(こう)換(かん)"], correct: "返却",
+                    distractors: { "返品": { nuanceExplanation: "❌ 'Henpin' is returning purchased goods. You borrowed the book, so 'henkyaku' is the correct term." } }
+                }
+            },
+            "返金": {
+                nuanceExplanation: "❌ 'Henkin' means refunding money. The object here is 'product' (goods), so you cannot 'refund' it.",
+                followUpQuestion: {
+                    id: "n3_noun_013_followup_henkin", type: "grammar_recovery",
+                    japanese: "コンサート(コンサート)が台風(たいふう)で中止(ちゅうし)になったため、チケット代(だい)が全額(ぜんがく)（　　　）された。",
+                    english: "Because the concert was canceled due to a typhoon, the ticket price was fully refunded.",
+                    options: ["返金", "返品", "返却", "交換"], ruby_options: ["返(へん)金(きん)", "返(へん)品(ぴん)", "返(へん)却(きゃく)", "交(こう)換(かん)"], correct: "返金",
+                    distractors: { "返品": { nuanceExplanation: "❌ Money is being returned here, not physical goods you bought. Therefore, 'henkin' (refund) is absolutely correct." } }
+                }
+            },
+            "交換": { nuanceExplanation: "❌ 'Koukan' means exchange. If you use it here, the particle should be 'お店で交換した' or '別のサイズと交換した', not 'お店に交換した'." }
+        }
+    },
+    // --- 14. 乾燥 vs 湿気 ---
+    {
+        id: "n3_noun_014", type: "grammar_adaptive", baseGrammar: "乾燥 / 湿気", scenarioCategory: "weather_health", audioKey: "voice_n3_noun_014",
+        japanese: "冬(ふゆ)は空気(くうき)が激(はげ)しく（　　　）するので、喉(のど)が痛(いた)くなりやすい。",
+        english: "In winter, the air gets severely dry, so it's easy to get a sore throat.",
+        options: ["乾燥", "湿気", "水蒸気", "気候"], ruby_options: ["乾(かん)燥(そう)", "湿(しっ)気(け)", "水(すい)蒸(じょう)気(き)", "気(き)候(こう)"], correct: "乾燥",
+        distractors: {
+            "湿気": {
+                nuanceExplanation: "❌ 'Shikke' means moisture or humidity. A sore throat from the physical air state in winter means there is a lack of water, which is 'kansou' (dryness).",
+                followUpQuestion: {
+                    id: "n3_noun_014_followup_shikke", type: "grammar_recovery",
+                    japanese: "日本(にほん)の夏(なつ)は、雨(あめ)が多(おお)くて（　　　）が高(たか)いので、食(た)べ物(もの)が腐(くさ)りやすい。",
+                    english: "Summer in Japan has a lot of rain and high humidity, so food spoils easily.",
+                    options: ["湿気", "乾燥", "水蒸気", "気候"], ruby_options: ["湿(しっ)気(け)", "乾(かん)燥(そう)", "水(すい)蒸(じょう)気(き)", "気(き)候(こう)"], correct: "湿気",
+                    distractors: { "乾燥": { nuanceExplanation: "❌ This describes the exact opposite condition; a lot of moisture in the air is 'shikke'." } }
+                }
+            },
+            "水蒸気": { nuanceExplanation: "❌ 'Suijouki' means water vapor. We don't say the air 'suijouki suru' (vaporizes)." },
+            "気候": { nuanceExplanation: "❌ 'Kikou' is the general word for climate." }
+        }
+    },
+    // --- 15. 自信 vs 自慢 ---
+    {
+        id: "n3_noun_015", type: "grammar_adaptive", baseGrammar: "自信 / 自慢", scenarioCategory: "personal_feelings", audioKey: "voice_n3_noun_015",
+        japanese: "毎日(まいにち)必死(ひっし)に勉強(べんきょう)したので、明日(あした)の試験(しけん)には絶対(ぜったい)に合格(ごうかく)する（　　　）がある。",
+        english: "I studied desperately every day, so I have the confidence that I will absolutely pass tomorrow's exam.",
+        options: ["自信", "自慢", "自己", "自覚"], ruby_options: ["自(じ)信(しん)", "自(じ)慢(まん)", "自(じ)己(こ)", "自(じ)覚(かく)"], correct: "自信",
+        distractors: {
+            "自慢": {
+                nuanceExplanation: "❌ [自信] (jishin) is having self-belief or confidence that you can do something. [自慢] (jiman) is bragging or boasting to others about how great you are.",
+                followUpQuestion: {
+                    id: "n3_noun_015_followup_jiman", type: "grammar_recovery",
+                    japanese: "彼(かれ)は買(か)ったばかりの高級(こうきゅう)な時計(とけい)を、みんなに見(み)せて（　　　）ばかりしている。",
+                    english: "He constantly shows off the expensive watch he just bought to everyone and brags about it.",
+                    options: ["自慢", "自信", "自己", "自覚"], ruby_options: ["自(じ)慢(まん)", "自(じ)信(しん)", "自(じ)己(こ)", "自(じ)覚(かく)"], correct: "自慢",
+                    distractors: { "自信": { nuanceExplanation: "❌ You don't 'have confidence' about a watch to others; you 'brag' (jiman) about it to show off." } }
+                }
+            },
+            "自己": { nuanceExplanation: "❌ 'Jiko' simply means 'self' (as in jiko-shoukai for self-introduction), it doesn't mean confidence." },
+            "自覚": { nuanceExplanation: "❌ 'Jikaku' means self-awareness or realization of one's own position/faults." }
+        }
+    },
+    // --- 16. 順番 vs 順調 ---
+    {
+        id: "n3_noun_016", type: "grammar_adaptive", baseGrammar: "順番 / 順調", scenarioCategory: "waiting_line", audioKey: "voice_n3_noun_016",
+        japanese: "お名前(なまえ)を呼(よ)ばれるまで、（　　　）に並(なら)んで静(しず)かにお待(ま)ちください。",
+        english: "Please line up in order and wait quietly until your name is called.",
+        options: ["順番", "順調", "順序", "次第"], ruby_options: ["順(じゅん)番(ばん)", "順(じゅん)調(ちょう)", "順(じゅん)序(じょ)", "次(し)第(だい)"], correct: "順番",
+        distractors: {
+            "順調": {
+                nuanceExplanation: "❌ 'Junchou' means 'going smoothly without trouble'. The collocation 'junchou ni narabu' (lining up smoothly) does not exist in Japanese. The only correct answer is 'junban ni' (in sequential order).",
+                followUpQuestion: {
+                    id: "n3_noun_016_followup_junchou", type: "grammar_recovery",
+                    japanese: "雨(あめ)の中(なか)で始(はじ)まった工事(こうじ)でしたが、トラブルもなく（　　　）に進(すす)んでいます。",
+                    english: "The construction started in the rain, but it is progressing smoothly without any trouble.",
+                    options: ["順調", "順番", "順序", "次第"], ruby_options: ["順(じゅん)調(ちょう)", "順(じゅん)番(ばん)", "順(じゅん)序(じょ)", "次(し)第(だい)"], correct: "順調",
+                    distractors: { "順番": { nuanceExplanation: "❌ The context is that a project is progressing well without trouble, so 'junchou' is correct." } }
+                }
+            },
+            "順序": { nuanceExplanation: "❌ While you can say 'junjo yoku narabu', using 'junjo ni narabu' with the particle 'ni' is unnatural." },
+            "次第": { nuanceExplanation: "❌ 'Shidai ni' means 'gradually', which makes no sense with lining up." }
+        }
+    },
+    // --- 17. 余裕 vs 隙間 ---
+    {
+        id: "n3_noun_017", type: "grammar_adaptive", baseGrammar: "余裕 / 隙間", scenarioCategory: "travel_time", audioKey: "voice_n3_noun_017",
+        japanese: "飛行機(ひこうき)の出発(しゅっぱつ)までまだ3時間(じかん)もあるので、時間(じかん)にかなり（　　　）がある。",
+        english: "There are still 3 hours until the flight departs, so we have plenty of time.",
+        options: ["余裕", "隙間", "都合", "状態"], ruby_options: ["余(よ)裕(ゆう)", "隙(すき)間(ま)", "都(つ)合(ごう)", "状(じょう)態(たい)"], correct: "余裕",
+        distractors: {
+            "隙間": {
+                nuanceExplanation: "❌ 'Sukima' refers to 'a physical gap/space' (like a gap between walls). To express 'having plenty of room/allowance' in a mental or temporal sense, you strictly use the phrase 'yoyuu ga aru'. 'Jikan ni sukima ga aru' is incorrect.",
+                followUpQuestion: {
+                    id: "n3_noun_017_followup_sukima", type: "grammar_recovery",
+                    japanese: "冷(つめ)たい風(かぜ)が入(はい)ってくるので、窓(まど)の（　　　）をテープでしっかりと塞(ふさ)いだ。",
+                    english: "I sealed the gap in the window tightly with tape because cold wind was coming in.",
+                    options: ["隙間", "余裕", "都合", "状態"], ruby_options: ["隙(すき)間(ま)", "余(よ)裕(ゆう)", "都(つ)合(ごう)", "状(じょう)態(たい)"], correct: "隙間",
+                    distractors: { "余裕": { nuanceExplanation: "❌ Because this refers to a physical opening where wind enters, 'sukima' (gap) is the absolutely correct choice." } }
+                }
+            },
+            "都合": { nuanceExplanation: "❌ 'Tsugou' means convenience/schedule. The phrase 'jikan ni tsugou ga aru' does not naturally convey having plenty of time." },
+            "状態": { nuanceExplanation: "❌ Saying 'jikan ni joutai ga aru' makes zero grammatical sense." }
+        }
+    },
+    // --- 18. 睡眠 vs 休憩 ---
+    {
+        id: "n3_noun_018", type: "grammar_adaptive", baseGrammar: "睡眠 / 休憩", scenarioCategory: "health_rest", audioKey: "voice_n3_noun_018",
+        japanese: "最近(さいきん)忙(いそが)しくて、毎日(まいにち)ベッドで3時間(じかん)しか（　　　）をとっていないので体(からだ)がだるい。",
+        english: "I've been so busy lately that I only get 3 hours of sleep in bed a day, so I feel sluggish.",
+        options: ["睡眠", "休憩", "休養", "昼寝"], ruby_options: ["睡(すい)眠(みん)", "休(きゅう)憩(けい)", "休(きゅう)養(よう)", "昼(ひる)寝(ね)"], correct: "睡眠",
+        distractors: {
+            "休憩": {
+                nuanceExplanation: "❌ 'Kyuukei' means a short break during work or an activity. When talking about resting in bed for several hours at night to recover physically, 'suimin' (sleep) is the strictly correct word.",
+                followUpQuestion: {
+                    id: "n3_noun_018_followup_kyuukei", type: "grammar_recovery",
+                    japanese: "会議(かいぎ)が長引(ながび)いて疲(つか)れたので、コーヒーを飲(の)んで10分間(じゅっぷんかん)の（　　　）にしましょう。",
+                    english: "The meeting has dragged on and we're tired, so let's have coffee and take a 10-minute break.",
+                    options: ["休憩", "睡眠", "休養", "昼寝"], ruby_options: ["休(きゅう)憩(けい)", "睡(すい)眠(みん)", "休(きゅう)養(よう)", "昼(ひる)寝(ね)"], correct: "休憩",
+                    distractors: { "睡眠": { nuanceExplanation: "❌ A short pause during an activity is a 'kyuukei' (break), not 'suimin' (sleep)." } }
+                }
+            },
+            "休養": { nuanceExplanation: "❌ 'Kyuuyou' is a longer period of rest or recuperation from illness." },
+            "昼寝": { nuanceExplanation: "❌ 'Hirune' means a midday nap, which doesn't fit the context of overall daily sleep." }
+        }
+    },
+    // --- 19. 文句 vs 陰口 ---
+    {
+        id: "n3_noun_019", type: "grammar_adaptive", baseGrammar: "注文 / 会計", scenarioCategory: "restaurant", audioKey: "voice_n3_noun_019",
+        japanese: "美味(おい)しい料理(りょうり)を全部(ぜんぶ)食(た)べ終(お)わったので、レジに向(む)かって（　　　）を済(す)ませた。",
+        english: "Since we finished eating all the delicious food, we headed to the register and finished the payment.",
+        options: ["会計", "注文", "予約", "配達"], ruby_options: ["会(かい)計(けい)", "注(ちゅう)文(もん)", "予(よ)約(やく)", "配(はい)達(たつ)"], correct: "会計",
+        distractors: {
+            "注文": {
+                nuanceExplanation: "❌ You have 'already finished eating' (tabeowatta) and are 'heading to the register' (reji ni mukatte). At the register, you do 'kaikei' (payment/checkout), not 'chuumon' (order).",
+                followUpQuestion: {
+                    id: "n3_noun_019_followup_chuumon", type: "grammar_recovery",
+                    japanese: "レストランに入(はい)って席(せき)に座(すわ)り、メニューを見(み)ながら店員(てんいん)に（　　　）をした。",
+                    english: "We entered the restaurant, sat down, looked at the menu, and placed an order with the clerk.",
+                    options: ["注文", "会計", "予約", "配達"], ruby_options: ["注(ちゅう)文(もん)", "会(かい)計(けい)", "予(よ)約(やく)", "配(はい)達(たつ)"], correct: "注文",
+                    distractors: { "会計": { nuanceExplanation: "❌ Since you just sat down and are looking at the menu, you make a 'chuumon' (order), not a payment." } }
+                }
+            },
+            "予約": { nuanceExplanation: "❌ 'Yoyaku' is making a reservation before arriving." },
+            "配達": { nuanceExplanation: "❌ 'Haitatsu' is delivery." }
+        }
+    },
+    // --- 20. 応募 vs 募集 ---
+    {
+        id: "n3_noun_020", type: "grammar_adaptive", baseGrammar: "応募 / 募集", scenarioCategory: "job_hunting", audioKey: "voice_n3_noun_020",
+        japanese: "カフェの入(い)り口(ぐち)のポスターを見(み)て、アルバイトの店員(てんいん)に（　　　）することに決(き)めた。",
+        english: "After seeing the poster at the entrance of the cafe, I decided to apply for the part-time clerk position.",
+        options: ["応募", "募集", "応援", "応答"], ruby_options: ["応(おう)募(ぼ)", "募(ぼ)集(しゅう)", "応(おう)援(えん)", "応(おう)答(とう)"], correct: "応募",
+        distractors: {
+            "募集": {
+                nuanceExplanation: "❌ [応募] (oubo) is what YOU do to apply for a job or contest. [募集] (boshuu) is what the COMPANY does to seek or recruit people. Since 'I decided to...' is the action, you must use oubo.",
+                followUpQuestion: {
+                    id: "n3_noun_020_followup_boshuu", type: "grammar_recovery",
+                    japanese: "うちの会社(かいしゃ)では、新(あたら)しくオープンする店舗(てんぽ)のためのスタッフを（　　　）している。",
+                    english: "Our company is recruiting staff for the newly opening store.",
+                    options: ["募集", "応募", "応援", "応答"], ruby_options: ["募(ぼ)集(しゅう)", "応(おう)募(ぼ)", "応(おう)援(えん)", "応(おう)答(とう)"], correct: "募集",
+                    distractors: { "応募": { nuanceExplanation: "❌ Since the company is taking the action of 'looking for people', you must use 'boshuu' (recruiting), not 'oubo' (applying)." } }
+                }
+            },
+            "応援": { nuanceExplanation: "❌ 'Ouen' means cheering or supporting someone (like a sports team)." },
+            "応答": { nuanceExplanation: "❌ 'Outou' means replying or responding to a call or signal." }
+        }
+    },
+    // --- 21. 共通点 vs 共通 ---
+    {
+        id: "n3_noun_021", type: "grammar_adaptive", baseGrammar: "共通点 / 共通", scenarioCategory: "friends_similarity", audioKey: "voice_n3_noun_021",
+        japanese: "私(わたし)と彼(かれ)の唯一(ゆいいつ)の（　　　）は、偶然(ぐうぜん)にも出身(しゅっしん)の高校(こうこう)が同(おな)じだということだ。",
+        english: "The only commonality between him and me is that, coincidentally, we are from the same high school.",
+        options: ["共通点", "共通", "共有点", "同じ点"], ruby_options: ["共(きょう)通(つう)点(てん)", "共(きょう)通(つう)", "共(きょう)有(ゆう)点(てん)", "同(おな)じ点(てん)"], correct: "共通点",
+        distractors: {
+            "共通": {
+                nuanceExplanation: "❌ Using 'kyoutsuu' as a standalone noun like 'yuuitsu no kyoutsuu wa...' sounds unnatural. When discussing a 'specific point or aspect shared', the exact noun 'kyoutsuu-ten' must be used.",
+                followUpQuestion: {
+                    id: "n3_noun_021_followup_kyoutsuu", type: "grammar_recovery",
+                    japanese: "英語(えいご)は世界中(せかいじゅう)で話(はな)されている、最(もっと)も（　　　）の言語(げんご)と言(い)えるだろう。",
+                    english: "English can be said to be the most common language spoken all over the world.",
+                    options: ["共通", "共通点", "共有点", "同じ点"], ruby_options: ["共(きょう)通(つう)", "共(きょう)通(つう)点(てん)", "共(きょう)有(ゆう)点(てん)", "同(おな)じ点(てん)"], correct: "共通",
+                    distractors: { "共通点": { nuanceExplanation: "❌ Because it describes something 'shared in common' as a descriptor (kyoutsuu no), 'kyoutsuu-ten' (points of similarity) is incorrect." } }
+                }
+            },
+            "共有点": { nuanceExplanation: "❌ 'Kyouyuuten' exists in Japanese geometry, but it implies 'shared ownership' or math coordinates. It is not used for human similarities." },
+            "同じ点": { nuanceExplanation: "❌ While the meaning conveys smoothly, 'kyoutsuu-ten' acts as the standardized professional collocation required here." }
+        }
+    },
+    // --- 22. 標識 vs 看板 ---
+    {
+        id: "n3_noun_022", type: "grammar_adaptive", baseGrammar: "標識 / 看板", scenarioCategory: "driving_traffic", audioKey: "voice_n3_noun_022",
+        japanese: "交差点(こうさてん)にある一時停止(いちじていし)の（　　　）を見落(みお)としてそのまま進(すす)み、警察(けいさつ)に止(と)められた。",
+        english: "I missed the stop sign at the intersection, kept going, and was stopped by the police.",
+        options: ["標識", "看板", "案内", "目印"], ruby_options: ["標(ひょう)識(しき)", "看(かん)板(ばん)", "案(あん)内(ない)", "目(め)印(じるし)"], correct: "標識",
+        distractors: {
+            "看板": {
+                nuanceExplanation: "❌ 'Kanban' refers to a store's commercial signboard used for advertising. Official plates displaying traffic rules established by the police are called 'hyoushiki'.",
+                followUpQuestion: {
+                    id: "n3_noun_022_followup_kanban", type: "grammar_recovery",
+                    japanese: "あのレストランは、入(い)り口(ぐち)にある大(おお)きな豚(ぶた)の（　　　）が目印(めじるし)です。",
+                    english: "That restaurant is marked by a big pig sign at the entrance.",
+                    options: ["看板", "標識", "案内", "目印"], ruby_options: ["看(かん)板(ばん)", "標(ひょう)識(しき)", "案(あん)内(ない)", "目(め)印(じるし)"], correct: "看板",
+                    distractors: { "標識": { nuanceExplanation: "❌ This is a commercial display for a restaurant, so 'kanban' is the only correct answer." } }
+                }
+            },
+            "案内": { nuanceExplanation: "❌ While 'annai-ban' (guideboard) exists, a 'stop sign' dictating traffic law is strictly a 'hyoushiki'." },
+            "目印": { nuanceExplanation: "❌ A 'mejirushi' (landmark/marker) is something you personally pick to find your way. It does not apply to a legally mandated sign that police enforce." }
+        }
+    },
+    // --- 23. 欠点 vs 不足 ---
+    {
+        id: "n3_noun_023", type: "grammar_adaptive", baseGrammar: "欠点 / 不足", scenarioCategory: "personality_friends", audioKey: "voice_n3_noun_023",
+        japanese: "彼(かれ)には、自分(じぶん)に都合(つごう)が悪(わる)くなるとすぐに嘘(うそ)をつくという致命的(ちめいてき)な（　　　）がある。",
+        english: "He has a fatal flaw: he quickly tells lies when things become inconvenient for him.",
+        options: ["欠点", "不足", "邪魔", "損害"], ruby_options: ["欠(けっ)点(てん)", "不(ふ)足(そく)", "邪(じゃ)魔(ま)", "損(そん)害(がい)"], correct: "欠点",
+        distractors: {
+            "不足": {
+                nuanceExplanation: "❌ Asserting that someone has a 'fusoku (shortage) of telling lies' is grammatically incorrect. To directly describe a bad trait, flaw, or weak point in one's personality, the noun 'ketten' is utilized.",
+                followUpQuestion: {
+                    id: "n3_noun_023_followup_fusoku", type: "grammar_recovery",
+                    japanese: "この地域(ちいき)の病院(びょういん)はどこも深刻(しんこく)な医者(いしゃ)（　　　）に悩(なや)まされている。",
+                    english: "All hospitals in this region are suffering from a serious shortage of doctors.",
+                    options: ["不足", "欠点", "邪魔", "損害"], ruby_options: ["不(ふ)足(そく)", "欠(けっ)点(てん)", "邪(じゃ)魔(ま)", "損(そん)害(がい)"], correct: "不足",
+                    distractors: { "欠点": { nuanceExplanation: "❌ The problem is not that the doctors have 'flaws' (ketten); it's that there is a severe shortage of them, correctly becoming 'isha-busoku'." } }
+                }
+            },
+            "邪魔": { nuanceExplanation: "❌ You don't 'have an interference/obstacle (jama)' to describe a character flaw." },
+            "損害": { nuanceExplanation: "❌ This applies only to business or financial damages, not personal flaws." }
+        }
+    },
+    // --- 24. 行方 vs 住所 ---
+    {
+        id: "n3_noun_024", type: "grammar_adaptive", baseGrammar: "行方 / 住所", scenarioCategory: "news_incident", audioKey: "voice_n3_noun_024",
+        japanese: "森(もり)の中(なか)で迷子(まいご)になった3歳(さい)の子供(こども)の（　　　）が、昨日(きのう)の夜(よる)からずっとわからないままだ。",
+        english: "The whereabouts of the 3-year-old child who got lost in the forest have remained completely unknown since last night.",
+        options: ["行方", "住所", "予定", "状態"], ruby_options: ["行(ゆく)方(え)", "住(じゅう)所(しょ)", "予(よ)定(てい)", "状(じょう)態(たい)"], correct: "行方",
+        distractors: {
+            "住所": {
+                nuanceExplanation: "❌ 'Juusho' indicates a registered home address. Since they are searching for the physical whereabouts/direction of a child lost in a forest, 'juusho' is logically impossible. You must use 'yukue' (whereabouts).",
+                followUpQuestion: {
+                    id: "n3_noun_024_followup_juusho", type: "grammar_recovery",
+                    japanese: "荷物(にもつ)を送(おく)りたいので、引(ひ)っ越(こ)したあなたの新(あたら)しい（　　　）をLINEで教(おし)えてください。",
+                    english: "I want to send you a package, so please tell me your new address that you moved to on LINE.",
+                    options: ["住所", "行方", "予定", "状態"], ruby_options: ["住(じゅう)所(しょ)", "行(ゆく)方(え)", "予(よ)定(てい)", "状(じょう)態(たい)"], correct: "住所",
+                    distractors: { "行方": { nuanceExplanation: "❌ They need location info to ship a package to a house, so 'juusho' is the correct answer." } }
+                }
+            },
+            "予定": { nuanceExplanation: "❌ 'Yotei' (schedule). Searching for a missing person's schedule makes no sense." },
+            "状態": { nuanceExplanation: "❌ 'Joutai' means state/condition. What remains unknown is strictly 'where they went'." }
+        }
+    },
+    // --- 25. 基準 vs 規則 ---
+    {
+        id: "n3_noun_025", type: "grammar_adaptive", baseGrammar: "基準 / 規則", scenarioCategory: "competition_rules", audioKey: "voice_n3_noun_025",
+        japanese: "このコンテストで優勝者(ゆうしょうしゃ)を決(き)めるための、審査(しんさ)の（　　　）を詳(くわ)しく教(おし)えてください。",
+        english: "Please tell me in detail the judging criteria for determining the winner of this contest.",
+        options: ["基準", "規則", "約束", "制限"], ruby_options: ["基(き)準(じゅん)", "規(き)則(そく)", "約(やく)束(そく)", "制(せい)限(げん)"], correct: "基準",
+        distractors: {
+            "規則": {
+                nuanceExplanation: "❌ 'Kisoku' refers to 'rules that everyone must strictly obey'. When judging a competition to determine scores or a winner by comparing quality to a standard line, 'kijun' (criteria/standard) is the absolute collocation required.",
+                followUpQuestion: {
+                    id: "n3_noun_025_followup_kisoku", type: "grammar_recovery",
+                    japanese: "この会社(かいしゃ)の（　　　）では、副業(ふくぎょう)をすることは禁止(きんし)されています。",
+                    english: "According to the rules of this company, having a side job is prohibited.",
+                    options: ["規則", "基準", "約束", "制限"], ruby_options: ["規(き)則(そく)", "基(き)準(じゅん)", "約(やく)束(そく)", "制(せい)限(げん)"], correct: "規則",
+                    distractors: { "基準": { nuanceExplanation: "❌ This is not a standard for comparison but a strict rule you must obey, making 'kisoku' correct." } }
+                }
+            },
+            "約束": { nuanceExplanation: "❌ It is absurd to decide a contest winner based on a 'promise'." },
+            "制限": { nuanceExplanation: "❌ 'Seigen' (restriction/limit) does not establish a scoring baseline for a contest." }
+        }
+    }
+,
+
+    {
+        "id": "n3_noun_026",
+        "type": "grammar_adaptive",
+        "baseGrammar": "期限 / 期間",
+        "scenarioCategory": "submission_rules",
+        "audioKey": "voice_n3_noun_026",
+        "japanese": "レポートの提出（　　　）は、明日の午後5時までとなっています。遅れないようにしてください。",
+        "english": "The deadline for submitting the report is until 5 PM tomorrow. Please do not be late.",
+        "options": [
+            "期限",
+            "期間",
+            "日時",
+            "時間"
+        ],
+        "correct": "期限",
+        "distractors": {
+            "期間": {
+                "nuanceExplanation": "❌ 'Kikan' refers to 'the length of time' (duration). When specifying an exact cut-off point or deadline by which something must be submitted, you must use 'kigen'.",
+                "followUpQuestion": {
+                    "id": "n3_noun_026_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "夏休みの（　　　）は、8月1日から31日までの約1ヶ月間です。",
+                    "english": "The duration of the summer vacation is about one month, from August 1st to the 31st.",
+                    "options": [
+                        "期間",
+                        "期限",
+                        "日時",
+                        "時間"
+                    ],
+                    "correct": "期間",
+                    "distractors": {
+                        "期限": {
+                            "nuanceExplanation": "❌ Here we are talking about a continuous length of time ('from A to B'), so 'kikan' (duration) is the correct choice, not a single deadline."
+                        }
+                    }
+                }
+            },
+            "日時": {
+                "nuanceExplanation": "❌ 'Nichiji' simply means 'date and time'. It doesn't carry the strict nuance of a 'deadline' (must do by X) that fits the verb 'tonatte imasu'."
+            },
+            "時間": {
+                "nuanceExplanation": "❌ 'Jikan' just means 'time'. Deadline is strictly 'kigen'."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_027",
+        "type": "grammar_adaptive",
+        "baseGrammar": "経費 / 費用",
+        "scenarioCategory": "business_money",
+        "audioKey": "voice_n3_noun_027",
+        "japanese": "出張の際にかかった新幹線やホテルの代金は、あとで会社の（　　　）で落とすことができます。",
+        "english": "The cost of the Shinkansen and hotel incurred during the business trip can be claimed as company expenses later.",
+        "options": [
+            "経費",
+            "費用",
+            "料金",
+            "金額"
+        ],
+        "correct": "経費",
+        "distractors": {
+            "費用": {
+                "nuanceExplanation": "❌ While 'hiyou' means general expenses/costs, the idiom '___ de otosu' (to claim/write off as an expense) is strongly collocated with 'keihi' (company/business expenses).",
+                "followUpQuestion": {
+                    "id": "n3_noun_027_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "新しいシステムを導入するには、かなりの（　　　）がかかるので社長の許可が必要です。",
+                    "english": "Introducing calculating the new system will incur considerable costs, so the president's permission is required.",
+                    "options": [
+                        "費用",
+                        "経費",
+                        "料金",
+                        "金額"
+                    ],
+                    "correct": "費用",
+                    "distractors": {
+                        "経費": {
+                            "nuanceExplanation": "❌ When talking generally about exactly how much money a project 'requires' or 'costs' (kakaru), 'hiyou' is the natural, broad term for 'cost/expense'."
+                        }
+                    }
+                }
+            },
+            "料金": {
+                "nuanceExplanation": "❌ 'Ryoukin' is for a specific service fee, like an electric bill, not internal business expenses."
+            },
+            "金額": {
+                "nuanceExplanation": "❌ 'Kingaku' means 'amount of money' mathematically."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_028",
+        "type": "grammar_adaptive",
+        "baseGrammar": "募集 / 応募",
+        "scenarioCategory": "job_hunting",
+        "audioKey": "voice_n3_noun_028",
+        "japanese": "このレストランでは、週末に働けるアルバイトスタッフを（　　　）しています。",
+        "english": "This restaurant is recruiting part-time staff who can work on weekends.",
+        "options": [
+            "募集",
+            "応募",
+            "採用",
+            "就職"
+        ],
+        "correct": "募集",
+        "distractors": {
+            "応募": {
+                "nuanceExplanation": "❌ 'Oubo' means 'to apply' (done by the job seeker). The subject here is the restaurant ('Kono resutoran de wa'), meaning they are doing the 'recruiting/hiring'. Therefore, 'boshuu' is absolute.",
+                "followUpQuestion": {
+                    "id": "n3_noun_028_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "雑誌に載っていたカメラマンの求人を見て、すぐに電話で（　　　）をした。",
+                    "english": "I saw the job opening for a photographer in a magazine and immediately applied by phone.",
+                    "options": [
+                        "応募",
+                        "募集",
+                        "採用",
+                        "就職"
+                    ],
+                    "correct": "応募",
+                    "distractors": {
+                        "募集": {
+                            "nuanceExplanation": "❌ The subject is YOU (I), putting yourself forward for the job. Therefore, you are 'applying' (oubo), not 'recruiting' (boshuu)."
+                        }
+                    }
+                }
+            },
+            "採用": {
+                "nuanceExplanation": "❌ 'Saiyou' means to officially 'hire' or 'accept'. You don't 'saiyou' general strangers who might want to work; you recruit (boshuu) them first."
+            },
+            "就職": {
+                "nuanceExplanation": "❌ 'Shuushoku' means to 'get a full-time job' for yourself."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_029",
+        "type": "grammar_adaptive",
+        "baseGrammar": "修理 / 故障",
+        "scenarioCategory": "electronics_machine",
+        "audioKey": "voice_n3_noun_029",
+        "japanese": "買ってからまだ1年も経っていないのに、冷蔵庫が（　　　）して動かなくなった。",
+        "english": "Even though it hasn't even been a year since I bought it, the refrigerator broke down and stopped working.",
+        "options": [
+            "故障",
+            "修理",
+            "失敗",
+            "事故"
+        ],
+        "correct": "故障",
+        "distractors": {
+            "修理": {
+                "nuanceExplanation": "❌ Because the result is 'stopped working', the cause must be 'koshou' (breakdown/failure). 'Shuuri' means repairing or fixing it, which would make it work again.",
+                "followUpQuestion": {
+                    "id": "n3_noun_029_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "パソコンの画面が割れてしまったので、メーカーに送って（　　　）してもらった。",
+                    "english": "Because the computer screen cracked, I sent it to the manufacturer and had them repair it.",
+                    "options": [
+                        "修理",
+                        "故障",
+                        "失敗",
+                        "事故"
+                    ],
+                    "correct": "修理",
+                    "distractors": {
+                        "故障": {
+                            "nuanceExplanation": "❌ You don't ask the manufacturer to 'break down' the computer ('koshou shite morau'). You send it for a 'shuuri' (repair)."
+                        }
+                    }
+                }
+            },
+            "失敗": {
+                "nuanceExplanation": "❌ 'Shippai' means a human mistake or failing at a task, not an appliance breaking."
+            },
+            "事故": {
+                "nuanceExplanation": "❌ 'Jiko' means an accident (like a car crash). Machines 'break down' (koshou)."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_030",
+        "type": "grammar_adaptive",
+        "baseGrammar": "普段 / 普通",
+        "scenarioCategory": "daily_habits",
+        "audioKey": "voice_n3_noun_030",
+        "japanese": "休みの日はスーツではなく、動きやすい（　　　）着でリラックスして過ごします。",
+        "english": "On my days off, I relax in casual everyday clothes (that are easy to move in), rather than a suit.",
+        "options": [
+            "普段",
+            "普通",
+            "日常",
+            "毎日"
+        ],
+        "correct": "普段",
+        "distractors": {
+            "普通": {
+                "nuanceExplanation": "❌ 'Futsuu-gi' sounds like 'mediocre clothes'. 'Fudan-gi' is a strong, set collocation referring to 'casual, everyday clothing' you usually wear as opposed to formal wear.",
+                "followUpQuestion": {
+                    "id": "n3_noun_030_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "このレストランの料理は、特別に美味しくもなく、かといってまずくもなく、（　　　）の味だね。",
+                    "english": "The food at this restaurant isn't exceptionally delicious, nor is it bad; it just has an average taste.",
+                    "options": [
+                        "普通",
+                        "普段",
+                        "日常",
+                        "毎日"
+                    ],
+                    "correct": "普通",
+                    "distractors": {
+                        "普段": {
+                            "nuanceExplanation": "❌ 'Fudan' means 'usually/habitually'. Here, you are describing the quality/level as 'average/normal', so 'futsuu' (ordinary) is required."
+                        }
+                    }
+                }
+            },
+            "日常": {
+                "nuanceExplanation": "❌ 'Nichijou' means 'daily life'. We don't say 'nichijou-gi'."
+            },
+            "毎日": {
+                "nuanceExplanation": "❌ 'Mainichi' means 'every day'. It's an adverb/noun, but the compound for daily clothes is strictly 'fudan-gi'."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_031",
+        "type": "grammar_adaptive",
+        "baseGrammar": "収入 / 給料",
+        "scenarioCategory": "finance_salary",
+        "audioKey": "voice_n3_noun_031",
+        "japanese": "副業を始めたおかげで、毎月会社からもらうお金とは別に、個人の（　　　）が増えた。",
+        "english": "Thanks to starting a side job, my personal income has increased, separate from the money I receive every month from the company.",
+        "options": [
+            "収入",
+            "給料",
+            "利益",
+            "時給"
+        ],
+        "correct": "収入",
+        "distractors": {
+            "給料": {
+                "nuanceExplanation": "❌ 'Kyuuryou' strictly refers to the fixed salary/wage paid by an employer. When talking about total money coming in, including side jobs or investments, you must use the broader term 'shuunyuu' (income).",
+                "followUpQuestion": {
+                    "id": "n3_noun_031_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "私の今の（　　　）は手取りで月に20万円なので、家賃を払うとあまり貯金ができない。",
+                    "english": "My current salary is 200,000 yen a month after taxes, so after paying rent, I can't save much.",
+                    "options": [
+                        "給料",
+                        "収入",
+                        "利益",
+                        "時給"
+                    ],
+                    "correct": "給料",
+                    "distractors": {
+                        "収入": {
+                            "nuanceExplanation": "❌ While 'shuunyuu' works loosely, 'kyuuryou' is perfectly collocated with fixed monthly wages (tedori) paid by employers."
+                        }
+                    }
+                }
+            },
+            "利益": {
+                "nuanceExplanation": "❌ 'Rieki' means 'profit' (revenue minus expenses), usually for corporate/business context, not personal salary."
+            },
+            "時給": {
+                "nuanceExplanation": "❌ 'Jikyuu' is 'hourly wage', not general income."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_032",
+        "type": "grammar_adaptive",
+        "baseGrammar": "お礼 / 感謝",
+        "scenarioCategory": "social_manners",
+        "audioKey": "voice_n3_noun_032",
+        "japanese": "手伝ってくれた友人へ、言葉だけでなく、何か（　　　）の品を渡したいと思っている。",
+        "english": "I want to give my friend who helped me not just words, but some sort of gift of gratitude.",
+        "options": [
+            "お礼",
+            "感謝",
+            "お祝い",
+            "お詫び"
+        ],
+        "correct": "お礼",
+        "distractors": {
+            "感謝": {
+                "nuanceExplanation": "❌ 'Kansha' refers to the abstract feeling of gratitude. When giving a physical gift to show appreciation, the absolute collocation is 'Orei no shina'. You cannot hand someone 'kansha no shina'.",
+                "followUpQuestion": {
+                    "id": "n3_noun_032_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "プロジェクトが成功したのは、皆さんのおかげです。（　　　）の気持ちでいっぱいです。",
+                    "english": "The fast success of the project is thanks to everyone. I am full of feelings of gratitude.",
+                    "options": [
+                        "感謝",
+                        "お礼",
+                        "お祝い",
+                        "お詫び"
+                    ],
+                    "correct": "感謝",
+                    "distractors": {
+                        "お礼": {
+                            "nuanceExplanation": "❌ When expressing internal 'feelings' (kimochi) of deep appreciation, 'kansha no kimochi' is the standard, natural phrasing."
+                        }
+                    }
+                }
+            },
+            "お祝い": {
+                "nuanceExplanation": "❌ 'Oiwai' is a 'celebration' gift (like for a birthday), not for thanking someone for help."
+            },
+            "お詫び": {
+                "nuanceExplanation": "❌ 'Owabi' is an 'apology'. They helped you, so you don't apologize."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_033",
+        "type": "grammar_adaptive",
+        "baseGrammar": "輸入 / 輸出",
+        "scenarioCategory": "global_trade",
+        "audioKey": "voice_n3_noun_033",
+        "japanese": "日本は資源が少ないため、石油や天然ガスなどのエネルギーの多くを海外からの（　　　）に頼っている。",
+        "english": "Because Japan has few natural resources, it relies on imports from overseas for much of its energy, such as oil and natural gas.",
+        "options": [
+            "輸入",
+            "輸出",
+            "移動",
+            "運送"
+        ],
+        "correct": "輸入",
+        "distractors": {
+            "輸出": {
+                "nuanceExplanation": "❌ The particle is '海外から' (from overseas), meaning goods are entering the country. Therefore, it must be 'yunyuu' (import). 'Yushutsu' (export) means sending things out.",
+                "followUpQuestion": {
+                    "id": "n3_noun_033_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "この工場で作られた最新型の自動車は、世界中の国々へ（　　　）されている。",
+                    "english": "The latest model cars made in this factory are being exported to countries all over the world.",
+                    "options": [
+                        "輸出",
+                        "輸入",
+                        "移動",
+                        "運送"
+                    ],
+                    "correct": "輸出",
+                    "distractors": {
+                        "輸入": {
+                            "nuanceExplanation": "❌ The particle is '国々へ' (to countries), indicating goods are going OUT to the world. Therefore, it is 'yushutsu' (export)."
+                        }
+                    }
+                }
+            },
+            "移動": {
+                "nuanceExplanation": "❌ 'Idou' is just moving from one place to another. For national trade, 'import/export' must be used."
+            },
+            "運送": {
+                "nuanceExplanation": "❌ 'Unsou' means transportation or shipping. It doesn't capture the economic dependency referred to in the sentence."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_034",
+        "type": "grammar_adaptive",
+        "baseGrammar": "周り / 辺り",
+        "scenarioCategory": "location_surroundings",
+        "audioKey": "voice_n3_noun_034",
+        "japanese": "会議室のテーブルの（　　　）に椅子を並べておいてください。",
+        "english": "Please line up the chairs around the conference room table.",
+        "options": [
+            "周り",
+            "辺り",
+            "そば",
+            "横"
+        ],
+        "correct": "周り",
+        "distractors": {
+            "辺り": {
+                "nuanceExplanation": "❌ 'Atari' means 'the general vicinity/area' (e.g., somewhere in this neighborhood). When referring to placing things 'encircling the perimeter' of an object (like a table), 'mawari' (around/circumference) is the absolute correct word.",
+                "followUpQuestion": {
+                    "id": "n3_noun_034_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "道に迷ってしまった。この（　　　）に、コンビニか交番はないかな。",
+                    "english": "I am lost. Is there a convenience store or a police box somewhere in this vicinity?",
+                    "options": [
+                        "辺り",
+                        "周り",
+                        "そば",
+                        "横"
+                    ],
+                    "correct": "辺り",
+                    "distractors": {
+                        "周り": {
+                            "nuanceExplanation": "❌ 'Mawari' would imply you are looking literally 'encircling' you. You are looking for something in the 'general area' near where you stand, making 'atari' perfect."
+                        }
+                    }
+                }
+            },
+            "そば": {
+                "nuanceExplanation": "❌ 'Soba' means 'next to / right beside'. The chairs go 'around' the table, not just next to one side."
+            },
+            "横": {
+                "nuanceExplanation": "❌ 'Yoko' means 'side'. Setting chairs on only one side is not proper for a conference."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_035",
+        "type": "grammar_adaptive",
+        "baseGrammar": "郊外 / 田舎",
+        "scenarioCategory": "housing_lifestyle",
+        "audioKey": "voice_n3_noun_035",
+        "japanese": "家賃が高い都心を離れて、通勤には少し時間がかかる東京の（　　　）に家を買った。",
+        "english": "Leaving the expensive city center, I bought a house in the suburbs of Tokyo, where commuting takes a bit of time.",
+        "options": [
+            "郊外",
+            "田舎",
+            "地方",
+            "外側"
+        ],
+        "correct": "郊外",
+        "distractors": {
+            "田舎": {
+                "nuanceExplanation": "❌ 'Inaka' refers to the deep 'countryside' or rural hometowns with lots of nature. If you are still close enough to commute to Tokyo, it is not 'inaka', but 'kougai' (the suburbs/outskirts).",
+                "followUpQuestion": {
+                    "id": "n3_noun_035_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "夏休みは、祖父母が住んでいる空気がきれいな（　　　）に帰って、川で遊ぶつもりだ。",
+                    "english": "For summer vacation, I plan to return to the countryside where my grandparents live, where the air is clean, and play in the river.",
+                    "options": [
+                        "田舎",
+                        "郊外",
+                        "地方",
+                        "外側"
+                    ],
+                    "correct": "田舎",
+                    "distractors": {
+                        "郊外": {
+                            "nuanceExplanation": "❌ Rivers, clean air, and returning to grandparents' hometowns strongly suggest deep rural 'countryside' (inaka), not just a residential suburb."
+                        }
+                    }
+                }
+            },
+            "地方": {
+                "nuanceExplanation": "❌ 'Chihou' means 'region/province' away from the capital, but usually refers to a broad geographic area."
+            },
+            "外側": {
+                "nuanceExplanation": "❌ 'Sotogawa' just means 'the physical outside' (like the outside of a box)."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_036",
+        "type": "grammar_adaptive",
+        "baseGrammar": "表面 / 正面",
+        "scenarioCategory": "objects_surfaces",
+        "audioKey": "voice_n3_noun_036",
+        "japanese": "このスマートフォンは、落としても画面の（　　　）が傷つきにくい特別なガラスを使っています。",
+        "english": "This smartphone uses a special glass so the surface of the screen won't scratch easily even if dropped.",
+        "options": [
+            "表面",
+            "正面",
+            "全体",
+            "上着"
+        ],
+        "correct": "表面",
+        "distractors": {
+            "正面": {
+                "nuanceExplanation": "❌ 'Shoumen' means 'the front face/façade' (like the main entrance of a building). When talking about scratching the outer layer of a material (glass/screen), 'hyoumen' (surface) is required.",
+                "followUpQuestion": {
+                    "id": "n3_noun_036_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "駅を出て、まっすぐ歩くと、建物の（　　　）に大きな時計があるデパートが見えます。",
+                    "english": "Exit the station and walk straight, and you will see a department store with a large clock on the front of the building.",
+                    "options": [
+                        "正面",
+                        "表面",
+                        "全体",
+                        "上着"
+                    ],
+                    "correct": "正面",
+                    "distractors": {
+                        "表面": {
+                            "nuanceExplanation": "❌ You are looking at the main architectural facade of a building facing you, making 'shoumen' (front face) correct."
+                        }
+                    }
+                }
+            },
+            "全体": {
+                "nuanceExplanation": "❌ 'Zentai' means 'the whole', but screens get scratched on the 'surface'."
+            },
+            "上着": {
+                "nuanceExplanation": "❌ 'Uwagi' means 'jacket/outerwear'."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_037",
+        "type": "grammar_adaptive",
+        "baseGrammar": "効率 / 効果",
+        "scenarioCategory": "business_productivity",
+        "audioKey": "voice_n3_noun_037",
+        "japanese": "新しいパソコンを使ってから、仕事の（　　　）が上がり、早く帰れるようになった。",
+        "english": "Since using the new computer, my work efficiency has increased, and I can go home early.",
+        "options": [
+            "効率",
+            "効果",
+            "順番",
+            "都合"
+        ],
+        "correct": "効率",
+        "distractors": {
+            "効果": {
+                "nuanceExplanation": "❌ 'Kouka' means 'effect/effectiveness' (producing a result, like medicine). When talking about speeding up the process of doing work, the absolute collocation is 'kouritsu ga agaru' (efficiency improves).",
+                "followUpQuestion": {
+                    "id": "n3_noun_037_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "昨夜飲んだ風邪薬の（　　　）が出て、今日は熱が下がってすっかり元気になった。",
+                    "english": "The effect of the cold medicine I took last night kicked in, so today my fever has gone down and I'm totally fine.",
+                    "options": [
+                        "効果",
+                        "効率",
+                        "順番",
+                        "都合"
+                    ],
+                    "correct": "効果",
+                    "distractors": {
+                        "効率": {
+                            "nuanceExplanation": "❌ Medicine does not have 'efficiency', it has an 'effect/result', making 'kouka' correct."
+                        }
+                    }
+                }
+            },
+            "順番": {
+                "nuanceExplanation": "❌ 'Junban' means 'order/turn'."
+            },
+            "都合": {
+                "nuanceExplanation": "❌ 'Tsugou' means 'convenience/circumstances', not speed of work."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_038",
+        "type": "grammar_adaptive",
+        "baseGrammar": "賛成 / 反対",
+        "scenarioCategory": "debate_opinion",
+        "audioKey": "voice_n3_noun_038",
+        "japanese": "その計画には莫大なお金がかかるし成功・失敗のリスクも高いので、私は（　　　）です。",
+        "english": "Since the plan takes a massive amount of money and has a high risk of failure, I am against it.",
+        "options": [
+            "反対",
+            "賛成",
+            "同意",
+            "応援"
+        ],
+        "correct": "反対",
+        "distractors": {
+            "賛成": {
+                "nuanceExplanation": "❌ The sentence clearly states negative reasons ('costs massive money', 'high risk'). Therefore, logically, your stance must be 'hantai' (opposition/against), not 'sansei' (agreement/for).",
+                "followUpQuestion": {
+                    "id": "n3_noun_038_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "環境を守るための新しいルールを作るという彼の素晴らしい提案に、私たちは全員（　　　）した。",
+                    "english": "We all agreed with his wonderful proposal to make new rules to protect the environment.",
+                    "options": [
+                        "賛成",
+                        "反対",
+                        "同意",
+                        "応援"
+                    ],
+                    "correct": "賛成",
+                    "distractors": {
+                        "反対": {
+                            "nuanceExplanation": "❌ The proposal is described as 'subarashii' (wonderful/excellent), meaning everyone favored it, so the action is 'sansei' (agreed)."
+                        }
+                    }
+                }
+            },
+            "同意": {
+                "nuanceExplanation": "❌ 'Doui' means 'consent/agree', which logically clashes with the negative reasons provided."
+            },
+            "応援": {
+                "nuanceExplanation": "❌ 'Ouen' means 'cheering/supporting'. Again, it mismatches the negative reasoning."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_039",
+        "type": "grammar_adaptive",
+        "baseGrammar": "制限 / 限界",
+        "scenarioCategory": "rules_limits",
+        "audioKey": "voice_n3_noun_039",
+        "japanese": "この遊園地のジェットコースターには、安全のための身長（　　　）があります。",
+        "english": "There is a height restriction for safety on this amusement park roller coaster.",
+        "options": [
+            "制限",
+            "限界",
+            "我慢",
+            "禁止"
+        ],
+        "correct": "制限",
+        "distractors": {
+            "限界": {
+                "nuanceExplanation": "❌ 'Genkai' means 'absolute physical breaking point/limit' (e.g., pushing your body beyond its limit). For an artificial rule or condition imposed by a system (like height or speed limits), 'seigen' (restriction/limit) is correct.",
+                "followUpQuestion": {
+                    "id": "n3_noun_039_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "これ以上徹夜で仕事を続けるのは、もう体力の（　　　）だ。倒れてしまう。",
+                    "english": "Continuing to work all night any longer is at the absolute limit of my physical strength. I will collapse.",
+                    "options": [
+                        "限界",
+                        "制限",
+                        "我慢",
+                        "禁止"
+                    ],
+                    "correct": "限界",
+                    "distractors": {
+                        "制限": {
+                            "nuanceExplanation": "❌ Physical endurance has a breaking point, not an artificial rule. Therefore, 'genkai' is absolute."
+                        }
+                    }
+                }
+            },
+            "我慢": {
+                "nuanceExplanation": "❌ 'Gaman' means 'patience/endurance'."
+            },
+            "禁止": {
+                "nuanceExplanation": "❌ 'Kinshi' means 'prohibition'. Height 'prohibition' doesn't collocate; the phrase is height 'restriction' (shinchou-seigen)."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_040",
+        "type": "grammar_adaptive",
+        "baseGrammar": "表情 / 感情",
+        "scenarioCategory": "human_feelings",
+        "audioKey": "voice_n3_noun_040",
+        "japanese": "彼女はとても素直な人で、嬉しいときも悲しいときも、すぐに顔の（　　　）に出る。",
+        "english": "She is a very honest person; whether she is happy or sad, it immediately shows on her facial expression.",
+        "options": [
+            "表情",
+            "感情",
+            "性格",
+            "気分"
+        ],
+        "correct": "表情",
+        "distractors": {
+            "感情": {
+                "nuanceExplanation": "❌ 'Kanjou' refers to the invisible 'emotion' inside the heart. When specifying the visible look appearing on a 'face' (kao no...), you must use 'hyoujou' (facial expression).",
+                "followUpQuestion": {
+                    "id": "n3_noun_040_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "プロの俳優は、悲しみや怒りなどの複雑な（　　　）をコントロールするのが上手だ。",
+                    "english": "Professional actors are good at controlling complex emotions such as sadness and anger.",
+                    "options": [
+                        "感情",
+                        "表情",
+                        "性格",
+                        "気分"
+                    ],
+                    "correct": "感情",
+                    "distractors": {
+                        "表情": {
+                            "nuanceExplanation": "❌ Here it discusses the internal psychological states to control (sadness, anger), so the abstract concept of 'kanjou' (emotions) is more encompassing and correct than just the face."
+                        }
+                    }
+                }
+            },
+            "性格": {
+                "nuanceExplanation": "❌ 'Seikaku' means 'personality'. It does not 'immediately appear' transiently on a face."
+            },
+            "気分": {
+                "nuanceExplanation": "❌ 'Kibun' means 'mood', but 'kao no kibun' is incorrect Japanese collocation."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_041",
+        "type": "grammar_adaptive",
+        "baseGrammar": "愛情 / 友情",
+        "scenarioCategory": "relationships",
+        "audioKey": "voice_n3_noun_041",
+        "japanese": "親が子供に注ぐ深い（　　　）は、何があっても決して変わることはありません。",
+        "english": "The deep love that parents pour into their children will never change, no matter what happens.",
+        "options": [
+            "愛情",
+            "友情",
+            "同情",
+            "親切"
+        ],
+        "correct": "愛情",
+        "distractors": {
+            "友情": {
+                "nuanceExplanation": "❌ 'Yuujou' strictly means 'friendship'. The bond between parents and children is 'aijou' (love/affection).",
+                "followUpQuestion": {
+                    "id": "n3_noun_041_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "彼とは喧嘩もたくさんしたけれど、それによって二人の（　　　）はさらに深まった。",
+                    "english": "We had a lot of fights, but through them, our friendship deepened even more.",
+                    "options": [
+                        "友情",
+                        "愛情",
+                        "同情",
+                        "親切"
+                    ],
+                    "correct": "友情",
+                    "distractors": {
+                        "愛情": {
+                            "nuanceExplanation": "❌ Since they are 'two guys/friends' (implied by 'kare to...'), the bond they deepened is 'yuujou' (friendship)."
+                        }
+                    }
+                }
+            },
+            "同情": {
+                "nuanceExplanation": "❌ 'Doujou' means 'sympathy/pity'."
+            },
+            "親切": {
+                "nuanceExplanation": "❌ 'Shinsetsu' means 'kindness'. It does not logically fit 'sosogu' (pour into someone)."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_042",
+        "type": "grammar_adaptive",
+        "baseGrammar": "興味 / 趣味",
+        "scenarioCategory": "hobbies_interests",
+        "audioKey": "voice_n3_noun_042",
+        "japanese": "私は最近、日本の古い歴史についてとても（　　　）を持っています。もっと詳しく知りたいです。",
+        "english": "I've recently taken a strong interest in ancient Japanese history. I want to know more in detail.",
+        "options": [
+            "興味",
+            "趣味",
+            "関心",
+            "習慣"
+        ],
+        "correct": "興味",
+        "distractors": {
+            "趣味": {
+                "nuanceExplanation": "❌ 'Shumi' means a 'hobby'—an activity you actively do. The idiom '〜 ni [noun] o motsu' (to hold an [interest] in something) requires 'kyoumi' (interest/curiosity). You cannot 'hold a hobby' in history.",
+                "followUpQuestion": {
+                    "id": "n3_noun_042_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "休みの日の私の（　　　）は、海でサーフィンをすることです。",
+                    "english": "My hobby on days off is surfing in the ocean.",
+                    "options": [
+                        "趣味",
+                        "興味",
+                        "関心",
+                        "習慣"
+                    ],
+                    "correct": "趣味",
+                    "distractors": {
+                        "興味": {
+                            "nuanceExplanation": "❌ You are describing an activity you do, so 'shumi' (hobby) is correct."
+                        }
+                    }
+                }
+            },
+            "関心": {
+                "nuanceExplanation": "❌ While 'kanshin' is close, 'kyoumi o motsu' is the standard, strongest conversational collocation for feeling curiosity."
+            },
+            "習慣": {
+                "nuanceExplanation": "❌ 'Shuukan' means 'custom/habit'. Learning history is not a reflex habit."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_043",
+        "type": "grammar_adaptive",
+        "baseGrammar": "機会 / 偶然",
+        "scenarioCategory": "life_events",
+        "audioKey": "voice_n3_noun_043",
+        "japanese": "もし海外で働く（　　　）があれば、絶対に一度は挑戦してみたいです。",
+        "english": "If there is an opportunity to work overseas, I definitely want to try it out at least once.",
+        "options": [
+            "機会",
+            "偶然",
+            "都合",
+            "場合"
+        ],
+        "correct": "機会",
+        "distractors": {
+            "偶然": {
+                "nuanceExplanation": "❌ 'Guuzen' means 'coincidence' (something happening by chance). When referring to a 'chance or opportunity to do something' (a positive opening), 'kikai' is the correct term.",
+                "followUpQuestion": {
+                    "id": "n3_noun_043_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "今日、渋谷の駅前で（　　　）、高校時代の昔の友達にばったり会った。",
+                    "english": "Today, completely by coincidence, I ran into an old friend from high school in front of Shibuya station.",
+                    "options": [
+                        "偶然",
+                        "機会",
+                        "都合",
+                        "場合"
+                    ],
+                    "correct": "偶然",
+                    "distractors": {
+                        "機会": {
+                            "nuanceExplanation": "❌ Running into someone unexpectedly is a 'coincidence', not an organized 'opportunity', so 'guuzen' is the required answer."
+                        }
+                    }
+                }
+            },
+            "都合": {
+                "nuanceExplanation": "❌ 'Tsugou' refers to scheduling convenience."
+            },
+            "場合": {
+                "nuanceExplanation": "❌ 'Baai' means 'case/situation', but it doesn't convey the positive excitement of a 'chance' (kikai)."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_044",
+        "type": "grammar_adaptive",
+        "baseGrammar": "想像 / 予想",
+        "scenarioCategory": "thinking_future",
+        "audioKey": "voice_n3_noun_044",
+        "japanese": "100年後の未来の世界がどうなっているか、いくら頭の中で（　　　）してもわからない。",
+        "english": "No matter how much I imagine it in my head, I cannot know what the future world 100 years from now will be like.",
+        "options": [
+            "想像",
+            "予想",
+            "計画",
+            "思考"
+        ],
+        "correct": "想像",
+        "distractors": {
+            "予想": {
+                "nuanceExplanation": "❌ 'Yosou' is 'predicting/forecasting' an outcome based on data or logic (like an election or horse race). Creating an image of an unknown sci-fi future in your head is strictly 'souzou' (imagination).",
+                "followUpQuestion": {
+                    "id": "n3_noun_044_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "今日のサッカーの試合はどちらのチームが勝つか、（　　　）するのは難しい。",
+                    "english": "It's difficult to predict which team will win in today's soccer match.",
+                    "options": [
+                        "予想",
+                        "想像",
+                        "計画",
+                        "思考"
+                    ],
+                    "correct": "予想",
+                    "distractors": {
+                        "想像": {
+                            "nuanceExplanation": "❌ Trying to figure out the actual outcome of a real game is 'forecasting/predicting' (yosou), not mere fantasy."
+                        }
+                    }
+                }
+            },
+            "計画": {
+                "nuanceExplanation": "❌ 'Keikaku' means 'planning'. You cannot plan 100 years ahead for humanity."
+            },
+            "思考": {
+                "nuanceExplanation": "❌ 'Shikou' means purely 'thinking/thought process'."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_045",
+        "type": "grammar_adaptive",
+        "baseGrammar": "記録 / 記憶",
+        "scenarioCategory": "data_memory",
+        "audioKey": "voice_n3_noun_045",
+        "japanese": "オリンピックの男子100メートル走で、新しい世界（　　　）が出たそうだ。",
+        "english": "I heard that a new world record was set in the men's 100-meter dash at the Olympics.",
+        "options": [
+            "記録",
+            "記憶",
+            "記念",
+            "歴史"
+        ],
+        "correct": "記録",
+        "distractors": {
+            "記憶": {
+                "nuanceExplanation": "❌ 'Kioku' relates to 'memory' inside the human brain. For physical data, scores, or milestones set in sports, 'kiroku' (record) is the absolute correct word.",
+                "followUpQuestion": {
+                    "id": "n3_noun_045_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "幼い頃に少しだけ住んでいたこの町の風景は、今でも私の（　　　）に残っている。",
+                    "english": "The scenery of this town, where I lived for a little while when I was very young, still remains in my memory.",
+                    "options": [
+                        "記憶",
+                        "記録",
+                        "記念",
+                        "歴史"
+                    ],
+                    "correct": "記憶",
+                    "distractors": {
+                        "記録": {
+                            "nuanceExplanation": "❌ Images remaining inside someone's mind/heart represent 'kioku' (memory), not written data."
+                        }
+                    }
+                }
+            },
+            "記念": {
+                "nuanceExplanation": "❌ 'Kinen' means 'commemoration'. We don't say 'sekai kinen'."
+            },
+            "歴史": {
+                "nuanceExplanation": "❌ 'Rekishi' means 'history'."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_046",
+        "type": "grammar_adaptive",
+        "baseGrammar": "結論 / 結果",
+        "scenarioCategory": "business_meetings",
+        "audioKey": "voice_n3_noun_046",
+        "japanese": "昨日3時間も会議で話し合ったのに、結局何も（　　　）が出ず、また明日話し合うことになった。",
+        "english": "Even though we discussed it in the meeting for 3 hours yesterday, ultimately no conclusion was reached, and we decided to discuss it again tomorrow.",
+        "options": [
+            "結論",
+            "結果",
+            "決心",
+            "成功"
+        ],
+        "correct": "結論",
+        "distractors": {
+            "結果": {
+                "nuanceExplanation": "❌ While 'kekka' (result) sounds okay, the specific outcome of a 'discussion/meeting' where people must decide on a logical path forward is highly collocated as 'ketsuron' (conclusion).",
+                "followUpQuestion": {
+                    "id": "n3_noun_046_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "毎日頑張って勉強したおかげで、テストで満点を取るという素晴らしい（　　　）を出せた。",
+                    "english": "Thanks to studying hard every day, I was able to produce a wonderful result of getting a perfect score on the test.",
+                    "options": [
+                        "結果",
+                        "結論",
+                        "決心",
+                        "成功"
+                    ],
+                    "correct": "結果",
+                    "distractors": {
+                        "結論": {
+                            "nuanceExplanation": "❌ A test score is an objective 'result' (kekka) of an action, not a logical 'conclusion' reached by argument."
+                        }
+                    }
+                }
+            },
+            "決心": {
+                "nuanceExplanation": "❌ 'Kesshin' means 'resolve/determination'. A meeting produces a conclusion, not 'kesshin ga deru'."
+            },
+            "成功": {
+                "nuanceExplanation": "❌ 'Seikou' means 'success'."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_047",
+        "type": "grammar_adaptive",
+        "baseGrammar": "手術 / 治療",
+        "scenarioCategory": "medical",
+        "audioKey": "voice_n3_noun_047",
+        "japanese": "私の胃の病気は、薬を飲むだけの（　　　）では治らないらしく、お腹を切らなければならない。",
+        "english": "It seems my stomach illness cannot be cured just by the treatment of taking medicine; I have to cut open my stomach.",
+        "options": [
+            "治療",
+            "手術",
+            "入院",
+            "看病"
+        ],
+        "correct": "治療",
+        "distractors": {
+            "手術": {
+                "nuanceExplanation": "❌ 'Shujutsu' specifically refers to 'surgery' (cutting the body open). The sentence states 'medicinal _____', so the broad term 'chiryou' (medical treatment) is absolutely required before contrasting it with cutting open the stomach.",
+                "followUpQuestion": {
+                    "id": "n3_noun_047_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "私は明日、お腹の悪い部分を切り取るための（　　　）を受けるのでとても緊張している。",
+                    "english": "I am having surgery tomorrow to cut out the bad part of my stomach, so I am very nervous.",
+                    "options": [
+                        "手術",
+                        "治療",
+                        "入院",
+                        "看病"
+                    ],
+                    "correct": "手術",
+                    "distractors": {
+                        "治療": {
+                            "nuanceExplanation": "❌ Since the sentence specifically mentions 'cutting out the bad part', the term 'shujutsu' (surgery) is the most exact and correct answer."
+                        }
+                    }
+                }
+            },
+            "入院": {
+                "nuanceExplanation": "❌ 'Nyuuin' means 'hospitalization'."
+            },
+            "看病": {
+                "nuanceExplanation": "❌ 'Kanbyou' means 'nursing/taking care of a patient'."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_048",
+        "type": "grammar_adaptive",
+        "baseGrammar": "才能 / 努力",
+        "scenarioCategory": "personal_growth",
+        "audioKey": "voice_n3_noun_048",
+        "japanese": "彼は生まれつき特別な（　　　）があるわけではないが、毎日10時間の練習をしている天才だ。",
+        "english": "He doesn't have any special innate talent, but he is a genius who practices 10 hours every day.",
+        "options": [
+            "才能",
+            "努力",
+            "我慢",
+            "能力"
+        ],
+        "correct": "才能",
+        "distractors": {
+            "努力": {
+                "nuanceExplanation": "❌ 'Doryoku' means 'effort'. The phrase 'umaretsuki' (innately / by birth) perfectly collocates with 'sainou' (natural talent), as you cannot be born with 'effort'.",
+                "followUpQuestion": {
+                    "id": "n3_noun_048_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "誰かに負けても諦めずに、最後まで（　　　）を続ける人が最後に勝つ。",
+                    "english": "The person who doesn't give up even if they lose to someone, and continues making an effort until the end, wins in the end.",
+                    "options": [
+                        "努力",
+                        "才能",
+                        "我慢",
+                        "能力"
+                    ],
+                    "correct": "努力",
+                    "distractors": {
+                        "才能": {
+                            "nuanceExplanation": "❌ 'Continuing' to push hard despite losing is an action of 'doryoku' (effort), not innate talent."
+                        }
+                    }
+                }
+            },
+            "我慢": {
+                "nuanceExplanation": "❌ 'Gaman' means 'endurance'. While close, it doesn't fit the 'special gift you are born with' context."
+            },
+            "能力": {
+                "nuanceExplanation": "❌ 'Nouryoku' means 'ability', but 'sainou' is the poetic/standard contrast to hard work."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_049",
+        "type": "grammar_adaptive",
+        "baseGrammar": "利益 / 損失",
+        "scenarioCategory": "business_profit",
+        "audioKey": "voice_n3_noun_049",
+        "japanese": "新しい商品の大ヒットのおかげで、今年の会社は過去最高の（　　　）を出すことができた。",
+        "english": "Thanks to the massive hit of the new product, the company was able to produce its highest profit ever this year.",
+        "options": [
+            "利益",
+            "損失",
+            "損害",
+            "不足"
+        ],
+        "correct": "利益",
+        "distractors": {
+            "損失": {
+                "nuanceExplanation": "❌ Because the context mentions 'Thanks to a massive hit', the company made money. Therefore, 'rieki' (profit) is the only logical choice, not 'sonshitsu' (financial loss).",
+                "followUpQuestion": {
+                    "id": "n3_noun_049_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "台風で工場がストップしてしまったため、会社は約1億円の（　　　）を出してしまった。",
+                    "english": "Because the factory was stopped by the typhoon, the company suffered a loss of about 100 million yen.",
+                    "options": [
+                        "損失",
+                        "利益",
+                        "損害",
+                        "不足"
+                    ],
+                    "correct": "損失",
+                    "distractors": {
+                        "利益": {
+                            "nuanceExplanation": "❌ The factory stopped due to a disaster, resulting in a negative outcome of 100 million yen, which means 'sonshitsu' (loss), not 'rieki' (profit)."
+                        }
+                    }
+                }
+            },
+            "損害": {
+                "nuanceExplanation": "❌ 'Songai' usually refers to physical damage or injury claims. When talking about a pure mathematical/business outcome (deficit vs surplus), 'sonshitsu' (and 'rieki') are the exact financial terms."
+            },
+            "不足": {
+                "nuanceExplanation": "❌ 'Fusoku' means 'shortage' (like a lack of water or staff), not financial profit/loss totals."
+            }
+        }
+    },
+    {
+        "id": "n3_noun_050",
+        "type": "grammar_adaptive",
+        "baseGrammar": "舞台 / 客席",
+        "scenarioCategory": "theater_space",
+        "audioKey": "voice_n3_noun_050",
+        "japanese": "コンサートが終わり、アイドルたちが奥の（　　　）に隠れると、ファンたちは拍手をした。",
+        "english": "When the concert ended and the idols hid in the back of the stage, the fans applauded.",
+        "options": [
+            "舞台",
+            "客席",
+            "劇場",
+            "看板"
+        ],
+        "correct": "舞台",
+        "distractors": {
+            "客席": {
+                "nuanceExplanation": "❌ 'Kyakuseki' refers to the audience seats. Since the performers/idols are the ones leaving, they go to the back of the 'butai' (stage), not into the audience seats.",
+                "followUpQuestion": {
+                    "id": "n3_noun_050_followup",
+                    "type": "grammar_recovery",
+                    "japanese": "映画館の（　　　）は満員で、空いている座席は一つもありませんでした。",
+                    "english": "The audience seats in the movie theater were completely full, and there was not a single empty seat.",
+                    "options": [
+                        "客席",
+                        "舞台",
+                        "劇場",
+                        "看板"
+                    ],
+                    "correct": "客席",
+                    "distractors": {
+                        "舞台": {
+                            "nuanceExplanation": "❌ The sentence talks about 'empty seats' measuring capacity, which physically describes the 'kyakuseki' (audience seating area)."
+                        }
+                    }
+                }
+            },
+            "劇場": {
+                "nuanceExplanation": "❌ 'Gekijou' means the theater building itself. The idols hide behind the 'stage' inside the theater."
+            },
+            "看板": {
+                "nuanceExplanation": "❌ 'Kanban' means a signboard."
+            }
+        }
+    }
+
+];

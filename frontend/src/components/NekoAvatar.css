@@ -1,0 +1,242 @@
+/* NekoAvatar.css — Full cat-specific animation suite */
+
+/* ==============================
+   1. IDLE — Slow tail-swish sway
+   ============================== */
+.neko-idle-sway {
+    animation: nekoIdleSway 3s ease-in-out infinite;
+}
+@keyframes nekoIdleSway {
+    0%   { transform: translateY(0) rotate(0deg); }
+    25%  { transform: translateY(-3px) rotate(1.5deg); }
+    50%  { transform: translateY(0) rotate(0deg); }
+    75%  { transform: translateY(-3px) rotate(-1.5deg); }
+    100% { transform: translateY(0) rotate(0deg); }
+}
+
+/* ==============================
+   1.5 SPRITE SWAP POP (Smooth transition)
+   ============================== */
+@keyframes nekoSpriteSwap {
+    0%   { transform: scale(0.85, 1.15) translateY(2px); filter: brightness(1.2); }
+    50%  { transform: scale(1.05, 0.95) translateY(-1px); }
+    100% { transform: scale(1, 1) translateY(0); filter: brightness(1); }
+}
+
+/* ==============================
+   2. PET — Cat arches back & purrs
+   ============================== */
+.neko-pet-purr {
+    animation: nekoPetPurr 0.8s ease-out forwards;
+}
+@keyframes nekoPetPurr {
+    0%   { transform: scale(1, 1) translateY(0); }
+    15%  { transform: scale(0.95, 1.08) translateY(-2px); }
+    30%  { transform: scale(1.05, 0.95) translateY(0); }
+    45%  { transform: scale(0.97, 1.04) translateY(-1px); }
+    60%  { transform: scale(1.03, 0.97) translateY(0); }
+    75%  { transform: scale(0.98, 1.02) translateY(-1px); }
+    100% { transform: scale(1, 1) translateY(0); }
+}
+
+/* ==============================
+   3. HAPPY — Playful pounce
+   ============================== */
+.neko-pounce {
+    animation: nekoPounce 0.9s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+@keyframes nekoPounce {
+    0%   { transform: scale(1, 1) translateY(0) rotate(0deg); }
+    10%  { transform: scale(1.15, 0.85) translateY(3px) rotate(0deg); }
+    25%  { transform: scale(0.85, 1.2) translateY(-35px) rotate(-5deg); }
+    40%  { transform: scale(1, 1) translateY(-40px) rotate(3deg); }
+    55%  { transform: scale(0.9, 1.1) translateY(-20px) rotate(-2deg); }
+    70%  { transform: scale(1.1, 0.9) translateY(0) rotate(0deg); }
+    85%  { transform: scale(0.97, 1.03) translateY(-5px) rotate(0deg); }
+    100% { transform: scale(1, 1) translateY(0) rotate(0deg); }
+}
+
+/* ==============================
+   4. COMBO — Spinning tail chase (2 full spins)
+   ============================== */
+.neko-tail-chase {
+    animation: nekoTailChase 1.2s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+}
+@keyframes nekoTailChase {
+    0%   { transform: translateY(0) rotate(0deg) scale(1); }
+    15%  { transform: translateY(5px) rotate(0deg) scale(1.1, 0.9); }
+    35%  { transform: translateY(-25px) rotate(180deg) scale(0.95); }
+    55%  { transform: translateY(-35px) rotate(360deg) scale(0.9, 1.1); }
+    70%  { transform: translateY(-15px) rotate(540deg) scale(1.05); }
+    85%  { transform: translateY(0) rotate(720deg) scale(1.08, 0.92); }
+    100% { transform: translateY(0) rotate(720deg) scale(1); }
+}
+
+/* ==============================
+   5. SAD — Slow ear droop
+   ============================== */
+.neko-sad {
+    animation: nekoSad 1.5s ease-out forwards;
+}
+@keyframes nekoSad {
+    0%   { transform: scale(1) translateY(0); filter: brightness(1); }
+    30%  { transform: scale(0.92, 0.95) translateY(3px); filter: brightness(0.85); }
+    100% { transform: scale(0.95) translateY(2px); filter: brightness(0.8); }
+}
+
+/* ==============================
+   6. BLINK — Subtle nod / wink
+   ============================== */
+.neko-blink {
+    animation: nekoBlink 2s ease-in-out infinite;
+}
+@keyframes nekoBlink {
+    0%   { transform: translateY(0) scaleY(1); }
+    45%  { transform: translateY(0) scaleY(1); }
+    50%  { transform: translateY(1px) scaleY(0.95); }
+    55%  { transform: translateY(0) scaleY(1); }
+    100% { transform: translateY(0) scaleY(1); }
+}
+
+/* ==============================
+   7. STRETCH — Lazy cat stretch
+   ============================== */
+.neko-stretch {
+    animation: nekoStretch 1.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+@keyframes nekoStretch {
+    0%   { transform: scale(1, 1) translateY(0); }
+    20%  { transform: scale(1.2, 0.8) translateY(4px); }       /* Squash down */
+    40%  { transform: scale(0.85, 1.25) translateY(-8px); }    /* Big stretch up */
+    55%  { transform: scale(0.9, 1.15) translateY(-5px); }     /* Hold stretch */
+    70%  { transform: scale(1.1, 0.9) translateY(2px); }       /* Release */
+    85%  { transform: scale(0.97, 1.03) translateY(-2px); }    /* Settle */
+    100% { transform: scale(1, 1) translateY(0); }
+}
+
+/* ==============================
+   8. EXCITED — Rapid bouncing (pre-pounce energy)
+   ============================== */
+.neko-excited {
+    animation: nekoExcited 0.4s ease-in-out infinite;
+}
+@keyframes nekoExcited {
+    0%   { transform: translateY(0) rotate(0deg); }
+    25%  { transform: translateY(-8px) rotate(-3deg); }
+    50%  { transform: translateY(0) rotate(0deg); }
+    75%  { transform: translateY(-8px) rotate(3deg); }
+    100% { transform: translateY(0) rotate(0deg); }
+}
+
+/* ==============================
+   9. SLEEP — Gentle breathing / Zzz
+   ============================== */
+.neko-sleep {
+    animation: nekoSleep 4s ease-in-out infinite;
+}
+@keyframes nekoSleep {
+    0%   { transform: scale(1, 1) translateY(0); filter: brightness(0.7); }
+    50%  { transform: scale(1.03, 0.97) translateY(2px); filter: brightness(0.65); }
+    100% { transform: scale(1, 1) translateY(0); filter: brightness(0.7); }
+}
+
+/* ==============================
+   10. HEADBUTT — Affectionate cat headbutt
+   ============================== */
+.neko-headbutt {
+    animation: nekoHeadbutt 0.7s ease-out forwards;
+}
+@keyframes nekoHeadbutt {
+    0%   { transform: translateX(0) translateY(0) rotate(0deg); }
+    20%  { transform: translateX(-5px) translateY(-3px) rotate(-8deg); }  /* Wind up */
+    40%  { transform: translateX(15px) translateY(-5px) rotate(5deg); }   /* Headbutt! */
+    55%  { transform: translateX(12px) translateY(-2px) rotate(3deg); }   /* Hold */
+    75%  { transform: translateX(5px) translateY(0) rotate(1deg); }       /* Pull back */
+    100% { transform: translateX(0) translateY(0) rotate(0deg); }
+}
+
+/* ==============================
+   Emote: Fish / Paw / Heart / Zzz
+   ============================== */
+.neko-emote {
+    position: absolute;
+    top: -35px;
+    left: 50%;
+    transform: translateX(-50%) scale(0);
+    font-size: 28px;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 15;
+    animation: nekoEmoteFloat 1.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+@keyframes nekoEmoteFloat {
+    0%   { transform: translateX(-50%) scale(0) translateY(0) rotate(0deg); opacity: 0; }
+    15%  { transform: translateX(-50%) scale(1.3) translateY(-8px) rotate(-10deg); opacity: 1; }
+    30%  { transform: translateX(-50%) scale(1) translateY(-14px) rotate(5deg); opacity: 1; }
+    60%  { transform: translateX(-50%) scale(1.1) translateY(-20px) rotate(-3deg); opacity: 1; }
+    80%  { transform: translateX(-50%) scale(0.9) translateY(-25px) rotate(0deg); opacity: 0.6; }
+    100% { transform: translateX(-50%) scale(0.5) translateY(-32px) rotate(10deg); opacity: 0; }
+}
+
+/* Sleep Zzz emote (slower, drifts up) */
+.neko-emote-zzz {
+    position: absolute;
+    top: -25px;
+    right: -5px;
+    font-size: 20px;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 15;
+    animation: nekoZzzFloat 3s ease-in-out infinite;
+}
+@keyframes nekoZzzFloat {
+    0%   { transform: scale(0.7) translateY(0); opacity: 0; }
+    20%  { transform: scale(1) translateY(-8px); opacity: 0.8; }
+    60%  { transform: scale(0.9) translateY(-18px); opacity: 0.5; }
+    100% { transform: scale(0.6) translateY(-28px); opacity: 0; }
+}
+
+/* Heart emote for pet */
+.neko-emote-heart {
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    font-size: 24px;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 15;
+    animation: nekoHeartPop 1s ease-out forwards;
+}
+@keyframes nekoHeartPop {
+    0%   { transform: translateX(-50%) scale(0); opacity: 0; }
+    30%  { transform: translateX(-50%) scale(1.3); opacity: 1; }
+    50%  { transform: translateX(-50%) scale(1) translateY(-10px); opacity: 1; }
+    100% { transform: translateX(-50%) scale(0.8) translateY(-20px); opacity: 0; }
+}
+
+/* Paw prints trail (combo bonus) */
+.neko-paw-trail {
+    position: absolute;
+    font-size: 14px;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 10;
+}
+.neko-paw-trail.paw-1 {
+    bottom: -10px; left: 20%;
+    animation: pawAppear 1s 0.1s ease-out forwards;
+}
+.neko-paw-trail.paw-2 {
+    bottom: -5px; left: 40%;
+    animation: pawAppear 1s 0.3s ease-out forwards;
+}
+.neko-paw-trail.paw-3 {
+    bottom: -10px; left: 60%;
+    animation: pawAppear 1s 0.5s ease-out forwards;
+}
+@keyframes pawAppear {
+    0%   { opacity: 0; transform: scale(0); }
+    30%  { opacity: 0.8; transform: scale(1.2); }
+    60%  { opacity: 0.5; transform: scale(1); }
+    100% { opacity: 0; transform: scale(0.8) translateY(-5px); }
+}

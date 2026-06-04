@@ -1,0 +1,54 @@
+.hands-guide-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 20px;
+    height: 100px; /* fixed height to not shift layout */
+}
+
+.hands-svg {
+    width: 100%;
+    max-width: 400px;
+    height: 100%;
+    filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.5));
+}
+
+.hg-palm {
+    fill: rgba(255, 255, 255, 0.05);
+    stroke: rgba(255, 255, 255, 0.1);
+    stroke-width: 1;
+}
+
+.hg-finger {
+    fill: rgba(255, 255, 255, 0.05);
+    stroke: rgba(255, 255, 255, 0.1);
+    stroke-width: 1;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Active Finger Pulse Animation */
+@keyframes fingerPulse {
+    0% { filter: brightness(1) drop-shadow(0 0 5px currentColor); }
+    50% { filter: brightness(1.5) drop-shadow(0 0 15px currentColor); }
+    100% { filter: brightness(1) drop-shadow(0 0 5px currentColor); }
+}
+
+.hg-active {
+    animation: fingerPulse 1.5s infinite ease-in-out;
+}
+
+/* Specific Finger Colors */
+/* Left Hand */
+.hg-pinky-l.hg-active { fill: rgba(255, 71, 87, 0.8); stroke: rgb(255, 71, 87); color: rgb(255, 71, 87); }
+.hg-ring-l.hg-active { fill: rgba(255, 165, 2, 0.8); stroke: rgb(255, 165, 2); color: rgb(255, 165, 2); }
+.hg-middle-l.hg-active { fill: rgba(236, 204, 104, 0.8); stroke: rgb(236, 204, 104); color: rgb(236, 204, 104); }
+.hg-index-l.hg-active { fill: rgba(46, 213, 115, 0.8); stroke: rgb(46, 213, 115); color: rgb(46, 213, 115); }
+
+/* Right Hand */
+.hg-index-r.hg-active { fill: rgba(30, 144, 255, 0.8); stroke: rgb(30, 144, 255); color: rgb(30, 144, 255); }
+.hg-middle-r.hg-active { fill: rgba(55, 66, 250, 0.8); stroke: rgb(55, 66, 250); color: rgb(55, 66, 250); }
+.hg-ring-r.hg-active { fill: rgba(156, 136, 255, 0.8); stroke: rgb(156, 136, 255); color: rgb(156, 136, 255); }
+.hg-pinky-r.hg-active { fill: rgba(255, 107, 129, 0.8); stroke: rgb(255, 107, 129); color: rgb(255, 107, 129); }
+
+/* Thumb (Spacebar) */
+.hg-thumb.hg-active { fill: rgba(255, 255, 255, 0.8); stroke: rgb(255, 255, 255); color: rgb(255, 255, 255); }

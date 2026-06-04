@@ -1,0 +1,7 @@
+(node:45748) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Failed to compile.
+
+ENOENT: no such file or directory, stat '/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)/frontend/public/assets/audio/n3_listen_087.mp3'
+
+

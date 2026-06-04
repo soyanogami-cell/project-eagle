@@ -1,0 +1,17 @@
+{
+  "totalRegistered": 0,
+  "totalPremium": 0,
+  "totalFree": 0,
+  "activeToday": 0,
+  "activeLast3Days": 0,
+  "activeLast7Days": 0,
+  "highlyEngagedFree": 0,
+  "moderatelyEngagedFree": 0,
+  "oneDayTrialFree": 0,
+  "targets": {
+    "last3Days": [],
+    "last7Days": [],
+    "highlyEngaged": [],
+    "moderatelyEngaged": []
+  }
+}

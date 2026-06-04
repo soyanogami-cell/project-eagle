@@ -1,0 +1,61 @@
+{
+  "hosting": {
+    "public": "build",
+    "cleanUrls": true,
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "!.well-known",
+      "**/node_modules/**",
+      "guide/**",
+      "**/guide/**"
+    ],
+    "redirects": [
+      {
+        "source": "/ads.txt",
+        "destination": "https://srv.adstxtmanager.com/19390/www.soya-project-eagle.app",
+        "type": 301
+      }
+    ],
+    "rewrites": [
+      {
+        "source": "/guide/**",
+        "function": "guideProxy"
+      },
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ],
+    "headers": [
+      {
+        "source": "/index.html",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, no-store, must-revalidate"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(js|css)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "/.well-known/assetlinks.json",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    ]
+  }
+}
+

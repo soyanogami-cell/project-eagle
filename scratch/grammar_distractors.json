@@ -1,0 +1,402 @@
+{
+  "n3_listen_001": {
+    "correct": "ありがとう、助かるよ。",
+    "distractors": {
+      "うん、手伝ってあげるよ。": "❌ The other person says 'Shall I help you?' (offering help). If you reply with 'tetsudatte ageru' (I'll help YOU), the direction of the action is completely reversed, causing conversation breakdown.",
+      "いや、手伝ってもいいよ。": "❌ You are the one carrying the heavy bag and receiving the offer. Saying 'tetsudatte mo ii yo' (I don't mind helping you) sounds arrogant and breaks the physical context.",
+      "ありがとう、手伝わせてもらうよ。": "❌ 'Tetsudawasete morau' means 'You will allow me to help you'. It is completely illogical when the other person is offering to help you."
+    }
+  },
+  "n3_listen_002": {
+    "correct": "わかった。お大事に。",
+    "distractors": {
+      "いいえ、早く帰ってください。": "❌ The subordinate is asking 'May I go home?' To this, replying with 'No (rejection)' and immediately following it with 'Please go home (my order/request)' causes a complete logical contradiction. If you refuse, you don't order them to leave.",
+      "ええ、帰らせてあげません。": "❌ Structurally, using 'ageru/agenai' (giving favors) upwards to a boss or in strict business contexts sounds like a childish fight. Furthermore, saying 'Yes (Eh)' and 'I won't let you' is contradictory.",
+      "はい、帰っていただきます。": "❌ 'Kaette itadakimasu' implies 'I will forcefully have you go home' as the manager's proactive demand, which misaligns with granting the subordinate's initial request."
+    }
+  },
+  "n3_listen_003": {
+    "correct": "いいよ、はい、これ。",
+    "distractors": {
+      "いいよ、借りてあげるよ。": "❌ You are the one who has the eraser. The phrase 'karite ageru' means 'I will do you a favor and borrow it from you', which completely breaks the logic since they are the one asking to borrow it.",
+      "わかった、貸してもらおう。": "❌ 'Kashite moraou' means 'I will have you lend it to me'. Since you are the owner of the eraser giving it to them, you can't have them lend it to you.",
+      "うん、借りてくれるよ。": "❌ Grammatically incorrect. It means 'Yes, you will borrow it for my sake', which sounds extremely unnatural in a simple request."
+    }
+  },
+  "n3_listen_004": {
+    "correct": "はい、先ほどメールでお送りしました。",
+    "distractors": {
+      "はい、明日の朝までに作ります。": "❌ The question asks 'Have you ALREADY made it?' (mou tukutte kureta?). Replying 'Yes (Hai)' and then stating a FUTURE action (I will make it by tomorrow) causes a fatal logical breakdown.",
+      "いいえ、昨日作っておきました。": "❌ If you already made it yesterday, you must answer 'Yes (Hai)'. Replying with 'No (iie)' and saying you already did it is an absolute contradiction.",
+      "ええ、これから作ってもらいました。": "❌ Combining 'korekara' (from now on / future) with 'moraimashita' (received / past) is grammatically impossible."
+    }
+  },
+  "n3_listen_005": {
+    "correct": "たぶん、降るんじゃないかな。",
+    "distractors": {
+      "うん、絶対に降らせよう。": "❌ You cannot use verbs of direct intention ('降らせる' = 'I will make it rain') toward natural phenomena like the weather unless you are a god. It breaks Japanese logic.",
+      "ううん、昨日降ったそうだよ。": "❌ The question asks about the FUTURE ('korekara... kana?'). Replying with a past hearsay ('I heard it rained yesterday') fails to answer the question.",
+      "はい、降るようにしてください。": "❌ You cannot command/request a human ('~te kudasai') to make the weather change like this."
+    }
+  },
+  "n3_listen_006": {
+    "correct": "休ませていただけますか",
+    "distractors": {
+      "休ませられますか": "❌ 'Yumasera-remasu-ka' is passive-causative, meaning 'Will I be forced to take a day off?'. Asking your boss if you will be forced to rest when you actually want to ask for permission is completely illogical.",
+      "お休みになりますか": "❌ 'Oyasumininaru' is sonkeigo (honorific) used ONLY for the boss's action. But YOU are the one taking the day off. Using it for your own action is a fatal polite-language error.",
+      "休ませてくださいますか": "❌ While 'kudasaimasu-ka' is possible, it sounds slightly less polite and more demanding ('Will you give me a day off?') compared to '-sasete itadakemasuka' ('Could I receive the privilege of taking a day off?'), and the plain causative 'yasumasete' without 'kudasai' is not an option here."
+    }
+  },
+  "n3_listen_007": {
+    "correct": "お待ちいただけます",
+    "distractors": {
+      "待たせていただきます": "❌ 'Matasete-itadakimasu' means 'I (the clerk) will receive the privilege of making you wait' or 'I will wait'. But the CUSTOMER is the one who will wait. Using humble language for the customer's action is totally wrong.",
+      "お待ちします": "❌ 'Omachi-shimasu' is humble ('I will wait for you'). Again, the customer is the one who must wait, so using humble language is completely reversed.",
+      "待っていただけます": "❌ 'Matte-itadakemasu' is okay grammatically, but in customer service, the honorific 'O-machi itadaku' is required. Skipping the 'O' sounds unprofessional."
+    }
+  },
+  "n3_listen_008": {
+    "correct": "良かったら、早く出発しよう",
+    "distractors": {
+      "良ければ、早く出発しよう": "❌ You cannot use volition/intention forms ('~shiyou', '~tai', '~kudasai') after a '-ba' conditional form (yokereba) when dealing with state/adjectives unless it is a habitual case. Using 'tara' is the only safe natural way here.",
+      "良いと、早く出発しよう": "❌ The '〜と' conditional is ONLY used for inevitable outcomes, general facts, or habits (like 'If you press the button, it turns on'). You cannot follow it with intention ('shiyou').",
+      "良いなら、早く出発しよう": "❌ '〜なら' is used to contextualize something the speaker just heard or assumed ('If it's the case that...'). 'Tara' is simply the correct temporal/conditional 'if/when'."
+    }
+  },
+  "n3_listen_009": {
+    "correct": "はい、机の上に置いてあります。",
+    "distractors": {
+      "はい、机の上に置いておきます。": "❌ The question asks 'are they ALREADY prepared?' (~te arimasuka / state of completion). Replying with '~te okimasu' means 'I WILL prepare/place them from now on'. This contradicts the 'Yes' (Hai).",
+      "いいえ、机の上に置いてあります。": "❌ Saying 'No' and then stating that it IS placed on the desk is completely contradictory.",
+      "はい、机の上が置いてあります。": "❌ The particle is wrong. 'Tsukue no ue ga' makes the desk itself the object being placed, which is physically impossible."
+    }
+  },
+  "n3_listen_010": {
+    "correct": "せいで",
+    "distractors": {
+      "おかげで": "❌ 'Okage-de' means 'Thanks to ~' and is ONLY used for positive, beneficial results. Using it for being late due to an accident makes you sound sarcastically happy about the accident.",
+      "ために": "❌ While 'tame-ni' can mean 'because of', in conversational Japanese, when expressing blame or a negative outcome like being late, 'sei-de' is the most natural and grammatically expected choice.",
+      "かわりに": "❌ 'Kawari-ni' means 'Instead of' or 'in exchange'. It has no logical place in explaining the reason for being late."
+    }
+  },
+  "n3_listen_011": {
+    "correct": "もらえません",
+    "distractors": {
+      "くれません": "❌ While 'Kure-masen-ka' is grammatically possible, 'Morae-masen-ka' is generally softer and more polite since it asks 'Can I receive the favor?' rather than 'Won't you give me the favor?'. But more importantly, the trap here is often confusing 'kureru' with 'morau'.",
+      "あげません": "❌ 'Agemasen-ka' means 'Won't you give it/do it to someone else (or won't I do it for you)?' It reverses the vector of the action completely.",
+      "もらいません": "❌ 'Moraimasen-ka' means 'Won't you receive?'. You are asking them to DO something, not receive something."
+    }
+  },
+  "n3_listen_012": {
+    "correct": "はずだ",
+    "distractors": {
+      "わけがない": "❌ 'Wake-ga-nai' means 'There is NO WAY'. If he lived in America for 10 years, saying 'There is no way he speaks fluent English' completely defies standard logic.",
+      "かもしれない": "❌ 'Kamo-shirenai' means 'maybe'. After stating such a strong reason ('lived there for 10 years'), saying 'maybe' makes the statement incredibly weakly reasoned.",
+      "にすぎない": "❌ 'Ni-suginai' means 'nothing more than / merely'. Grammatically and logically it makes no sense here."
+    }
+  },
+  "n3_listen_013": {
+    "correct": "読めるようになりたい",
+    "distractors": {
+      "読めたい": "❌ A very common N3 trap! You cannot add '-tai' (desire) directly to a potential form verb ('yome-ru'). You must use 'yomeru You-ni naritai' (I want to reach the state where I can read).",
+      "読んであげたい": "❌ Meaning completely changes to: 'I want to read the newspaper FOR someone else'.",
+      "読ませたい": "❌ Meaning changes to: 'I want to FORCE/make someone else read the newspaper'."
+    }
+  },
+  "n3_listen_014": {
+    "correct": "することにしている",
+    "distractors": {
+      "することになっている": "❌ '~koto ni natte-iru' means it is an external rule or decision (like a company policy). Jogging for your own health is a personal decision, which requires '~koto ni shite-iru'.",
+      "したはずだ": "❌ Past tense and expectation ('I expect that I did'). It doesn't make sense for describing your own current ongoing habit.",
+      "するわけだ": "❌ Meaning: 'That's the reason why I jog.' It does not convey 'making it a habit'."
+    }
+  },
+  "n3_listen_015": {
+    "correct": "行かないほうがいい",
+    "distractors": {
+      "行かなかったほうがいい": "❌ This uses negative past form ('ikanakatta'). When giving advice NOT to do something in the future, you MUST use the plain negative form ('ikanai'). 'Ikanakatta_hō ga ii' means 'It's better that you didn't go' (referring to the past).",
+      "行かなくないほうがいい": "❌ Double negative distortion ('ikanaku-nai'). Grammatically broken.",
+      "行けないほうがいい": "❌ Potential tense ('ik-e-nai' = cannot go). Meaning: 'It's better that you don't possess the ability to go'. Doesn't make sense as advice."
+    }
+  },
+  "n3_listen_016": {
+    "correct": "やらせてください",
+    "distractors": {
+      "やってください": "❌ 'Yatte-kudasai' means 'Please, YOU do it'. Since YOU want to be the leader, telling the interviewer to do it is absurd. You must use causative '-sasete kudasai' (Please allow ME to do it).",
+      "やられてください": "❌ Passive-request ('Please be done'). Makes no grammatical sense.",
+      "やらせてあげてください": "❌ 'Please allow (someone else) to do it for my/their sake'. Doesn't make sense since you want the role yourself."
+    }
+  },
+  "n3_listen_017": {
+    "correct": "できるように",
+    "distractors": {
+      "できるために": "❌ Absolute N3 rule: You CANNOT use 'tame-ni' (for the purpose of) after a potential verb (dekiru, wakaru, etc.) or a negative verb. You MUST use 'you-ni' with non-volitional and potential verbs.",
+      "するために": "❌ Grammatically 'suru tame-ni' is correct, but 'living alone' as a future condition you want to REACH is normally expressed with the potential form ('dekiru you-ni') in this context.",
+      "するばかりに": "❌ 'Bakari-ni' means 'Simply because of X, a terrible result happened'. Completely wrong context."
+    }
+  },
+  "n3_listen_018": {
+    "correct": "ことになった",
+    "distractors": {
+      "ようになった": "❌ 'You-ni natta' means a natural gradual change in ABILITY or STATE ('I became able to work'). An official company transfer is a DECISION (koto-ni natta).",
+      "ことにした": "❌ 'Koto-ni shita' means 'I MYSELF decided it'. But the sentence says 'kaisha no meirei-de' (by company order), so it must be 'koto-ni natta' (it was decided).",
+      "ようにした": "❌ 'You-ni shita' means 'I made an effort to do it'. Doesn't fit a company transfer."
+    }
+  },
+  "n3_listen_019": {
+    "correct": "消えている",
+    "distractors": {
+      "消してある": "❌ 'Keshite-aru' (Transitive + aru) implies someone intentionally left it off for a purpose you share or understand. When simply observing a current state (the lights are off), you must use 'Kiete-iru' (Intransitive + iru).",
+      "消している": "❌ 'Keshite-iru' means 'Someone is currently in the action of turning them off'. You are just observing the result.",
+      "消えってある": "❌ 'Kieru' is intransitive, and intransitive verbs NEVER pair with '~te aru'."
+    }
+  },
+  "n3_listen_020": {
+    "correct": "止まるそうだよ",
+    "distractors": {
+      "止まりそうだよ": "❌ 'Tomari-sou' (Root form + sou) is visual/intuitive guessing ('It looks like it will stop'). But the speaker says 'I saw it on the news', meaning they are passing on information. You MUST use 'Tomaru-sou da' (Dictionary form + sou) for hearsay.",
+      "止まるはずだよ": "❌ 'Hazu-da' means 'logic dictates it is expected to stop'. While possible, it doesn't align perfectly with relaying the direct claim from the news.",
+      "止まるかもしれないそうだよ": "❌ Double speculation/hearsay. Too clunky and grammatically unnatural here."
+    }
+  },
+  "n3_listen_021": {
+    "correct": "喜んでいたよ",
+    "distractors": {
+      "嬉しかったよ": "❌ Pure emotion adjectives ('ureshii', 'kanashii', 'samui') can generally ONLY be used for the speaker's own internal feelings. To describe a third party's feelings, you must use the verb form ('yorokonde-iru') or add '-sō' / '-garu'.",
+      "嬉しいよ": "❌ Same reason. You are applying your own emotion to someone else directly.",
+      "喜ばしそうだったよ": "❌ Unnatural word structure. 'Yorokonde iru-sou datta' or 'Ureshi-sou datta' would be correct."
+    }
+  },
+  "n3_listen_022": {
+    "correct": "ばかり",
+    "distractors": {
+      "しか": "❌ 'Shika' MUST be followed by a negative verb. The sentence ends with 'tabete-iru' (positive). Therefore, you cannot use 'shika'. You must use 'bakari' (only/nothing but).",
+      "だけしか": "❌ Same rule. 'Shika' requires a negative verb ending.",
+      "のみ": "❌ 'Nomi' is too formal/written for a conversation about a son's diet. 'Bakari' emphasizes the repetitive, negative habit in this context."
+    }
+  },
+  "n3_listen_023": {
+    "correct": "おっしゃった",
+    "distractors": {
+      "申し上げた": "❌ FATAL KEIGO ERROR! 'Moushi-ageru' is HUMBLE language (kenjougo). You must never use it for your President's action. You are essentially lowering your President's status. The correct honorific (sonkeigo) for saying is 'ossharu'.",
+      "言われた": "❌ 'Iwareta' (passive honorific) is acceptable in casual business, but 'osshatta' is much more natural and properly respectful.",
+      "お話しされた": "❌ Somewhat weird phrasing. 'O-hanashi-ni natta' would be the correct pure honorific form."
+    }
+  },
+  "n3_listen_024": {
+    "correct": "降られて",
+    "distractors": {
+      "降らせられて": "❌ 'Furase-rarete' is causative-passive, which implies 'Someone FORCED rain to fall on me'. You cannot use causative structures for weather. The suffering passive ('Fur-areru') objectively describes being negatively affected by natural events.",
+      "降ってもらって": "❌ 'Futte-moratte' means 'I received the favor of the rain falling'. If your clothes got wet (negatively), you wouldn't phrase it as a favor.",
+      "降らさせて": "❌ Broken causative form. Grammatically non-existent."
+    }
+  },
+  "n3_listen_025": {
+    "correct": "美味しそう",
+    "distractors": {
+      "美味しいそう": "❌ Warning: 'Oishii-sou' (keeping the final 'i') means HEARSAY ('I heard it is delicious'). But you are looking right at it and asking for a bite based on visual appeal. You MUST drop the 'i' and say 'Oishi-sou' (It LOOKS delicious).",
+      "美味しいらしい": "❌ 'Rashii' works for hearsay, but the speaker is reacting viscerally to the visual ('Uwaa'). 'Oishi-sou' is the only natural fit for immediate visual impression.",
+      "美味しくそう": "❌ Adverbial form ('oishiku') cannot connect to 'sou' here."
+    }
+  },
+  "n3_listen_026": {
+    "correct": "つもり",
+    "distractors": {
+      "はず": "❌ 'Hazu' is objective logic (e.g. 'He should be here by now because he left an hour ago'). When talking about your OWN subjective memory or intention that turned out to be wrong, you use 'tsumori' (I put it there, or so I intended/thought).",
+      "わけ": "❌ 'Wake-na-noni' doesn't exist natively. It would mean 'even though it's the reason', making no sense.",
+      "ところ": "❌ 'Tokoro-na-noni' means 'even though I was just about to'. It doesn't apply to forgetting something."
+    }
+  },
+  "n3_listen_027": {
+    "correct": "かねない",
+    "distractors": {
+      "かねる": "❌ 'Kaneru' means 'cannot do' (usually for polite refusal). But the context says 'he MIGHT do a bad thing'. 'Kanenai' is the double negative idiom meaning 'There is a high possibility of a bad outcome'.",
+      "がたい": "❌ 'Ogore-sase-gatai' means it is psychologically hard to make him angry. The sentence implies it's VERY EASY for him to make them angry.",
+      "まい": "❌ 'Mai' means 'will probably not'. It contradicts the statement that 'we can't trust him'."
+    }
+  },
+  "n3_listen_028": {
+    "correct": "ことになっている",
+    "distractors": {
+      "ことにしている": "❌ 'Koto ni shiteiru' is a personal habit ('I myself decide to do this'). A cultural custom of a whole country is considered an external rule, requiring 'Koto ni natte-iru'.",
+      "ようにしている": "❌ Means 'I am making an effort to'. It doesn't convey an absolute cultural rule.",
+      "はずになっている": "❌ Non-existent grammar trap."
+    }
+  },
+  "n3_listen_029": {
+    "correct": "しておいて",
+    "distractors": {
+      "していて": "❌ 'Sono mama-ni shite i-te' implies continuous action, but when instructing someone to PREPARE or LEAVE a state for future convenience, you MUST use '~te oku' (sono-mama ni shite oku -> shite-oite).",
+      "しあって": "❌ '~te au' means to do something with someone else mutually. Makes no sense here.",
+      "なっておいて": "❌ Using 'naru' (to become / intransitive) instead of 'suru' (to decide/act / transitive) fails to express the listener's requested action."
+    }
+  },
+  "n3_listen_030": {
+    "correct": "落ちるところだった",
+    "distractors": {
+      "落ちたところだった": "❌ 'Ochita tokoro' means 'You HAD just fallen' (the action completed). Since the speaker says 'watch out', the fall didn't happen. 'Ochiru tokoro' (Dictionary form) means 'you were ABOUT to fall'.",
+      "落ちているところだった": "❌ 'Ochite-iru' means you're currently in mid-air falling. Unlikely for conversation.",
+      "落ちそうだったところだった": "❌ Unnatural doubling of 'sou-datta' and 'tokoro-datta'."
+    }
+  },
+  "n3_listen_031": {
+    "correct": "お召し上がりください",
+    "distractors": {
+      "いただいてください": "❌ 'Itadaku' is Humble language (Kenjougo) used for YOUR OWN actions. You must NEVER tell your boss to 'itadaku'. To elevate the boss's action of eating, you must use Honorific language (Sonkeigo): 'Meshiagaru'.",
+      "お食べになってください": "❌ While 'O-tabeni naru' is technically an honorific pattern, 'Meshiagaru' is the absolute standard and most natural special honorific for 'eating'. 'O-tabeni naru' sounds clumsy.",
+      "食べさせてください": "❌ Causative. 'Please allow ME to eat it'. The speaker is offering it to the boss, not begging for it."
+    }
+  },
+  "n3_listen_032": {
+    "correct": "ため",
+    "distractors": {
+      "から": "❌ In a very formal business apology ('Moushiwake arimasen'), 'kara' sounds too subjective and childish. 'Tame' (or 'Tame-ni') is the most objective, formal, and strictly factual way to express a reason in business Japanese. 'Node' is acceptable but 'tame' is the absolute best fit here.",
+      "ので": "❌ 'Node' is grammatically correct and polite, but in a strict business apology context combined with 'Moushiwake arimasen', objective nouns like 'tame' are preferred in written/formal speech. However, if pushed, 'tame' is the ultimate correct choice for objective factual reporting of a train delay. (We use TAMENI here to enforce formal style).",
+      "おかげで": "❌ Used only when grateful for a positive outcome."
+    }
+  },
+  "n3_listen_033": {
+    "correct": "入ってはいけません",
+    "distractors": {
+      "入らないほうがいいです": "❌ 'Zettai ni' (absolutely) requires a strong prohibition grammatical form. 'Nai hou ga ii' is just soft advice ('It's better not to'), which contradicts 'Absolutely'. 'Te-wa ikemasen' is the correct strong prohibition.",
+      "入らなければなりません": "❌ 'Must enter'. A doctor would not force you to take a bath when you have a cold.",
+      "入らないでくださいね": "❌ A bit too soft for 'zettai ni' (absolutely), though not 100% wrong. 'Te-wa ikemasen' perfectly pairs with strict medical prohibition."
+    }
+  },
+  "n3_listen_034": {
+    "correct": "切ってしまった",
+    "distractors": {
+      "切っておいた": "❌ '~te oku' implies PREPARATION (I turned it off in advance for future convenience). The speaker is panicking ('Ah!'). '~te shimatta' is required for expressing a regrettable mistake.",
+      "切ってある": "❌ State resulting from an intentional action. It is totally devoid of the emotion of \"Oh no!\" required here.",
+      "切ることにした": "❌ 'I decided to turn it off'. Not an accident."
+    }
+  },
+  "n3_listen_035": {
+    "correct": "たら",
+    "distractors": {
+      "と": "❌ '〜と' is for inevitable natural consequences ('When you press the button, the light turns on'). You CANNOT use it for a one-time specific action followed by volition ('I will call you'). You must use '〜たら'.",
+      "ば": "❌ 'Tsuke-ba, denwa suru' - same as 'to', '-ba' struggles when followed by volition/intention unless it's a state.",
+      "なら": "❌ 'Tsuku nara' means 'If it's true that you will arrive'. Doesn't make sense as a temporal 'When I arrive'."
+    }
+  },
+  "n3_listen_036": {
+    "correct": "飲まされて",
+    "distractors": {
+      "飲ませて": "❌ 'Noma-sete' (Causative) means 'I forced the senior to drink'. The speaker is the one with the hangover, meaning THEY were forced. Causative-Passive (Noma-sa-re-te) is required.",
+      "飲まれて": "❌ Passive ('The alcohol was drunk'). You can say 'Osake wo nomareta' (My alcohol was drunk by someone), but it doesn't mean YOU were forced to drink.",
+      "飲んでくれて": "❌ 'They kindly drank it for me'. Contradicts feeling awful about a hangover."
+    }
+  },
+  "n3_listen_037": {
+    "correct": "お持ちしましょう",
+    "distractors": {
+      "お持ちになりましょう": "❌ 'O-machi ni naru' is HONORIFIC (Sonkeigo) for the Boss's action. But the speaker ('Watashi ga') is doing the action. Offering help requires HUMBLE language ('O-machi shimasu').",
+      "持っていただきましょう": "❌ 'Have YOU carry it'. The boss already has too much baggage, making him carry more is the opposite of helping.",
+      "持たせてくださいましょう": "❌ Double honorific mess."
+    }
+  },
+  "n3_listen_038": {
+    "correct": "買いたがって",
+    "distractors": {
+      "買いたくて": "❌ In Japanese, you cannot definitively state what a third person privately 'wants' (using '-tai') in present objective terms. You must describe them as 'SHOWING signs of wanting it' using '-tagaru'.",
+      "買ってほしくて": "❌ Same N3 rule. 'Hoshii' (want) is restricted to the speaker. For a 3rd person, it must be 'Hoshigaru'.",
+      "買ってあげたがって": "❌ 'To show signs of wanting to buy it AND give it to someone else'. The son wants it for himself."
+    }
+  },
+  "n3_listen_039": {
+    "correct": "について",
+    "distractors": {
+      "に対して": "❌ 'Ni taishite' means 'towards' or 'in contrast to/against' a target. You explain 'about' a topic ('ni tsuite'), not 'in opposition towards' a topic.",
+      "にとって": "❌ 'Ni totte' means 'from the perspective/value of'. ('To me, this is important'). Incorrect here.",
+      "において": "❌ 'Ni oite' means 'In / At / On' (location or situation). Incorrect here."
+    }
+  },
+  "n3_listen_040": {
+    "correct": "しかないよ",
+    "distractors": {
+      "だけあるよ": "❌ Sentence logic: 'Dake aru yo' means 'I proudly have exactly 1000 yen'. 'Shika nai' emphasizes the speaker's emotional distress that the amount is tragically small. Given 'Doushiyou!' (What do I do!), 'shika nai' is correct.",
+      "ばかりだよ": "❌ Means 'It's full of thousand-yen bills'. Doesn't make sense if they are panicking about having no money.",
+      "ぐらいあるよ": "❌ 'I have about 1000 yen (which is plenty)'. Contradicts 'Doushiyou'."
+    }
+  },
+  "n3_listen_041": {
+    "correct": "歩けないほど",
+    "distractors": {
+      "歩けないくらい": "❌ 'Kurai' is usually for light estimation ('about'). For EXTREME situations comparing one extreme state to another ('to the extent that I couldn't even walk'), 'hodo' is strongly preferred and more natural in N3.",
+      "歩けるほど": "❌ 'Tired to the extent that I CAN walk'. Contradicts being extremely tired.",
+      "歩くばかりに": "❌ Totally wrong grammar meaning 'simply because of walking, a terrible thing happened'."
+    }
+  },
+  "n3_listen_042": {
+    "correct": "のときは",
+    "distractors": {
+      "ときは": "❌ 'Toki' is a noun. When connecting a NOUN ('mensetsu') to another NOUN ('toki'), you absolutely MUST use the particle 'no'. 'Mensetsu toki' is a beginner's grammatical error.",
+      "なときは": "❌ 'Mensetsu' is a noun, not a Na-adjective. You cannot use 'na' here.",
+      "にときは": "❌ Syntactically impossible."
+    }
+  },
+  "n3_listen_043": {
+    "correct": "お帰りになります",
+    "distractors": {
+      "お帰りします": "❌ VERY COMMON TRAP. 'O-(masu-stem)-suru' is HUMBLE language for your own actions (e.g. 'Watashi ga O-mochi shimasu'). You cannot use it for the boss. You MUST use the HONORIFIC form 'O-(masu-stem)-ni naru' -> 'O-kaeri ni narimasu'.",
+      "帰らせられます": "❌ Causative-passive. 'Are you being forced to go home?'",
+      "お帰らせになります": "❌ Broken grammar mixing honorific and causative."
+    }
+  },
+  "n3_listen_044": {
+    "correct": "間に",
+    "distractors": {
+      "間": "❌ 'Aida' implies a continuous state that lasted the ENTIRE duration of the shower. A phone call is a momentary event that happens at a SPECIFIC POINT within that duration. You must use 'Aida-NI'.",
+      "うちに": "❌ 'Uchi-ni' usually implies 'before the state changes' (e.g. before it gets cold). While similar to 'aida-ni', 'aida-ni' is grammatically more precise for a pure timeframe boundary.",
+      "最中に": "❌ Possible, but 'Saichu ni' strongly emphasizes the 'very middle' of a high-focus action. 'Aida ni' is the standard N3 grammar point contrasted with 'Aida'."
+    }
+  },
+  "n3_listen_045": {
+    "correct": "買いに",
+    "distractors": {
+      "買うために": "❌ With the verb 'Iku' (to go) expressing the intention of a simple daily action, using the MASU-STEM + 'NI' (Kai ni iku) is the most natural expression. Using 'Kau tame-ni' (For the grand purpose of buying) sounds exaggerated and robotic for a quick convenience store trip.",
+      "買うのに": "❌ 'No ni' is used for utility/purpose ('This knife is used for cutting'), NOT for travel intentions.",
+      "買って": "❌ 'Katte iku' means 'I will buy it, AND THEN go (somewhere else)'. Usually you go first to buy it."
+    }
+  },
+  "n3_listen_046": {
+    "correct": "でございます",
+    "distractors": {
+      "になります": "❌ 'Ni narimasu' implies a 'change of state' (e.g. The egg BECOMES a chick). A hamburger does not 'become' a hamburger on the table; it IS a hamburger. 'Ni narimasu' is famously incorrect 'baito-keigo' (part-timer Japanese). You must use 'De gozaimasu' (polite form of 'Desu').",
+      "にします": "❌ 'Ni shimasu' means 'I (the speaker) will decide on this'. The waiter doesn't decide the customer's food.",
+      "となっております": "❌ 'To natte orimasu' implies a standing rule or systemic outcome. Very weird to present food this way."
+    }
+  },
+  "n3_listen_047": {
+    "correct": "帰らせてもらって",
+    "distractors": {
+      "帰ってもらって": "❌ 'Kaette-morau' means 'I receive the favor of YOU going home'. You are telling the boss to go home! You must use Causative + Morau: 'Kaer-ase-te morau' (I receive the favor of YOU ALLOWING ME to go home).",
+      "帰ってあげて": "❌ 'Give the favor of me going home'. Sounds incredibly arrogant.",
+      "帰られて": "❌ Passive/Honorific. 'Boss, are you going home?' Doesn't fit asking for permission for yourself."
+    }
+  },
+  "n3_listen_048": {
+    "correct": "ほめてくれた",
+    "distractors": {
+      "ほめられた": "❌ Look closely at the particle! 'Sensei GA' (The teacher is the subject). Passive ('Homerareta') requires 'Sensei NI' (BY the teacher). Since the teacher is the subject doing the action for you, you must use 'Homete-kureta' (The teacher kindly praised me).",
+      "ほめてもらった": "❌ 'Homete-moratta' requires the particle 'Ni' or 'Kara' for the teacher as the giver. 'Sensei GA' makes it incorrect.",
+      "ほめさせてくれた": "❌ 'Allowed me to praise them'. You didn't praise the teacher."
+    }
+  },
+  "n3_listen_049": {
+    "correct": "するわけがない",
+    "distractors": {
+      "しないわけがない": "❌ Double negative trap. 'Shinai' (Not do) + 'Wake ga nai' (There's no reason). It translates to 'There's no reason he WOULDN'T do it' (Meaning he definitely did it). The speaker says he's serious and it's a lie. You need 'SURU wake ga nai' (There's no reason he WOULD do it).",
+      "するはずがある": "❌ Meaning 'There's a logical reason he did it'. Completely contradicts the speaker defending him.",
+      "しないはずだ": "❌ Means 'Logically he probably didn't'. Too weak compared to the strong emotional defense of 'Zettai ni uso da yo' (It's definitely a lie). 'Wake ga nai' is much stronger."
+    }
+  },
+  "n3_listen_050": {
+    "correct": "待たせてしまって",
+    "distractors": {
+      "待たされてしまって": "❌ 'Matasarete' (Causative-Passive) means 'I was FORCED to wait'. But YOU made the President wait! You must use Causative ('Tending to make someone do') -> 'Matasete shimatte'. It's the ultimate boss battle of N3 Japanese particle vectors.",
+      "待たれてしまって": "❌ 'Matarete' (Passive/Honorific) 'The president waited'. While technically honoring his action, 'matasete' takes responsibility for CAUSING him to wait, which is mandatory in a business apology.",
+      "待っていただいて": "❌ 'Matte itadaite moushiwake gozaimasen' translates literally to 'I am sorry that I received the favor of you waiting.' Usually, 'O-matase shite / Matasete shimatte' is the standard apology."
+    }
+  }
+}

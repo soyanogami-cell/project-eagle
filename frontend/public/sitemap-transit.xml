@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/ic-card</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/ic-card" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/ic-card-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/ic-card" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/ic-card-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/ic-card" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/ic-card-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/ic-card" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/shinkansen</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/shinkansen" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/shinkansen-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/shinkansen" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/shinkansen-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/shinkansen" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/shinkansen-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/shinkansen" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/rush-hour</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/rush-hour" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/rush-hour-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/rush-hour" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/rush-hour-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/rush-hour" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/rush-hour-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/rush-hour" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/delay-cert</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/delay-cert" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/delay-cert-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/delay-cert" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/delay-cert-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/delay-cert" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/delay-cert-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/delay-cert" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/taxi-door</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/taxi-door" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/taxi-door-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/taxi-door" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/taxi-door-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/taxi-door" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/taxi-door-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/taxi-door" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/priority-seat</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/priority-seat" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/priority-seat-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/priority-seat" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/priority-seat-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/priority-seat" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/priority-seat-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/priority-seat" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/transfer</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/transfer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/transfer-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/transfer" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/transfer-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/transfer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/transfer-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/transfer" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/lost-found</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/lost-found" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/lost-found-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/lost-found" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/lost-found-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/lost-found" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/lost-found-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/lost-found" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/women-only</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/women-only" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/women-only-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/women-only" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/women-only-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/women-only" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/women-only-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/women-only" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/queueing</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/queueing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/queueing-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/queueing" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/queueing-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/queueing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/queueing-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/queueing" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/koban</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/koban" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/koban-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/koban" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/koban-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/koban" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/koban-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/koban" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/bus</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/bus" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/bus-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/bus" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/transit/bus-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/transit/bus" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/transit/bus-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/transit/bus" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

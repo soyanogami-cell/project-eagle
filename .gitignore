@@ -1,0 +1,72 @@
+# Environment files (API keys)
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Build output
+frontend/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+tmp_*.js
+
+# Credential-containing scripts
+scripts/send_pro_gmail.mjs
+scripts/send_pro_launch.mjs
+scripts/pro_targets.json
+
+# Local temp dumps / data caches / binaries
+*.zip
+*.merged
+*.cjs
+*.mp3
+*.wav
+*.csv
+nohup.out
+out.log
+users_export.json
+bad_questions.json
+evidence_map.json
+missing_explanations.json
+missing_n5_audio.json
+n3_listening.json
+n3_reading.json
+n5_listening.json
+n5_quick_reply.json
+a1_review_results.json
+graded_readers_generated_cache.json
+temp_audit_leak*
+.firebase/
+architecture_diagram.png
+
+# Large guide reference files (400k+ HTML files)
+frontend/public/guide/
+
+# Capacitor built outputs copied to native platforms
+frontend/ios/App/App/public/
+frontend/ios/App/public/
+ios/App/App/public/
+
+# Backups directory
+backups/
+
+# Pycache and python virtualenvs
+__pycache__/
+*.pyc
+.venv/
+venv/

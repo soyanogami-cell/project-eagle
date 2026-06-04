@@ -1,0 +1,585 @@
+/* ============================================================
+   SOYA PROJECT EAGLE — GAMIFICATION PREMIUM v2.0
+   Covers: Leaderboard, DailyLoginRoulette, WeeklyQuests,
+           AchievementWall, EvolutionOverlay, ProgressBar,
+           FriendChallenge, StudyHeatmap, CompanionArea
+   ============================================================ */
+
+/* =============================
+   LEADERBOARD MODAL
+   ============================= */
+.leaderboard-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    z-index: 10001;
+    padding: 40px 20px;
+    overflow-y: auto;
+}
+
+.leaderboard-card {
+    background: var(--card-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    width: 100%;
+    max-width: 460px;
+    border-radius: var(--radius-xl);
+    padding: 30px 24px;
+    position: relative;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+    max-height: 85vh;
+    overflow-y: auto;
+    border: 1px solid rgba(255, 215, 0, 0.15);
+    margin: 0 auto;
+}
+
+.leaderboard-card h2 {
+    font-family: var(--font-display);
+}
+
+.leaderboard-prize-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: linear-gradient(135deg, rgba(255, 215, 0, 0.12), rgba(255, 165, 0, 0.06));
+    padding: 6px 16px;
+    border-radius: var(--radius-full);
+    border: 1px solid rgba(255, 215, 0, 0.25);
+    backdrop-filter: blur(4px);
+}
+
+.leaderboard-countdown {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 10px;
+    font-variant-numeric: tabular-nums;
+}
+
+.leaderboard-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border-radius: var(--radius-lg);
+    transition: all var(--duration-fast) var(--ease-out);
+    border: 1px solid var(--card-border);
+}
+.leaderboard-row:hover {
+    transform: translateX(3px);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Medal rows — gradient highlights */
+.leaderboard-row.rank-1 {
+    background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(255, 165, 0, 0.04));
+    border-color: rgba(255, 215, 0, 0.25);
+}
+.leaderboard-row.rank-2 {
+    background: linear-gradient(135deg, rgba(192, 192, 192, 0.08), rgba(169, 169, 169, 0.03));
+    border-color: rgba(192, 192, 192, 0.2);
+}
+.leaderboard-row.rank-3 {
+    background: linear-gradient(135deg, rgba(205, 127, 50, 0.08), rgba(184, 115, 51, 0.03));
+    border-color: rgba(205, 127, 50, 0.2);
+}
+.leaderboard-row.rank-me {
+    background: linear-gradient(135deg, rgba(100, 108, 255, 0.1), rgba(0, 166, 223, 0.05));
+    border: 2px solid rgba(100, 108, 255, 0.35);
+}
+
+.leaderboard-optin-btn {
+    padding: 12px 30px;
+    border-radius: var(--radius-lg);
+    border: none;
+    background: var(--gold-gradient);
+    color: #1a1d2e;
+    font-weight: 900;
+    font-size: 1em;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(255, 215, 0, 0.3);
+    transition: all var(--duration-normal) var(--ease-spring);
+}
+.leaderboard-optin-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 24px rgba(255, 215, 0, 0.4);
+}
+
+/* =============================
+   DAILY LOGIN ROULETTE
+   ============================= */
+.roulette-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    z-index: 99998;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 20px;
+    padding-top: 10vh; /* Position the modal higher up on the screen */
+}
+
+.roulette-card {
+    background: var(--card-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border-radius: var(--radius-xl);
+    padding: 35px;
+    max-width: 380px;
+    width: 100%;
+    text-align: center;
+    border: 1.5px solid var(--card-border);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+}
+
+.roulette-slot {
+    margin: 20px auto;
+    width: 140px;
+    height: 140px;
+    border-radius: var(--radius-xl);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s var(--ease-out);
+}
+.roulette-slot.revealed {
+    box-shadow: var(--shadow-lg);
+}
+
+.roulette-spin-btn {
+    padding: 14px 40px;
+    border-radius: var(--radius-lg);
+    border: none;
+    background: linear-gradient(135deg, #f59e0b, #ef4444);
+    color: #fff;
+    font-weight: 900;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 6px 24px rgba(245, 158, 11, 0.4);
+    transition: all var(--duration-normal) var(--ease-spring);
+    position: relative;
+    overflow: hidden;
+}
+.roulette-spin-btn::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    background-size: 200% 100%;
+    animation: shimmer 2s infinite linear;
+}
+.roulette-spin-btn:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 8px 30px rgba(245, 158, 11, 0.5);
+}
+.roulette-spin-btn:active {
+    transform: scale(0.96);
+}
+
+/* =============================
+   WEEKLY QUESTS
+   ============================= */
+.weekly-quests-container {
+    background: var(--panel-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    padding: 28px;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+    border: 1.5px solid var(--card-border);
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.weekly-quests-container h3 {
+    font-family: var(--font-display);
+    font-size: 1.3em;
+}
+
+.weekly-quest-track {
+    position: absolute;
+    top: 55%;
+    left: 5%;
+    right: 5%;
+    height: 12px;
+    background: var(--input-bg);
+    border-radius: var(--radius-full);
+    z-index: 0;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.weekly-quest-fill {
+    position: absolute;
+    top: 55%;
+    left: 5%;
+    height: 12px;
+    background: linear-gradient(90deg, var(--primary), var(--secondary, #9b59b6));
+    border-radius: var(--radius-full);
+    z-index: 1;
+    position: relative;
+}
+.weekly-quest-fill::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    background-size: 200% 100%;
+    animation: shimmer 2.5s infinite linear;
+}
+
+.chest-glow {
+    filter: drop-shadow(0 0 18px rgba(245, 158, 11, 0.7));
+    animation: chestBounce 1.5s ease-in-out infinite;
+}
+
+@keyframes chestBounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.chest-tap-badge {
+    background: linear-gradient(135deg, #f59e0b, #f97316);
+    color: #000;
+    padding: 4px 12px;
+    border-radius: var(--radius-full);
+    font-size: 0.8em;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 8px rgba(245, 158, 11, 0.4);
+    animation: chestBounce 1.2s ease-in-out infinite;
+}
+
+/* =============================
+   ACHIEVEMENT WALL
+   ============================= */
+.achievement-wall {
+    margin-bottom: 30px;
+    padding: 24px;
+    border-radius: var(--radius-xl);
+    background: var(--panel-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1.5px solid var(--card-border);
+}
+
+.achievement-wall h3 {
+    font-family: var(--font-display);
+}
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+}
+
+.achievement-badge {
+    aspect-ratio: 1;
+    border-radius: var(--radius-lg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: default;
+    transition: all var(--duration-normal) var(--ease-out);
+    position: relative;
+}
+.achievement-badge.unlocked {
+    animation: achievePopIn 0.5s var(--ease-spring);
+}
+.achievement-badge.unlocked:hover {
+    transform: scale(1.08);
+    z-index: 2;
+}
+.achievement-badge.locked {
+    opacity: 0.35;
+    filter: grayscale(0.8);
+}
+
+@keyframes achievePopIn {
+    0% { transform: scale(0.6) rotate(-10deg); opacity: 0; }
+    60% { transform: scale(1.1) rotate(3deg); }
+    100% { transform: scale(1) rotate(0); opacity: 1; }
+}
+
+/* =============================
+   EVOLUTION OVERLAY
+   ============================= */
+.evolution-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: background 1s ease;
+}
+
+.evolution-overlay.phase-dark {
+    background: #000;
+}
+.evolution-overlay.phase-reveal {
+    background: radial-gradient(circle, #1a1a2e, #000);
+}
+
+.evolution-aura {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, rgba(255, 215, 0, 0) 70%);
+    z-index: -1;
+    animation: evoAuraPulse 2s ease-in-out infinite;
+}
+
+@keyframes evoAuraPulse {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.6; }
+    50% { transform: translate(-50%, -50%) scale(1.3); opacity: 1; }
+}
+
+.evolution-title {
+    font-family: var(--font-display);
+    font-size: 2.8em;
+    text-shadow: 0 2px 15px rgba(0, 0, 0, 0.8);
+    color: #FFD700;
+    letter-spacing: 3px;
+}
+
+.evolution-confirm-btn {
+    font-size: 1.2em;
+    padding: 16px 44px;
+    border-radius: var(--radius-full);
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.5);
+    border: 2px solid #FFD700;
+    font-weight: 900;
+    background: linear-gradient(135deg, var(--primary), #9b59b6);
+    color: #fff;
+    cursor: pointer;
+    transition: all var(--duration-normal) var(--ease-spring);
+}
+.evolution-confirm-btn:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 6px 30px rgba(255, 215, 0, 0.6);
+}
+
+/* =============================
+   COMPANION AREA (BabyEagle zone)
+   ============================= */
+.companion-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 24px;
+    border-radius: var(--radius-xl);
+    background: var(--panel-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1.5px solid var(--card-border);
+    position: relative;
+    overflow: hidden;
+}
+.companion-area::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 80%, rgba(100, 108, 255, 0.04), transparent 60%);
+    pointer-events: none;
+}
+
+.companion-feed-btn {
+    padding: 10px 20px;
+    border-radius: var(--radius-full);
+    font-weight: 800;
+    font-size: 0.9em;
+    cursor: pointer;
+    transition: all var(--duration-fast) var(--ease-spring);
+    border: 1.5px solid var(--card-border);
+    background: var(--card-bg);
+    color: var(--text-primary);
+}
+.companion-feed-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+}
+.companion-feed-btn:disabled {
+    opacity: 0.4;
+    cursor: default;
+    transform: none;
+}
+
+/* Heart particles from petting */
+.heart-particle {
+    position: absolute;
+    font-size: 1.2em;
+    animation: heartFloat 1.5s ease-out forwards;
+    pointer-events: none;
+    z-index: 10;
+}
+@keyframes heartFloat {
+    0% { opacity: 1; transform: translateY(0) scale(0.5); }
+    50% { opacity: 1; transform: translateY(-30px) scale(1); }
+    100% { opacity: 0; transform: translateY(-60px) scale(0.7); }
+}
+
+/* =============================
+   STUDY HEATMAP
+   ============================= */
+.heatmap-container {
+    padding: 20px;
+    border-radius: var(--radius-xl);
+    background: var(--panel-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1.5px solid var(--card-border);
+    margin-bottom: 20px;
+}
+
+.heatmap-container h3 {
+    font-family: var(--font-display);
+}
+
+.heatmap-cell {
+    border-radius: 3px;
+    transition: all var(--duration-fast) var(--ease-out);
+}
+.heatmap-cell:hover {
+    transform: scale(1.5);
+    z-index: 5;
+    box-shadow: 0 0 8px currentColor;
+}
+
+/* =============================
+   FRIEND CHALLENGE
+   ============================= */
+.friend-challenge-card {
+    padding: 22px;
+    border-radius: var(--radius-xl);
+    background: var(--panel-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1.5px solid var(--card-border);
+    box-shadow: var(--shadow-xs);
+    margin-bottom: 20px;
+}
+
+.friend-challenge-card h3 {
+    font-family: var(--font-display);
+}
+
+/* =============================
+   PROGRESS BAR (universal)
+   ============================= */
+.progress-bar-container {
+    width: 100%;
+    height: 12px;
+    background: var(--input-bg);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+.progress-bar-fill {
+    height: 100%;
+    border-radius: var(--radius-full);
+    background: linear-gradient(90deg, var(--primary), var(--secondary, #9b59b6));
+    transition: width 0.8s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
+}
+.progress-bar-fill::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.25), transparent);
+    background-size: 200% 100%;
+    animation: shimmer 2.5s infinite linear;
+}
+
+/* =============================
+   WEEKLY SUMMARY BANNER
+   ============================= */
+.weekly-summary-banner {
+    padding: 22px;
+    border-radius: var(--radius-xl);
+    background: var(--panel-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1.5px solid var(--card-border);
+    box-shadow: var(--shadow-xs);
+    margin-bottom: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.weekly-summary-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary), #9b59b6, #f59e0b);
+    border-radius: var(--radius-full) var(--radius-full) 0 0;
+}
+
+/* =============================
+   TIER GLOW SYSTEM (for rewards)
+   ============================= */
+.tier-common    { box-shadow: 0 0 12px rgba(149, 165, 166, 0.25); }
+.tier-uncommon  { box-shadow: 0 0 16px rgba(52, 152, 219, 0.35); }
+.tier-rare      { box-shadow: 0 0 20px rgba(155, 89, 182, 0.45); }
+.tier-epic      { box-shadow: 0 0 25px rgba(245, 158, 11, 0.55); }
+.tier-legendary { box-shadow: 0 0 35px rgba(239, 68, 68, 0.6); }
+.tier-mythic    { box-shadow: 0 0 45px rgba(236, 72, 153, 0.8), 0 0 15px rgba(236, 72, 153, 0.4); }
+
+/* =============================
+   RANK BADGE (XP Level Section)
+   ============================= */
+.xp-rank-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 14px;
+    border-radius: var(--radius-full);
+    font-weight: 900;
+    font-size: 0.85em;
+    background: var(--panel-bg);
+    backdrop-filter: blur(4px);
+    border: 1.5px solid var(--card-border);
+}
+
+/* =============================
+   RESPONSIVE
+   ============================= */
+@media (max-width: 480px) {
+    .achievement-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 6px;
+    }
+    .leaderboard-card {
+        padding: 24px 18px;
+    }
+    .roulette-card {
+        padding: 28px 22px;
+    }
+    .weekly-quests-container {
+        padding: 20px;
+    }
+    .companion-area {
+        padding: 18px;
+    }
+}

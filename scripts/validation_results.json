@@ -1,0 +1,699 @@
+{
+  "total": 500,
+  "mismatches": [
+    {
+      "id": "n4_s_6",
+      "label": "N4 Syntax",
+      "display": "休(やす)みの日(ひ)は、音楽(おんがく)を聞(き)いたり ＿＿ ＿＿ ★ ＿＿ します。",
+      "dataAnswer": "を",
+      "geminiAnswer": "読(よ)んだり",
+      "confidence": "high",
+      "reason": "The sentence uses the 'たり～たりする' pattern to list activities. '音楽を聞いたり' (listen to music) sets the first part, and the second part should follow 'Noun + を + Verb (た-form) + り'. The correct sequence is '本を読んだり'."
+    },
+    {
+      "id": "n4_s_22",
+      "label": "N4 Syntax",
+      "display": "この ドアは ＿＿ ＿＿ ★ ＿＿ 。",
+      "dataAnswer": "閉(し)めて",
+      "geminiAnswer": "に",
+      "confidence": "high",
+      "reason": "The sentence forms 'このドアは完全に閉めてあります' (This door has been completely closed). '完全に' is an adverbial phrase modifying '閉めてあります'."
+    },
+    {
+      "id": "n4_s_36",
+      "label": "N4 Syntax",
+      "display": "明日(あした)は ＿＿ ＿＿ ★ ＿＿ しれません。",
+      "dataAnswer": "ふる",
+      "geminiAnswer": "かも",
+      "confidence": "high",
+      "reason": "The sentence structure is 'Noun が Verb(plain) かもしれません' to express possibility. The correct order is '雨(あめ) が 降(ふ)る かも しれません'. The star is at the 'かも' position."
+    },
+    {
+      "id": "n4_s_37",
+      "label": "N4 Syntax",
+      "display": "ニュースによると 明日(あした)は、＿＿ ＿＿ ★ ＿＿ そうです。",
+      "dataAnswer": "も",
+      "geminiAnswer": "寒(さむ)くなる",
+      "confidence": "high",
+      "reason": "The sentence expresses information heard from the news, using '〜そうです'. The comparison structure is 'Noun より も Verb' (more than Noun). The correct order is '今日(きょう) より も 寒(さむ)くなる そうです'. The star is at the '寒くなる' position."
+    },
+    {
+      "id": "n4_s_38",
+      "label": "N4 Syntax",
+      "display": "彼(かれ)は とても 正(ただ)しく、＿＿ ＿＿ ★ ＿＿ できます。",
+      "dataAnswer": "泳(およ)ぐ",
+      "geminiAnswer": "ことが",
+      "confidence": "high",
+      "reason": "The structure 'Verb(dictionary form) ことができる' expresses ability. The method 'Noun で' precedes the verb. The correct order is 'クロール で 泳(およ)ぐ ことが できます'. The star is at the 'ことが' position."
+    },
+    {
+      "id": "n4_s_41",
+      "label": "N4 Syntax",
+      "display": "＿＿ ＿＿ ★ ＿＿ よ。",
+      "dataAnswer": "いい",
+      "geminiAnswer": "です",
+      "confidence": "high",
+      "reason": "The pattern 'Verb(negative te-form) も いいです' means 'it's okay if you don't do Verb'. The correct order is '行(い)かなく ても いい です よ'. The star is at the 'です' position."
+    },
+    {
+      "id": "n4_s_43",
+      "label": "N4 Syntax",
+      "display": "私(わたし)は ＿＿ ＿＿ ★ ＿＿ ありません。",
+      "dataAnswer": "こと",
+      "geminiAnswer": "が",
+      "confidence": "high",
+      "reason": "The pattern 'Verb(ta-form) ことが ありません' means 'have not done Verb'. 'アメリカへ行った' describes the action. The correct order is 'アメリカへ 行(い)った こと が ありません'. The star is at the 'が' position."
+    },
+    {
+      "id": "n4_s_46",
+      "label": "N4 Syntax",
+      "display": "この ＿＿ ＿＿ ★ ＿＿ いいですよ。",
+      "dataAnswer": "つかって",
+      "geminiAnswer": "も",
+      "confidence": "high",
+      "reason": "The pattern 'Verb(te-form) も いいです' grants permission or indicates acceptability. 'この辞書は' sets the topic. The correct order is 'この 辞書(じしょ) は 使(つか)って も いいですよ'. The star is at the 'も' position."
+    },
+    {
+      "id": "n3_hono_001",
+      "label": "N3 Business",
+      "display": "【社内(しゃない)：相手(あいて)は部長(ぶちょう)】\n「部長(ぶちょう)、私(わたし)が昨日(きのう)提出(ていしゅつ",
+      "dataAnswer": "ご覧(らん)になりました",
+      "geminiAnswer": "ご覧になりました",
+      "confidence": "high",
+      "reason": "The speaker is asking the部長 (manager) if they saw the proposal. ご覧になる is the honorific form of 見る (to see) or 読む (to read), used for the actions of a superior."
+    },
+    {
+      "id": "n3_hono_002",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：取引先(とりひきさき)への電話(でんわ)】\n「明日(あす)は14時(じ)に、弊社(へいしゃ)のスタッ",
+      "dataAnswer": "参(まい)ります",
+      "geminiAnswer": "参ります",
+      "confidence": "high",
+      "reason": "The speaker is talking to a client (取引先) about their own company's staff (田中) going to the client's office. 参る is the humble form of 行く (to go) or 来る (to come), used for the actions of one's in-group when speaking to an out-group member."
+    },
+    {
+      "id": "n3_hono_004",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：取引先(とりひきさき)との会話(かいわ)】\n「弊社(へいしゃ)のシステム開発部(かいはつぶ)のリーダ",
+      "dataAnswer": "ご存(ぞん)じです",
+      "geminiAnswer": "ご存じです",
+      "confidence": "high",
+      "reason": "The speaker is asking a client (取引先) if they know a colleague (佐藤). ご存じです is the honorific form of 知っている (to know), used for the knowledge of the listener or a superior."
+    },
+    {
+      "id": "n3_hono_008",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：電話応対(でんわおうたい)での自己紹介(じこしょうかい)】\n「お電話(でんわ)ありがとうございます。",
+      "dataAnswer": "申(もう)します",
+      "geminiAnswer": "申します",
+      "confidence": "high",
+      "reason": "The speaker is introducing themselves to an external caller (社外). 申します is the humble form of 言う (to say), specifically used for stating one's name."
+    },
+    {
+      "id": "n3_hono_009",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：お客様(きゃくさま)へのアポイントメント】\n「その件(けん)について、より詳(くわ)しくお話(はなし",
+      "dataAnswer": "伺(うかが)い",
+      "geminiAnswer": "伺い",
+      "confidence": "high",
+      "reason": "The speaker wants to hear (お話を) more details from the client (お客様). 伺う is the humble form of 聞く (to hear/ask), used for the speaker's own action when speaking to a client/superior. 'お話を伺いたい' means 'I humbly want to hear what you have to say'."
+    },
+    {
+      "id": "n3_hono_010",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：会社(かいしゃ)にかかってきた電話(でんわ)の応対(おうたい)】\n「申(もう)し訳(わけ)ございませ",
+      "dataAnswer": "戻(もど)ります",
+      "geminiAnswer": "戻ります",
+      "confidence": "high",
+      "reason": "The speaker is talking to an external caller (社外) about a colleague (山田) returning. While there isn't a specific humble form for 戻る (to return) like 参る for 行く/来る, it is incorrect to use honorifics (お戻りになります, 戻られます) for an in-group member. Therefore, the polite form (masu-form) 戻ります is the most appropriate neutral-polite option when referring to an in-group member's action to an out-group member."
+    },
+    {
+      "id": "n3_hono_011",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：来客対応(らいきゃくたいおう)】\n「本日(ほんじつ)は暑(あつ)い中(なか)ありがとうございます。冷",
+      "dataAnswer": "お召(め)し上(あ)がりください",
+      "geminiAnswer": "お召し上がりください",
+      "confidence": "high",
+      "reason": "The speaker is offering tea to a client (来客) and inviting them to drink it. お召し上がりください is the honorific imperative form of 食べる (to eat) or 飲む (to drink), commonly used when offering food or drink to a superior or guest."
+    },
+    {
+      "id": "n3_hono_012",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：お客様(きゃくさま)に初(はじ)めて挨拶(あいさつ)する時(とき)】\n「初(はじ)めまして。A社(し",
+      "dataAnswer": "お目(め)にかかる",
+      "geminiAnswer": "お目にかかる",
+      "confidence": "high",
+      "reason": "The speaker is meeting a client (お客様) for the first time and expressing that it's an honor. お目にかかる is the humble form of 会う (to meet), used for the speaker's action of meeting a superior or client."
+    },
+    {
+      "id": "n3_hono_013",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：商談中(しょうだんちゅう)】\n「本日(ほんじつ)は、弊社(へいしゃ)が新(あたら)しく開発(かいはつ",
+      "dataAnswer": "お目(め)にかける",
+      "geminiAnswer": "お目にかける",
+      "confidence": "high",
+      "reason": "The speaker came to show a system to a client (社外). お目にかける is the humble form of 見せる (to show), used for the speaker's action of showing something to a superior or client."
+    },
+    {
+      "id": "n3_hono_015",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：来客対応(らいきゃくたいおう)】\n「大変(たいへん)恐(おそ)れ入(い)りますが、担当者(たんとうし",
+      "dataAnswer": "お待(ま)ち",
+      "geminiAnswer": "お待ち",
+      "confidence": "high",
+      "reason": "The speaker is asking a client (来客) to wait. お待ちいただく is a common and polite way to ask someone (a superior or client) to do something. The blank is part of the honorific request 'お待ちいただけますでしょうか' (Could you please wait?)."
+    },
+    {
+      "id": "n3_hono_016",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：お客様(きゃくさま)からのメールの返信(へんしん)】\n「昨日(きのう)お送(おく)りいただいたプロジ",
+      "dataAnswer": "拝読(はいどく)いたし",
+      "geminiAnswer": "拝読いたし",
+      "confidence": "high",
+      "reason": "拝読いたします is the humble expression for the speaker's action of reading, appropriate when addressing a customer."
+    },
+    {
+      "id": "n3_hono_017",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：電話応対(でんわおうたい)で不在(ふざい)の時(とき)】\n「あいにく山田(やまだ)は外出(がいしゅつ",
+      "dataAnswer": "申(もう)し伝(つた)え",
+      "geminiAnswer": "申し伝え",
+      "confidence": "high",
+      "reason": "申し伝える is a humble verb meaning 'to convey/tell,' used when the speaker (employee) informs an internal colleague (山田) about something from an external party (お客様)."
+    },
+    {
+      "id": "n3_hono_018",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：アパレル店(てん)やお客様(きゃくさま)との雑談(ざつだん)】\n「いつも素敵(すてき)なスーツを（　",
+      "dataAnswer": "お召(め)しになっています",
+      "geminiAnswer": "お召しになっています",
+      "confidence": "high",
+      "reason": "お召しになる is a respectful verb for 'to wear' (among other meanings), used for the listener's (お客様) action. 'お召しになっています' is the correct respectful progressive form."
+    },
+    {
+      "id": "n3_hono_019",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：メールの末尾(まつび)】\n「本件(ほんけん)に関(かん)してご不明(ふめい)な点(てん)がございまし",
+      "dataAnswer": "ご連絡(れんらく)ください",
+      "geminiAnswer": "ご連絡ください",
+      "confidence": "high",
+      "reason": "ご連絡ください is a standard polite request for the recipient (お客様) to contact the sender. The other options are either less polite, grammatically incorrect, or refer to the speaker's action."
+    },
+    {
+      "id": "n3_hono_020",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：オフィス見学(けんがく)の時(とき)】\n「本日(ほんじつ)はご来社(らいしゃ)いただきありがとうござ",
+      "dataAnswer": "ご案内(あんない)いたします",
+      "geminiAnswer": "ご案内いたします",
+      "confidence": "high",
+      "reason": "ご案内いたします is the humble expression for the speaker's (employee's) action of 'guiding,' appropriate when addressing a visitor (お客様)."
+    },
+    {
+      "id": "n3_hono_021",
+      "label": "N3 Business",
+      "display": "【社内(しゃない)：上司(じょうし)からの指示(しじ)に対(たい)して】\n「部長(ぶちょう)、明日の会議(かいぎ)の資料",
+      "dataAnswer": "承知(しょうち)いたしました",
+      "geminiAnswer": "承知いたしました",
+      "confidence": "high",
+      "reason": "承知いたしました is the most polite and humble way for an employee to acknowledge and accept an instruction from their superior."
+    },
+    {
+      "id": "n3_hono_022",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：お客様(きゃくさま)に意見(いけん)を聞(き)く】\n「弊社(へいしゃ)のこちらの新(あたら)しいプラ",
+      "dataAnswer": "考(かんが)えになります",
+      "geminiAnswer": "考えになります",
+      "confidence": "high",
+      "reason": "お考えになる is a respectful verb for 'to think,' used when asking for the listener's (佐藤様) opinion. 'どのようにお考えでしょうか' is a polite way to phrase the question."
+    },
+    {
+      "id": "n3_hono_023",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：お客様(きゃくさま)を部屋(へや)に通(とお)す】\n「どうぞ、こちらのソファーにお（　　　）ください",
+      "dataAnswer": "掛(か)け",
+      "geminiAnswer": "掛け",
+      "confidence": "high",
+      "reason": "お掛けください (おかけください) is a standard and polite way to invite a customer to sit down. (From 掛ける meaning 'to sit (oneself down)')."
+    },
+    {
+      "id": "n3_hono_024",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：商談中(しょうだんちゅう)に】\n「すみません、この新製品(しんせいひん)のデータについて、ひとつ（　",
+      "dataAnswer": "伺(うかが)って",
+      "geminiAnswer": "伺って",
+      "confidence": "high",
+      "reason": "伺う is a humble verb for 'to ask' or 'to visit.' 伺ってもよろしいでしょうか is a very polite and humble way for the speaker to ask a question to an external party."
+    },
+    {
+      "id": "n3_hono_026",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：お客様(きゃくさま)への電話(でんわ)】\n「ご注文(ちゅうもん)いただいた商品(しょうひん)は、明日",
+      "dataAnswer": "お届(とど)けいたします",
+      "geminiAnswer": "お届けいたします",
+      "confidence": "high",
+      "reason": "お届けいたします is the humble expression for the speaker's company's action of 'delivering,' appropriate when informing a customer."
+    },
+    {
+      "id": "n3_hono_027",
+      "label": "N3 Business",
+      "display": "【社内(しゃない)：上司(じょうし)に対(たい)して】\n「部長(ぶちょう)、お忙(いそが)しそうですね。何(なに)か私(",
+      "dataAnswer": "お手伝(てつだ)い",
+      "geminiAnswer": "お手伝い",
+      "confidence": "high",
+      "reason": "お手伝いできることはありませんか is a natural and polite way for an employee to offer help (お手伝いする) to their superior."
+    },
+    {
+      "id": "n3_hono_028",
+      "label": "N3 Business",
+      "display": "【社内(しゃない)：上司(じょうし)の備品(びひん)を使(つか)う時(とき)】\n「部長(ぶちょう)、申(もう)し訳(わけ",
+      "dataAnswer": "使(つか)わせていただいて",
+      "geminiAnswer": "使わせていただいて",
+      "confidence": "high",
+      "reason": "使わせていただいてもよろしいでしょうか is a polite and humble way for the speaker (employee) to ask for permission to use something from their boss."
+    },
+    {
+      "id": "n3_hono_029",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：店舗(てんぽ)でお客様(きゃくさま)に】\n「本日は弊社(へいしゃ)の製品(せいひん)を（　　　）、誠",
+      "dataAnswer": "お買(か)い上(あ)げいただき",
+      "geminiAnswer": "お買い上げいただき",
+      "confidence": "high",
+      "reason": "お買い上げいただく is a respectful expression for the customer's action of 'buying.' 'お買い上げいただきありがとうございます' is a standard phrase for thanking a customer for a purchase."
+    },
+    {
+      "id": "n3_hono_030",
+      "label": "N3 Business",
+      "display": "【社内(しゃない)：上司(じょうし)への連絡(れんらく)】\n「大変(たいへん)申(もう)し訳(わけ)ございません。熱(ね",
+      "dataAnswer": "休(やす)ませていただいて",
+      "geminiAnswer": "休ませていただいて",
+      "confidence": "high",
+      "reason": "休ませていただいてもよろしいでしょうか is a polite and humble way for an employee to request permission to take a day off from their superior."
+    },
+    {
+      "id": "n3_hono_032",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：重大(じゅうだい)なクレーム対応(たいおう)】\n「この度(たび)は多大(ただい)なるご迷惑(めいわく",
+      "dataAnswer": "お詫(わ)び申(もう)し上(あ)げます",
+      "geminiAnswer": "お詫び申し上げます",
+      "confidence": "high",
+      "reason": "「深くお詫び申し上げます」 is the most formal and humble way to apologize profoundly in a business setting, especially for a serious complaint."
+    },
+    {
+      "id": "n3_hono_033",
+      "label": "N3 Business",
+      "display": "【社内(しゃない)：上司(じょうし)に呼(よ)ばれた時(とき)】\n「部長(ぶちょう)、私(わたし)をお（　　　）でしょう",
+      "dataAnswer": "呼(よ)びになりました",
+      "geminiAnswer": "呼びになりました",
+      "confidence": "high",
+      "reason": "「お呼びになりました」 is the honorific past tense form of 「呼ぶ」, correctly used when asking a superior if they called you."
+    },
+    {
+      "id": "n3_hono_036",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：クッション言葉(ことば)・お客様(きゃくさま)に尋(たず)ねる】\n「（　　　）、お名前(なまえ)とご",
+      "dataAnswer": "恐(おそ)れ入(い)りますが",
+      "geminiAnswer": "恐れ入りますが",
+      "confidence": "high",
+      "reason": "「恐れ入りますが」 is a standard and highly polite cushion word used before making a request or asking a question to a customer."
+    },
+    {
+      "id": "n3_hono_037",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：お客様(きゃくさま)に作業(さぎょう)をお願(ねが)いする】\n「（　　　）、こちらの書類(しょるい)",
+      "dataAnswer": "お手数(てすう)をおかけしますが",
+      "geminiAnswer": "お手数をおかけしますが",
+      "confidence": "high",
+      "reason": "「お手数をおかけしますが」 is the most common and appropriate cushion word when asking a customer to perform a task that requires their effort or time."
+    },
+    {
+      "id": "n3_hono_039",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：お客様(きゃくさま)の連絡先(れんらくさき)を聞(き)く】\n「（　　　）、本件(ほんけん)について後",
+      "dataAnswer": "差(さ)し支(つか)えなければ",
+      "geminiAnswer": "差し支えなければ",
+      "confidence": "high",
+      "reason": "「差し支えなければ」 is a highly polite phrase meaning 'if it's not a problem/inconvenience for you,' commonly used when asking for personal or potentially sensitive information."
+    },
+    {
+      "id": "n3_hono_040",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：お客様(きゃくさま)が来社(らいしゃ)した時(とき)の第一声(だいいっせい)】\n「本日は（　　　）、",
+      "dataAnswer": "お忙(いそが)しいところ",
+      "geminiAnswer": "お忙しいところ",
+      "confidence": "high",
+      "reason": "「お忙しいところ」 is a standard polite phrase used to thank someone for taking the time to visit despite their busy schedule."
+    },
+    {
+      "id": "n3_hono_041",
+      "label": "N3 Business",
+      "display": "【社内(しゃない)：来社(らいしゃ)してくださったお客様(きゃくさま)へ】\n「本日は遠(とお)いところ、（　　　）。さっ",
+      "dataAnswer": "ご足労(そくろう)をおかけしました",
+      "geminiAnswer": "ご足労をおかけしました",
+      "confidence": "high",
+      "reason": "「ご足労をおかけしました」 is a highly polite expression to acknowledge and apologize for the trouble a customer took to travel a long distance to visit."
+    },
+    {
+      "id": "n3_hono_042",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：受付(うけつけ)でお客様(きゃくさま)を呼(よ)ぶ時(とき)】\n「大変(たいへん)（　　　）。担当(",
+      "dataAnswer": "お待(ま)たせいたしました",
+      "geminiAnswer": "お待たせいたしました",
+      "confidence": "high",
+      "reason": "「お待たせいたしました」 is the standard humble and polite apology for making someone wait."
+    },
+    {
+      "id": "n3_hono_043",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：メールで請求書(せいきゅうしょ)などのファイルをお送(おく)りする時(とき)】\n「本日(ほんじつ)、",
+      "dataAnswer": "ご査収(さしゅう)のほど",
+      "geminiAnswer": "ご査収のほど",
+      "confidence": "high",
+      "reason": "「ご査収のほどよろしくお願い申し上げます」 is a standard formal phrase in business emails when attaching documents (like invoices) that the recipient should check and handle."
+    },
+    {
+      "id": "n3_hono_045",
+      "label": "N3 Business",
+      "display": "【社外(しゃがい)：プロジェクトが成功(せいこう)して感謝(かんしゃ)を伝(つた)える時(とき)】\n「この度(たび)は弊",
+      "dataAnswer": "誠(まこと)にありがとうございます",
+      "geminiAnswer": "誠にありがとうございます",
+      "confidence": "high",
+      "reason": "「誠にありがとうございます」 is a very strong, sincere, and formal expression of gratitude, suitable for a significant contribution like comprehensive project support."
+    },
+    {
+      "id": "n2_gd_2",
+      "label": "N2 Grammar",
+      "display": "彼の態度から ___ 、私に腹を立てているのは明らかだ。",
+      "dataAnswer": "して",
+      "geminiAnswer": "みると",
+      "confidence": "high",
+      "reason": "「～から見ると」は「～という点から判断すると」という意味で、ある情報や状況を基にして判断を下す際に用いる。彼の態度を観察して腹を立てていると判断する、という文脈に適切です。"
+    },
+    {
+      "id": "n2_gd_30",
+      "label": "N2 Grammar",
+      "display": "彼の話し方から ___ 、外国人に違いない。",
+      "dataAnswer": "して",
+      "geminiAnswer": "見ると",
+      "confidence": "high",
+      "reason": "「～から見ると」 is a common expression used to make a judgment or inference based on observation, meaning 'judging from...' or 'looking at it from...'. It fits well with '話し方' (way of speaking) as a basis for judgment."
+    },
+    {
+      "id": "n2_s_1",
+      "label": "N2 Syntax",
+      "display": "この町は昔 ___ ___ ★ ___ 。",
+      "dataAnswer": "ずっと",
+      "geminiAnswer": "比べて",
+      "confidence": "high",
+      "reason": "The complete sentence should be 'この町は昔に比べてずっと便利になった。' (This town has become much more convenient compared to the past.) '比べて' is essential for comparison."
+    },
+    {
+      "id": "n2_s_2",
+      "label": "N2 Syntax",
+      "display": "どんなに ___ ___ ★ ___ 。",
+      "dataAnswer": "あきらめては",
+      "geminiAnswer": "途中で",
+      "confidence": "high",
+      "reason": "The complete sentence should be 'どんなに辛くても途中で諦めてはいけない。' (No matter how difficult it is, you must not give up halfway.) '途中で' means 'midway' or 'in the middle'."
+    },
+    {
+      "id": "n2_s_3",
+      "label": "N2 Syntax",
+      "display": "この薬はよく ___ ___ ★ ___ 。",
+      "dataAnswer": "副作用が",
+      "geminiAnswer": "半面",
+      "confidence": "high",
+      "reason": "The complete sentence should be 'この薬はよく効く半面、副作用が強い。' (While this medicine is very effective, on the other hand, it has strong side effects.) '～半面' is used to present two contrasting aspects of the same thing."
+    },
+    {
+      "id": "n2_s_4",
+      "label": "N2 Syntax",
+      "display": "山田さんの ___ ___ ★ ___ いない。",
+      "dataAnswer": "ほかに",
+      "geminiAnswer": "この件の",
+      "confidence": "high",
+      "reason": "The complete sentence should be '山田さんのほかに、この件の真相を知る者はいない。' (Besides Mr. Yamada, there is no one who knows the truth of this matter.) 'この件の' modifies '真相'."
+    },
+    {
+      "id": "n2_s_6",
+      "label": "N2 Syntax",
+      "display": "いくら___ ___ ★ ___ 。",
+      "dataAnswer": "寝る",
+      "geminiAnswer": "職場では",
+      "confidence": "high",
+      "reason": "The complete sentence should be 'いくら疲れていても、職場では寝るわけにはいかない。' (No matter how tired you are, you cannot sleep at work.) '職場では' specifies the location where sleeping is not permissible."
+    },
+    {
+      "id": "n2_s_8",
+      "label": "N2 Syntax",
+      "display": "こんな結果に___ ___ ★ ___ 。",
+      "dataAnswer": "やらなきゃ",
+      "geminiAnswer": "くらいなら",
+      "confidence": "high",
+      "reason": "The complete sentence should be 'こんな結果になるくらいなら、やらなきゃよかった。' (If it was going to end up like this, I wish I hadn't done it.) '～くらいなら' expresses a strong preference for not doing something, given a certain outcome."
+    },
+    {
+      "id": "n2_s_9",
+      "label": "N2 Syntax",
+      "display": "あの人は___ ___ ★ ___ 嘘をついた。",
+      "dataAnswer": "顔をして",
+      "geminiAnswer": "平気な",
+      "confidence": "high",
+      "reason": "The complete sentence should be 'あの人はいかにも平気な顔をして嘘をついた。' (That person told a lie with a completely nonchalant face.) 'いかにも～な顔をして' describes putting on a certain kind of facial expression."
+    },
+    {
+      "id": "n2_s_10",
+      "label": "N2 Syntax",
+      "display": "その話は___ ___ ★ ___ つもりだ。",
+      "dataAnswer": "ことにする",
+      "geminiAnswer": "聞かなかった",
+      "confidence": "high",
+      "reason": "The complete sentence should be 'その話は最初から聞かなかったことにするつもりだ。' (I intend to pretend that I didn't hear that story from the beginning.) 'Vたことにする' means 'to pretend that V happened' or 'to make it as if V happened'."
+    },
+    {
+      "id": "n2_s_11",
+      "label": "N2 Syntax",
+      "display": "少しでも___ ___ ★ ___ 。",
+      "dataAnswer": "解決策を",
+      "geminiAnswer": "見つける",
+      "confidence": "high",
+      "reason": "The most natural and grammatically correct sentence is '少しでも早く解決策を見つけるべきだ。' (We should find a solution as quickly as possible.) The sequence is '早く', '解決策を', '見つける', 'べきだ'. With the star at the third position, '見つける' is the correct choice."
+    },
+    {
+      "id": "n2_s_12",
+      "label": "N2 Syntax",
+      "display": "この病気は___ ___ ★ ___ 。",
+      "dataAnswer": "すぐには治る",
+      "geminiAnswer": "ものではない",
+      "confidence": "high",
+      "reason": "The sentence uses the N2 grammar pattern 'Vるものではない' meaning 'it's not something that...'. The full sentence is 'この病気はかかったらすぐには治るものではない。' (This disease, once contracted, is not something that heals quickly.) The sequence is 'かかったら', 'すぐには治る', 'ものではない'. The star is at the third position."
+    },
+    {
+      "id": "n2_s_13",
+      "label": "N2 Syntax",
+      "display": "彼の___ ___ ★ ___ 。",
+      "dataAnswer": "言葉を",
+      "geminiAnswer": "ばかりに",
+      "confidence": "high",
+      "reason": "The sentence uses the N2 grammar pattern 'Vたばかりに' meaning 'because of (doing V), a negative result occurred'. The full sentence is '彼の言葉を信じたばかりに大失敗をした。' (Because I believed his words, I made a huge mistake.) The sequence is '言葉を', '信じた', 'ばかりに', '大失敗をした'. The star is at the third position."
+    },
+    {
+      "id": "n2_s_15",
+      "label": "N2 Syntax",
+      "display": "彼は___ ___ ★ ___ 話し始めた。",
+      "dataAnswer": "知って",
+      "geminiAnswer": "いるか",
+      "confidence": "high",
+      "reason": "The sentence uses the N2 grammar pattern 'Vる/Vているかのように' meaning 'as if V'. The full sentence is '彼はすべてを知っているかのように話し始めた。' (He started talking as if he knew everything.) The sequence is 'すべてを', '知って', 'いるか', 'ように'. The star is at the third position."
+    },
+    {
+      "id": "n2_s_17",
+      "label": "N2 Syntax",
+      "display": "あのチームは___ ___ ★ ___ 。",
+      "dataAnswer": "負けて",
+      "geminiAnswer": "ばかり",
+      "confidence": "high",
+      "reason": "The sentence uses the N2 grammar pattern 'Vてばかりいる' meaning 'always doing V / doing nothing but V (often with a negative nuance)'. The full sentence is 'あのチームは試合に負けてばかりいる。' (That team is always losing games.) The sequence is '試合に', '負けて', 'ばかり', 'いる'. The star is at the third position."
+    },
+    {
+      "id": "n2_s_19",
+      "label": "N2 Syntax",
+      "display": "彼は___ ___ ★ ___ なかった。",
+      "dataAnswer": "泣け",
+      "geminiAnswer": "どうしても",
+      "confidence": "high",
+      "reason": "The sentence uses the N2 grammar pattern 'VようにもVられない' meaning 'even if one wants to V, one cannot'. 'どうしても' emphasizes the impossibility. The full sentence is '彼は悲しくて泣こうにもどうしても泣けなかった。' (He was so sad that even if he wanted to cry, he absolutely couldn't.) The sequence is '悲しくて', '泣こうにも', 'どうしても', '泣け'. The star is at the third position."
+    },
+    {
+      "id": "n2_s_22",
+      "label": "N2 Syntax",
+      "display": "彼が___ ___ ★ ___ しょうがない。",
+      "dataAnswer": "何と",
+      "geminiAnswer": "気になって",
+      "confidence": "high",
+      "reason": "The sentence uses the N2 grammar pattern 'Vてしょうがない' meaning 'cannot help but V'. '何と言うか気になる' is a common expression meaning 'to be curious/anxious about what someone will say'. The full sentence is '彼が何と言うか気になってしょうがない。' (I can't help but be anxious about what he will say.) The sequence is '何と', '言うか', '気になって', 'しょうがない'. The star is at the third position."
+    },
+    {
+      "id": "n2_s_23",
+      "label": "N2 Syntax",
+      "display": "もう___ ___ ★ ___ しかない。",
+      "dataAnswer": "頑張る",
+      "geminiAnswer": "からには",
+      "confidence": "high",
+      "reason": "The sentence uses the N2 grammar pattern 'Vると決めたからには...しかない' meaning 'now that one has decided to V, there is no choice but to...'. The full sentence is 'もうやるぞと決めたからには頑張るしかない。' (Now that I've decided 'I'm going to do it!', I have no choice but to do my best.) The sequence is 'やるぞと', '決めた', 'からには', '頑張る'. The star is at the third position."
+    },
+    {
+      "id": "n2_s_26",
+      "label": "N2 Syntax",
+      "display": "そのニュースは___ ___ ★ ___ 広まった。",
+      "dataAnswer": "話題として",
+      "geminiAnswer": "大きな",
+      "confidence": "high",
+      "reason": "The complete sentence is 'そのニュースは日本中に瞬く間に大きな話題として広まった。' The phrase '大きな話題として' (as a big topic) is a common and natural construction. The order around the ★ is '日本中に 瞬く間に ★ 話題として', making '大きな' the element at the star."
+    },
+    {
+      "id": "n2_s_29",
+      "label": "N2 Syntax",
+      "display": "たとえ___ ___ ★ ___ 諦めません。",
+      "dataAnswer": "絶対",
+      "geminiAnswer": "私は",
+      "confidence": "high",
+      "reason": "The grammar pattern 'たとえ～ても' means 'even if...'. '絶対～ない' means 'absolutely not'. The complete sentence is 'たとえ失敗しても私は絶対諦めません。' (Even if I fail, I will absolutely not give up). The order around the ★ is '失敗 しても ★ 絶対', making '私は' the element at the star."
+    },
+    {
+      "id": "n1_p_6",
+      "label": "N1 Particles",
+      "display": "悪天候 ___ 、試合は強行された。",
+      "dataAnswer": "をものともせず",
+      "geminiAnswer": "にかまわず",
+      "confidence": "high",
+      "reason": "「～にかまわず」は、「～を気にせずに、～を無視して」という意味を表します。悪天候という状況を気にせず、試合が強行されたという文脈に自然です。「をものともせず」も似た意味ですが、より困難を乗り越える英雄的なニュアンスがあるのに対し、「にかまわず」は単に気にしない、無視して行動するという点で、より一般的です。"
+    },
+    {
+      "id": "n1_p_16",
+      "label": "N1 Particles",
+      "display": "あんなミスをするとは、プロ ___ あるまじき行為だ。",
+      "dataAnswer": "に",
+      "geminiAnswer": "として",
+      "confidence": "high",
+      "reason": "「Nとしてあるまじき行為」 is a common phrase meaning 'an act unbecoming of N' or 'unfit for a N'."
+    },
+    {
+      "id": "n1_p_23",
+      "label": "N1 Particles",
+      "display": "あんな高いもの、私 ___ 買えない。",
+      "dataAnswer": "になんか",
+      "geminiAnswer": "にさえ",
+      "confidence": "high",
+      "reason": "「にさえ」 means 'even to/for (someone/something)'. When used with a negative, it emphasizes that even the person/thing in question cannot do it, implying extreme difficulty."
+    },
+    {
+      "id": "n1_s_2",
+      "label": "N1 Syntax",
+      "display": "環境問題の解決には、国民一人一人の ___ ___ ★ ___ 不可欠である。",
+      "dataAnswer": "協力が",
+      "geminiAnswer": "意識と",
+      "confidence": "high",
+      "reason": "「国民一人一人の意識と協力が不可欠である」という自然な文を形成する。「環境問題の解決には、国民一人一人の意識と協力が不可欠である。」1.国民 2.一人一人の 3.意識と 4.協力が。"
+    },
+    {
+      "id": "n1_s_3",
+      "label": "N1 Syntax",
+      "display": "この程度の失敗で落ち込む ___ ___ ★ ___ 待っている。",
+      "dataAnswer": "には",
+      "geminiAnswer": "次の",
+      "confidence": "high",
+      "reason": "「この程度の失敗で落ち込むにはあたらない、次のチャンスが待っている」という自然な文を形成する。熟語「～にはあたらない」を使う。「この程度の失敗で落ち込むにはあたらない、次のチャンスが待っている。」1.には 2.あたらない、 3.次の 4.チャンスが。"
+    },
+    {
+      "id": "n1_s_5",
+      "label": "N1 Syntax",
+      "display": "彼の実力から ___ ___ ★ ___ 優勝は確実だろう。",
+      "dataAnswer": "すれば、",
+      "geminiAnswer": "確実だろう",
+      "confidence": "medium",
+      "reason": "「彼の実力からすれば、優勝は確実だろう」という文が最も自然。これも4つの選択肢に対して3つの必須要素（A, B, C）があるため、選択肢D「して」が余る。最も自然な文の構造を優先し、「彼の実力からすれば、優勝は確実だろう。」1.すれば、 2.優勝は 3.確実だろう。★は3番目の「確実だろう」。"
+    },
+    {
+      "id": "n1_s_6",
+      "label": "N1 Syntax",
+      "display": "こんなくだらない噂、信じる ___ ___ ★ ___ 。",
+      "dataAnswer": "人がいる",
+      "geminiAnswer": "はずがない",
+      "confidence": "medium",
+      "reason": "「こんなくだらない噂、信じるはずがない」または「信じるわけがない」という表現が自然。「信じる人がいるはずがない」という文を形成すると、1.信じる 2.人がいる 3.はずがない。この場合、★は3番目の「はずがない」。もう一方の「わけがない」も意味は通るが、ここでは「はずがない」を選択する。"
+    },
+    {
+      "id": "n1_s_7",
+      "label": "N1 Syntax",
+      "display": "社長の決定と ___ ___ ★ ___ 従わざるを得ない。",
+      "dataAnswer": "あれば、",
+      "geminiAnswer": "得ない",
+      "confidence": "medium",
+      "reason": "「社長の決定とあれば、従わざるを得ない」という文が最も自然。ここでも選択肢に「社長の決定と」が重複している。最も自然な文の構造を優先する。「社長の決定とあれば、従わざるを得ない。」1.あれば、 2.従わざるを 3.得ない。★は3番目の「得ない」。"
+    },
+    {
+      "id": "n1_s_8",
+      "label": "N1 Syntax",
+      "display": "努力したからと ___ ___ ★ ___ 必ずしも成功するとは限らない。",
+      "dataAnswer": "いって、",
+      "geminiAnswer": "成功するとは限らない",
+      "confidence": "medium",
+      "reason": "「努力したからといって、必ずしも成功するとは限らない」という文が最も自然。ここでも選択肢に「努力したからと」が重複している。最も自然な文の構造を優先する。「努力したからといって、必ずしも成功するとは限らない。」1.いって、 2.必ずしも 3.成功するとは限らない。★は3番目の「成功するとは限らない」。"
+    },
+    {
+      "id": "n1_s_9",
+      "label": "N1 Syntax",
+      "display": "お金が ___ ___ ★ ___ 幸せになれるわけではない。",
+      "dataAnswer": "幸せに",
+      "geminiAnswer": "なれる",
+      "confidence": "high",
+      "reason": "「お金があれば幸せになれるわけではない」という自然な文を形成する。「お金があれば幸せになれるわけではない。」1.あれば 2.幸せに 3.なれる 4.わけではない。"
+    },
+    {
+      "id": "n1_s_10",
+      "label": "N1 Syntax",
+      "display": "彼の才能 ___ ___ ★ ___ もはや誰も疑いを持つ者はいない。",
+      "dataAnswer": "に関して",
+      "geminiAnswer": "疑いを",
+      "confidence": "medium",
+      "reason": "「彼の才能に関して、誰も疑いを持つ者はもはやいない」という文が最も自然。問題文の「もはや誰も疑いを持つ者はいない」の一部が選択肢に含まれているため混乱しやすいが、最も自然な順序は「彼の才能に関して、誰も疑いを持つ者はもはやいない」となる。1.に関して 2.誰も 3.疑いを 4.持つ者は。★は3番目の「疑いを」。"
+    },
+    {
+      "id": "n1_s_26",
+      "label": "N1 Syntax",
+      "display": "経験の ___ ___ ★ ___ やる気のある方を求めます。",
+      "dataAnswer": "問わず",
+      "geminiAnswer": "とにかく",
+      "confidence": "high",
+      "reason": "The sentence forms '経験の有無を問わず、とにかく熱意とやる気のある方を求めます。' (Regardless of experience, above all, we seek motivated individuals with passion and drive.) The phrase '経験の有無を問わず' is a common N1 pattern. 'とにかく' (above all/anyway) naturally precedes '熱意とやる気のある方' to emphasize the most important requirement."
+    },
+    {
+      "id": "n1_s_27",
+      "label": "N1 Syntax",
+      "display": "どんなに困難な状況 ___ ___ ★ ___ 最後まで諦めない。",
+      "dataAnswer": "あろうとも",
+      "geminiAnswer": "私は",
+      "confidence": "high",
+      "reason": "The sentence forms 'どんなに困難な状況であろうとも、私は決して最後まで諦めない。' (No matter how difficult the situation may be, I will never give up until the end.) The grammar pattern 'どんなに～であろうとも' means 'no matter how ~ it may be'. '私は' clearly functions as the subject, followed by the adverb '決して' (never)."
+    },
+    {
+      "id": "n1_s_29",
+      "label": "N1 Syntax",
+      "display": "彼の病気は深刻で、 ___ ___ ★ ___ を余儀なくされている。",
+      "dataAnswer": "長期の",
+      "geminiAnswer": "休職という",
+      "confidence": "medium",
+      "reason": "The sentence forms '彼の病気は深刻で、仕事の長期の休職という選択を余儀なくされている。' (His illness is serious, and he is forced to take the option of long-term leave from work.) The core phrase is '休職という選択' (the choice of taking a leave of absence). '長期の' modifies '休職', and '仕事の' specifies the '休職' is 'from work'. The most logical sequence is '仕事の 長期の 休職という 選択'."
+    },
+    {
+      "id": "n1_s_30",
+      "label": "N1 Syntax",
+      "display": "こんな大役を任されるとは、光栄の ___ ___ ★ ___ 。",
+      "dataAnswer": "で",
+      "geminiAnswer": "身が引き締まる",
+      "confidence": "high",
+      "reason": "The sentence forms 'こんな大役を任されるとは、光栄の至りで、身が引き締まる思いだ。' (To be entrusted with such an important role, it's the greatest honor, and I feel a sense of solemn responsibility.) '光栄の至り' is a fixed idiom meaning 'the utmost honor'. '身が引き締まる思いだ' is also a common idiom meaning 'to feel a sense of solemn responsibility'. The conjunction 'で' connects the two expressions."
+    }
+  ],
+  "timestamp": "2026-05-10T09:39:02.357Z"
+}

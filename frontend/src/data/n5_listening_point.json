@@ -1,0 +1,468 @@
+[
+  {
+    "id": "n5_listening_point_001",
+    "category": "mock_exam",
+    "subCategory": "listening",
+    "audioUrl": "/assets/audio/n5_listening_point_001.mp3",
+    "imageUrl": "/assets/images/n5_point_001_v2.png",
+    "question": "男の人と女の人が話しています。山田さんはどの人ですか。",
+    "script": [
+      {
+        "speaker": "narrator",
+        "text": "男の人と女の人が話しています。山田さんはどの人ですか。"
+      },
+      {
+        "speaker": "male",
+        "text": "あの眼鏡をかけている人は誰ですか。"
+      },
+      {
+        "speaker": "female",
+        "text": "山田さんですよ。"
+      },
+      {
+        "speaker": "narrator",
+        "text": "山田さんはどの人ですか。"
+      }
+    ],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "山田さんは眼鏡をかけています。",
+    "hint_keyword": "眼鏡をかけている"
+  },
+  {
+    "id": "n5_listening_point_002",
+    "category": "mock_exam",
+    "subCategory": "listening",
+    "audioUrl": "/assets/audio/n5_listening_point_002.mp3",
+    "imageUrl": "/assets/images/n5_point_002_v2.png",
+    "question": "男の人と女の人がカバンを見ています。女の人が買うカバンはどれですか。",
+    "script": [
+      {
+        "speaker": "narrator",
+        "text": "男の人と女の人がカバンを見ています。女の人のカバンはどれですか。"
+      },
+      {
+        "speaker": "male",
+        "text": "あ、この黒いカバン、いいね。"
+      },
+      {
+        "speaker": "female",
+        "text": "うーん、私は黒より白いカバンがいいな。"
+      },
+      {
+        "speaker": "male",
+        "text": "じゃあ、この白いのはどう？大きいよ。"
+      },
+      {
+        "speaker": "female",
+        "text": "もう少し可愛いのがいいな。あ、あれがいい！リボンがついてるカバン。"
+      },
+      {
+        "speaker": "male",
+        "text": "なるほど、リボンがついている白いカバンだね。"
+      },
+      {
+        "speaker": "narrator",
+        "text": "女の人のカバンはどれですか。"
+      }
+    ],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "女の人のカバンは、白くて、リボンがついています。",
+    "hint_keyword": "リボンがついている白いカバンだね"
+  },
+  {
+    "id": "n5_listening_point_003",
+    "category": "mock_exam",
+    "subCategory": "listening",
+    "audioUrl": "/assets/audio/n5_listening_point_003.mp3",
+    "imageUrl": "/assets/images/n5_point_003_v2.png",
+    "question": "男の人と女の人が犬を見ています。男の人の犬はどれですか。",
+    "script": [
+      {
+        "speaker": "narrator",
+        "text": "男の人と女の人が犬を見ています。男の人の犬はどれですか。"
+      },
+      {
+        "speaker": "female",
+        "text": "わあ、犬がたくさんいますね。山田さんの犬はどれですか。あの走っている犬ですか。"
+      },
+      {
+        "speaker": "male",
+        "text": "いえ、私の犬は走るのが嫌いなんです。"
+      },
+      {
+        "speaker": "female",
+        "text": "じゃあ、あそこでボールで遊んでいる犬ですか。"
+      },
+      {
+        "speaker": "male",
+        "text": "いえ、遊んでいません。木の下で寝ている犬です。"
+      },
+      {
+        "speaker": "female",
+        "text": "ああ、あの寝ている犬ですね。可愛いですね。"
+      },
+      {
+        "speaker": "narrator",
+        "text": "男の人の犬はどれですか。"
+      }
+    ],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "1",
+    "explanation": "男の人の犬は、木の下で寝ています。",
+    "hint_keyword": "木の下で寝ている犬です"
+  },
+  {
+    "id": "n5_listening_point_004",
+    "category": "mock_exam",
+    "subCategory": "listening",
+    "audioUrl": "/assets/audio/n5_listening_point_004.mp3",
+    "imageUrl": "/assets/images/n5_point_004_v3.png",
+    "question": "お店で男の人がケーキを買います。男の人が買うケーキはどれですか。",
+    "script": [
+      {
+        "speaker": "narrator",
+        "text": "お店で男の人がケーキを買います。男の人が買うケーキはどれですか。"
+      },
+      {
+        "speaker": "male",
+        "text": "すみません、チョコレートケーキを一つください。"
+      },
+      {
+        "speaker": "female",
+        "text": "はい。チョコレートケーキは２つあります。丸いケーキと四角いケーキです。"
+      },
+      {
+        "speaker": "male",
+        "text": "うーん。丸いケーキにはイチゴが乗っていますね。"
+      },
+      {
+        "speaker": "female",
+        "text": "はい。四角いケーキには何も乗っていません。"
+      },
+      {
+        "speaker": "male",
+        "text": "じゃあ、イチゴがない方をお願いします。四角いケーキです。"
+      },
+      {
+        "speaker": "female",
+        "text": "かしこまりました。"
+      },
+      {
+        "speaker": "narrator",
+        "text": "男の人が買うケーキはどれですか。"
+      }
+    ],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "男の人は、四角いチョコレートのケーキを買います。",
+    "hint_keyword": "四角いケーキです"
+  },
+  {
+    "id": "n5_listening_point_005",
+    "category": "mock_exam",
+    "subCategory": "listening",
+    "audioUrl": "/assets/audio/n5_listening_point_005.mp3",
+    "imageUrl": "/assets/images/n5_point_005_v2.png",
+    "question": "男の学生と女の学生が話しています。男の学生のノートはどれですか。",
+    "script": [
+      {
+        "speaker": "narrator",
+        "text": "男の学生と女の学生が話しています。男の学生が借りるノートはどれですか。"
+      },
+      {
+        "speaker": "male",
+        "text": "あ、しまった。ノートを忘れました。"
+      },
+      {
+        "speaker": "female",
+        "text": "え？じゃあ、私のノートを貸しましょうか。どれがいいですか？"
+      },
+      {
+        "speaker": "male",
+        "text": "すみません。たくさん書くので、厚いノートがいいです。"
+      },
+      {
+        "speaker": "female",
+        "text": "厚いノートですね。星の絵と、花の絵がありますよ。"
+      },
+      {
+        "speaker": "male",
+        "text": "花の絵のノートをお願いします。"
+      },
+      {
+        "speaker": "narrator",
+        "text": "男の学生のノートはどれですか。"
+      }
+    ],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "男の学生のノートは、厚くて、花の絵が描いてあります。",
+    "hint_keyword": "花の絵のノートをお願いします"
+  },
+  {
+    "id": "n5_listening_point_006",
+    "category": "mock_exam",
+    "subCategory": "listening",
+    "audioUrl": "/assets/audio/n5_listening_point_006.mp3",
+    "imageUrl": "/assets/images/n5_point_006_v2.png",
+    "question": "男の人と女の人が写真を見ています。女の人の妹はどの人ですか。",
+    "script": [
+      {
+        "speaker": "narrator",
+        "text": "男の人と女の人が写真を見ています。女の人の妹はどの人ですか。"
+      },
+      {
+        "speaker": "male",
+        "text": "これ、家族の写真ですか？"
+      },
+      {
+        "speaker": "female",
+        "text": "はい。これが妹です。"
+      },
+      {
+        "speaker": "male",
+        "text": "妹さんは、このズボンをはいている人ですか。"
+      },
+      {
+        "speaker": "female",
+        "text": "いえ、妹はスカートをはいています。"
+      },
+      {
+        "speaker": "male",
+        "text": "あ、スカートをはいている人ですね。眼鏡をかけていますか。"
+      },
+      {
+        "speaker": "female",
+        "text": "いえ、眼鏡はかけていません。帽子をかぶっています。"
+      },
+      {
+        "speaker": "narrator",
+        "text": "女の人の妹はどの人ですか。"
+      }
+    ],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "女の人の妹は、帽子をかぶって、スカートをはいています。",
+    "hint_keyword": "帽子をかぶっています"
+  },
+  {
+    "id": "n5_listening_point_007",
+    "category": "mock_exam",
+    "subCategory": "listening",
+    "audioUrl": "/assets/audio/n5_listening_point_007.mp3",
+    "imageUrl": "/assets/images/n5_point_007_v3.png",
+    "question": "先生が学生に話しています。学生は明日、どの本を読みますか。",
+    "script": [
+      {
+        "speaker": "narrator",
+        "text": "先生が学生に話しています。学生は明日、どの本を読みますか。"
+      },
+      {
+        "speaker": "male",
+        "text": "えー、明日の授業では本を読みます。ええと、大きい本じゃなくて、小さい本です。"
+      },
+      {
+        "speaker": "female",
+        "text": "先生、小さい辞書ですか。小さい教科書ですか。"
+      },
+      {
+        "speaker": "male",
+        "text": "辞書です。辞書は厚い辞書と薄い辞書がありますが、明日は薄い辞書を読みます。厚い辞書は来週使います。"
+      },
+      {
+        "speaker": "narrator",
+        "text": "学生は明日、どの本を読みますか。"
+      }
+    ],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "1",
+    "explanation": "明日は、薄い辞書を読みます。",
+    "hint_keyword": "薄い辞書を読みます"
+  },
+  {
+    "id": "n5_listening_point_008",
+    "category": "mock_exam",
+    "subCategory": "listening",
+    "audioUrl": "/assets/audio/n5_listening_point_008.mp3",
+    "imageUrl": "/assets/images/n5_point_008_v3.png",
+    "question": "女の人と男の人が部屋の掃除をしています。テレビはどこに置きますか。",
+    "script": [
+      {
+        "speaker": "narrator",
+        "text": "女の人と男の人が部屋の掃除をしています。テレビはどこに置きますか。"
+      },
+      {
+        "speaker": "female",
+        "text": "テレビはどこに置きましょうか。窓の前に置きますか。"
+      },
+      {
+        "speaker": "male",
+        "text": "窓の前は明るいですから、見にくいですよ。"
+      },
+      {
+        "speaker": "female",
+        "text": "じゃあ、ベッドの横はどうですか。"
+      },
+      {
+        "speaker": "male",
+        "text": "うーん、それより、ドアの横がいいです。"
+      },
+      {
+        "speaker": "female",
+        "text": "ドアの横ですね。わかりました。そこに置きましょう。"
+      },
+      {
+        "speaker": "narrator",
+        "text": "テレビはどこに置きますか。"
+      }
+    ],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "テレビは、ドアの横に置きます。",
+    "hint_keyword": "ドアの横がいいです"
+  },
+  {
+    "id": "n5_listening_point_009",
+    "category": "mock_exam",
+    "subCategory": "listening",
+    "audioUrl": "/assets/audio/n5_listening_point_009.mp3",
+    "imageUrl": "/assets/images/n5_point_009_v2.png",
+    "question": "男の人と女の人が傘を見ています。男の人が買う傘はどれですか。",
+    "script": [
+      {
+        "speaker": "narrator",
+        "text": "男の人と女の人が傘を見ています。男の人が買う傘はどれですか。"
+      },
+      {
+        "speaker": "male",
+        "text": "雨が降ってきましたね。傘を買います。"
+      },
+      {
+        "speaker": "female",
+        "text": "長い傘と短い傘がありますよ。"
+      },
+      {
+        "speaker": "male",
+        "text": "カバンに入れたいですから、短い傘がいいです。"
+      },
+      {
+        "speaker": "female",
+        "text": "短い傘は、白と黒があります。"
+      },
+      {
+        "speaker": "male",
+        "text": "私のカバンは黒ですから、傘も黒にします。"
+      },
+      {
+        "speaker": "female",
+        "text": "いいですね。"
+      },
+      {
+        "speaker": "narrator",
+        "text": "男の人が買う傘はどれですか。"
+      }
+    ],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "男の人は、黒い折りたたみ傘（短い傘）を買います。",
+    "hint_keyword": "傘も黒にします"
+  },
+  {
+    "id": "n5_listening_point_010",
+    "category": "mock_exam",
+    "subCategory": "listening",
+    "audioUrl": "/assets/audio/n5_listening_point_010.mp3",
+    "imageUrl": "/assets/images/n5_point_010_v3.png",
+    "question": "男の人が駅員と話しています。男の人が乗る電車はどれですか。",
+    "script": [
+      {
+        "speaker": "narrator",
+        "text": "男の人が駅員と話しています。男の人が乗る電車はどれですか。"
+      },
+      {
+        "speaker": "male",
+        "text": "すみません。東京に行く電車はどれですか。"
+      },
+      {
+        "speaker": "female",
+        "text": "東京行きですね。一番早い電車は9時ちょうどに出発します。"
+      },
+      {
+        "speaker": "male",
+        "text": "9時ですか。もう時間がないですね。"
+      },
+      {
+        "speaker": "female",
+        "text": "次の電車は9時15分です。その次は9時半です。"
+      },
+      {
+        "speaker": "male",
+        "text": "じゃあ、9時15分の電車に乗ります。"
+      },
+      {
+        "speaker": "female",
+        "text": "わかりました。"
+      },
+      {
+        "speaker": "narrator",
+        "text": "男の人が乗る電車はどれですか。"
+      }
+    ],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "男の人が乗る電車は、9時15分に出発します。",
+    "hint_keyword": "9時15分の電車に乗ります"
+  }
+]

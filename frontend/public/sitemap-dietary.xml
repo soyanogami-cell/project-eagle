@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/vegan</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/vegan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/vegan-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/vegan" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/vegan-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/vegan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/vegan-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/vegan" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/dashi</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/dashi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/dashi-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/dashi" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/dashi-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/dashi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/dashi-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/dashi" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/halal</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/halal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/halal-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/halal" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/halal-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/halal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/halal-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/halal" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/soba-allergy</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/soba-allergy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/soba-allergy-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/soba-allergy" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/soba-allergy-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/soba-allergy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/soba-allergy-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/soba-allergy" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/gluten-free</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/gluten-free" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/gluten-free-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/gluten-free" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/gluten-free-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/gluten-free" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/gluten-free-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/gluten-free" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/seafood-allergy</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/seafood-allergy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/seafood-allergy-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/seafood-allergy" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/seafood-allergy-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/seafood-allergy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/seafood-allergy-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/seafood-allergy" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/vegetarian</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/vegetarian" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/vegetarian-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/vegetarian" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/vegetarian-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/vegetarian" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/vegetarian-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/vegetarian" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/ingredients</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/ingredients" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/ingredients-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/ingredients" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/ingredients-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/ingredients" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/ingredients-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/ingredients" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/alcohol-free</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/alcohol-free" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/alcohol-free-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/alcohol-free" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/alcohol-free-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/alcohol-free" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/alcohol-free-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/alcohol-free" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/nut-allergy</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/nut-allergy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/nut-allergy-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/nut-allergy" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/nut-allergy-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/nut-allergy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/nut-allergy-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/nut-allergy" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/non-alcoholic-beer</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/non-alcoholic-beer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/non-alcoholic-beer-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/non-alcoholic-beer" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/non-alcoholic-beer-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/non-alcoholic-beer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/non-alcoholic-beer-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/non-alcoholic-beer" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/separate-sauce</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/separate-sauce" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/separate-sauce-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/separate-sauce" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soya-eagle-online.com/guide/dietary/separate-sauce-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soya-eagle-online.com/guide/dietary/separate-sauce" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://soya-eagle-online.com/guide/dietary/separate-sauce-en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soya-eagle-online.com/guide/dietary/separate-sauce" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

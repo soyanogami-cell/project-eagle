@@ -1,0 +1,2961 @@
+{
+  "totalQuestionsChecked": 1569,
+  "totalErrors": 98,
+  "totalWarnings": 230,
+  "errors": [
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 5,
+      "id": "n2_k_1",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 5 (ID: n2_k_1)",
+      "detail": "Duplicate ID 'n2_k_1' (First seen in questions_jlpt_n2.js -> export n2_kanji)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 6,
+      "id": "n2_c_1",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 6 (ID: n2_c_1)",
+      "detail": "Duplicate ID 'n2_c_1' (First seen in questions_jlpt_n2.js -> export n2_conjugations)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 8,
+      "id": "n2_cv_1",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 8 (ID: n2_cv_1)",
+      "detail": "Duplicate ID 'n2_cv_1' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 9,
+      "id": "n2_cv_2",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 9 (ID: n2_cv_2)",
+      "detail": "Duplicate ID 'n2_cv_2' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 10,
+      "id": "n2_cv_3",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 10 (ID: n2_cv_3)",
+      "detail": "Duplicate ID 'n2_cv_3' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 11,
+      "id": "n2_cv_4",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 11 (ID: n2_cv_4)",
+      "detail": "Duplicate ID 'n2_cv_4' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 12,
+      "id": "n2_cv_5",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 12 (ID: n2_cv_5)",
+      "detail": "Duplicate ID 'n2_cv_5' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 13,
+      "id": "n2_cv_6",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 13 (ID: n2_cv_6)",
+      "detail": "Duplicate ID 'n2_cv_6' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 14,
+      "id": "n2_cv_7",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 14 (ID: n2_cv_7)",
+      "detail": "Duplicate ID 'n2_cv_7' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 15,
+      "id": "n2_cv_8",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 15 (ID: n2_cv_8)",
+      "detail": "Duplicate ID 'n2_cv_8' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 16,
+      "id": "n2_cv_9",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 16 (ID: n2_cv_9)",
+      "detail": "Duplicate ID 'n2_cv_9' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 17,
+      "id": "n2_cv_10",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 17 (ID: n2_cv_10)",
+      "detail": "Duplicate ID 'n2_cv_10' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 18,
+      "id": "n2_cv_11",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 18 (ID: n2_cv_11)",
+      "detail": "Duplicate ID 'n2_cv_11' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 19,
+      "id": "n2_cv_12",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 19 (ID: n2_cv_12)",
+      "detail": "Duplicate ID 'n2_cv_12' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 20,
+      "id": "n2_cv_13",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 20 (ID: n2_cv_13)",
+      "detail": "Duplicate ID 'n2_cv_13' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 21,
+      "id": "n2_cv_14",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 21 (ID: n2_cv_14)",
+      "detail": "Duplicate ID 'n2_cv_14' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 22,
+      "id": "n2_cv_15",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 22 (ID: n2_cv_15)",
+      "detail": "Duplicate ID 'n2_cv_15' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 23,
+      "id": "n2_cv_16",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 23 (ID: n2_cv_16)",
+      "detail": "Duplicate ID 'n2_cv_16' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 24,
+      "id": "n2_cv_17",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 24 (ID: n2_cv_17)",
+      "detail": "Duplicate ID 'n2_cv_17' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 25,
+      "id": "n2_cv_18",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 25 (ID: n2_cv_18)",
+      "detail": "Duplicate ID 'n2_cv_18' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 26,
+      "id": "n2_cv_19",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 26 (ID: n2_cv_19)",
+      "detail": "Duplicate ID 'n2_cv_19' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 27,
+      "id": "n2_cv_20",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 27 (ID: n2_cv_20)",
+      "detail": "Duplicate ID 'n2_cv_20' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 28,
+      "id": "n2_cv_21",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 28 (ID: n2_cv_21)",
+      "detail": "Duplicate ID 'n2_cv_21' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 29,
+      "id": "n2_cv_22",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 29 (ID: n2_cv_22)",
+      "detail": "Duplicate ID 'n2_cv_22' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 30,
+      "id": "n2_cv_23",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 30 (ID: n2_cv_23)",
+      "detail": "Duplicate ID 'n2_cv_23' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 31,
+      "id": "n2_cv_24",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 31 (ID: n2_cv_24)",
+      "detail": "Duplicate ID 'n2_cv_24' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 32,
+      "id": "n2_cv_25",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 32 (ID: n2_cv_25)",
+      "detail": "Duplicate ID 'n2_cv_25' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 33,
+      "id": "n2_cv_26",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 33 (ID: n2_cv_26)",
+      "detail": "Duplicate ID 'n2_cv_26' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 34,
+      "id": "n2_cv_27",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 34 (ID: n2_cv_27)",
+      "detail": "Duplicate ID 'n2_cv_27' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 35,
+      "id": "n2_cv_28",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 35 (ID: n2_cv_28)",
+      "detail": "Duplicate ID 'n2_cv_28' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 36,
+      "id": "n2_cv_29",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 36 (ID: n2_cv_29)",
+      "detail": "Duplicate ID 'n2_cv_29' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 37,
+      "id": "n2_cv_30",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 37 (ID: n2_cv_30)",
+      "detail": "Duplicate ID 'n2_cv_30' (First seen in questions_jlpt_n2.js -> export n2_context_vocab)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 38,
+      "id": "n2_gd_1",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 38 (ID: n2_gd_1)",
+      "detail": "Duplicate ID 'n2_gd_1' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 39,
+      "id": "n2_gd_2",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 39 (ID: n2_gd_2)",
+      "detail": "Duplicate ID 'n2_gd_2' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 40,
+      "id": "n2_gd_3",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 40 (ID: n2_gd_3)",
+      "detail": "Duplicate ID 'n2_gd_3' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 41,
+      "id": "n2_gd_4",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 41 (ID: n2_gd_4)",
+      "detail": "Duplicate ID 'n2_gd_4' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 42,
+      "id": "n2_gd_5",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 42 (ID: n2_gd_5)",
+      "detail": "Duplicate ID 'n2_gd_5' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 43,
+      "id": "n2_gd_6",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 43 (ID: n2_gd_6)",
+      "detail": "Duplicate ID 'n2_gd_6' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 44,
+      "id": "n2_gd_7",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 44 (ID: n2_gd_7)",
+      "detail": "Duplicate ID 'n2_gd_7' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 45,
+      "id": "n2_gd_8",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 45 (ID: n2_gd_8)",
+      "detail": "Duplicate ID 'n2_gd_8' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 46,
+      "id": "n2_gd_9",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 46 (ID: n2_gd_9)",
+      "detail": "Duplicate ID 'n2_gd_9' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 47,
+      "id": "n2_gd_10",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 47 (ID: n2_gd_10)",
+      "detail": "Duplicate ID 'n2_gd_10' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 48,
+      "id": "n2_gd_11",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 48 (ID: n2_gd_11)",
+      "detail": "Duplicate ID 'n2_gd_11' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 49,
+      "id": "n2_gd_12",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 49 (ID: n2_gd_12)",
+      "detail": "Duplicate ID 'n2_gd_12' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 50,
+      "id": "n2_gd_13",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 50 (ID: n2_gd_13)",
+      "detail": "Duplicate ID 'n2_gd_13' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 51,
+      "id": "n2_gd_14",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 51 (ID: n2_gd_14)",
+      "detail": "Duplicate ID 'n2_gd_14' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 52,
+      "id": "n2_gd_15",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 52 (ID: n2_gd_15)",
+      "detail": "Duplicate ID 'n2_gd_15' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 53,
+      "id": "n2_gd_16",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 53 (ID: n2_gd_16)",
+      "detail": "Duplicate ID 'n2_gd_16' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 54,
+      "id": "n2_gd_17",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 54 (ID: n2_gd_17)",
+      "detail": "Duplicate ID 'n2_gd_17' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 55,
+      "id": "n2_gd_18",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 55 (ID: n2_gd_18)",
+      "detail": "Duplicate ID 'n2_gd_18' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 56,
+      "id": "n2_gd_19",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 56 (ID: n2_gd_19)",
+      "detail": "Duplicate ID 'n2_gd_19' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 57,
+      "id": "n2_gd_20",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 57 (ID: n2_gd_20)",
+      "detail": "Duplicate ID 'n2_gd_20' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 58,
+      "id": "n2_gd_21",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 58 (ID: n2_gd_21)",
+      "detail": "Duplicate ID 'n2_gd_21' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 59,
+      "id": "n2_gd_22",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 59 (ID: n2_gd_22)",
+      "detail": "Duplicate ID 'n2_gd_22' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 60,
+      "id": "n2_gd_23",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 60 (ID: n2_gd_23)",
+      "detail": "Duplicate ID 'n2_gd_23' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 61,
+      "id": "n2_gd_24",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 61 (ID: n2_gd_24)",
+      "detail": "Duplicate ID 'n2_gd_24' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 62,
+      "id": "n2_gd_25",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 62 (ID: n2_gd_25)",
+      "detail": "Duplicate ID 'n2_gd_25' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 63,
+      "id": "n2_gd_26",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 63 (ID: n2_gd_26)",
+      "detail": "Duplicate ID 'n2_gd_26' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 64,
+      "id": "n2_gd_27",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 64 (ID: n2_gd_27)",
+      "detail": "Duplicate ID 'n2_gd_27' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 65,
+      "id": "n2_gd_28",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 65 (ID: n2_gd_28)",
+      "detail": "Duplicate ID 'n2_gd_28' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 66,
+      "id": "n2_gd_29",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 66 (ID: n2_gd_29)",
+      "detail": "Duplicate ID 'n2_gd_29' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 67,
+      "id": "n2_gd_30",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 67 (ID: n2_gd_30)",
+      "detail": "Duplicate ID 'n2_gd_30' (First seen in questions_jlpt_n2.js -> export n2_grammar_distinction)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 68,
+      "id": "n2_l_1",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 68 (ID: n2_l_1)",
+      "detail": "Duplicate ID 'n2_l_1' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 69,
+      "id": "n2_l_2",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 69 (ID: n2_l_2)",
+      "detail": "Duplicate ID 'n2_l_2' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 70,
+      "id": "n2_l_3",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 70 (ID: n2_l_3)",
+      "detail": "Duplicate ID 'n2_l_3' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 71,
+      "id": "n2_l_4",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 71 (ID: n2_l_4)",
+      "detail": "Duplicate ID 'n2_l_4' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 72,
+      "id": "n2_l_5",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 72 (ID: n2_l_5)",
+      "detail": "Duplicate ID 'n2_l_5' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 73,
+      "id": "n2_l_6",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 73 (ID: n2_l_6)",
+      "detail": "Duplicate ID 'n2_l_6' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 74,
+      "id": "n2_l_7",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 74 (ID: n2_l_7)",
+      "detail": "Duplicate ID 'n2_l_7' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 75,
+      "id": "n2_l_8",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 75 (ID: n2_l_8)",
+      "detail": "Duplicate ID 'n2_l_8' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 76,
+      "id": "n2_l_9",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 76 (ID: n2_l_9)",
+      "detail": "Duplicate ID 'n2_l_9' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 77,
+      "id": "n2_l_10",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 77 (ID: n2_l_10)",
+      "detail": "Duplicate ID 'n2_l_10' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 78,
+      "id": "n2_l_11",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 78 (ID: n2_l_11)",
+      "detail": "Duplicate ID 'n2_l_11' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 79,
+      "id": "n2_l_12",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 79 (ID: n2_l_12)",
+      "detail": "Duplicate ID 'n2_l_12' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 80,
+      "id": "n2_l_13",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 80 (ID: n2_l_13)",
+      "detail": "Duplicate ID 'n2_l_13' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 81,
+      "id": "n2_l_14",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 81 (ID: n2_l_14)",
+      "detail": "Duplicate ID 'n2_l_14' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 82,
+      "id": "n2_l_15",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 82 (ID: n2_l_15)",
+      "detail": "Duplicate ID 'n2_l_15' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 83,
+      "id": "n2_l_16",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 83 (ID: n2_l_16)",
+      "detail": "Duplicate ID 'n2_l_16' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 84,
+      "id": "n2_l_17",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 84 (ID: n2_l_17)",
+      "detail": "Duplicate ID 'n2_l_17' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 85,
+      "id": "n2_l_18",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 85 (ID: n2_l_18)",
+      "detail": "Duplicate ID 'n2_l_18' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 86,
+      "id": "n2_l_19",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 86 (ID: n2_l_19)",
+      "detail": "Duplicate ID 'n2_l_19' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 87,
+      "id": "n2_l_20",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 87 (ID: n2_l_20)",
+      "detail": "Duplicate ID 'n2_l_20' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 88,
+      "id": "n2_l_21",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 88 (ID: n2_l_21)",
+      "detail": "Duplicate ID 'n2_l_21' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 89,
+      "id": "n2_l_22",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 89 (ID: n2_l_22)",
+      "detail": "Duplicate ID 'n2_l_22' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 90,
+      "id": "n2_l_23",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 90 (ID: n2_l_23)",
+      "detail": "Duplicate ID 'n2_l_23' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 91,
+      "id": "n2_l_24",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 91 (ID: n2_l_24)",
+      "detail": "Duplicate ID 'n2_l_24' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 92,
+      "id": "n2_l_25",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 92 (ID: n2_l_25)",
+      "detail": "Duplicate ID 'n2_l_25' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 93,
+      "id": "n2_l_26",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 93 (ID: n2_l_26)",
+      "detail": "Duplicate ID 'n2_l_26' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 94,
+      "id": "n2_l_27",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 94 (ID: n2_l_27)",
+      "detail": "Duplicate ID 'n2_l_27' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 95,
+      "id": "n2_l_28",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 95 (ID: n2_l_28)",
+      "detail": "Duplicate ID 'n2_l_28' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 96,
+      "id": "n2_l_29",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 96 (ID: n2_l_29)",
+      "detail": "Duplicate ID 'n2_l_29' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 97,
+      "id": "n2_l_30",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 97 (ID: n2_l_30)",
+      "detail": "Duplicate ID 'n2_l_30' (First seen in questions_jlpt_n2.js -> export n2_listening)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_nouns",
+      "index": 0,
+      "id": "n2_n_1",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_nouns, Index 0 (ID: n2_n_1)",
+      "detail": "Duplicate ID 'n2_n_1' (First seen in questions_jlpt_n2.js -> export n2_master_final)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_nouns",
+      "index": 1,
+      "id": "n2_n_2",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_nouns, Index 1 (ID: n2_n_2)",
+      "detail": "Duplicate ID 'n2_n_2' (First seen in questions_jlpt_n2.js -> export n2_master_final)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_particles",
+      "index": 0,
+      "id": "n2_p_1",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_particles, Index 0 (ID: n2_p_1)",
+      "detail": "Duplicate ID 'n2_p_1' (First seen in questions_jlpt_n2.js -> export n2_master_final)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_reading",
+      "index": 0,
+      "id": "n2_r_1",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_reading, Index 0 (ID: n2_r_1)",
+      "detail": "Duplicate ID 'n2_r_1' (First seen in questions_jlpt_n2.js -> export n2_master_final)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_verbs",
+      "index": 0,
+      "id": "n2_v_1",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_verbs, Index 0 (ID: n2_v_1)",
+      "detail": "Duplicate ID 'n2_v_1' (First seen in questions_jlpt_n2.js -> export n2_master_final)"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_verbs",
+      "index": 1,
+      "id": "n2_v_2",
+      "type": "DUPLICATE_ID",
+      "loc": "[questions_jlpt_n2.js] Export: n2_verbs, Index 1 (ID: n2_v_2)",
+      "detail": "Duplicate ID 'n2_v_2' (First seen in questions_jlpt_n2.js -> export n2_master_final)"
+    }
+  ],
+  "warnings": [
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 0,
+      "id": "n2_l_1",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 0 (ID: n2_l_1)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 1,
+      "id": "n2_l_2",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 1 (ID: n2_l_2)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 2,
+      "id": "n2_l_3",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 2 (ID: n2_l_3)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 3,
+      "id": "n2_l_4",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 3 (ID: n2_l_4)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 4,
+      "id": "n2_l_5",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 4 (ID: n2_l_5)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 5,
+      "id": "n2_l_6",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 5 (ID: n2_l_6)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 6,
+      "id": "n2_l_7",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 6 (ID: n2_l_7)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 7,
+      "id": "n2_l_8",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 7 (ID: n2_l_8)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 8,
+      "id": "n2_l_9",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 8 (ID: n2_l_9)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 9,
+      "id": "n2_l_10",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 9 (ID: n2_l_10)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 10,
+      "id": "n2_l_11",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 10 (ID: n2_l_11)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 11,
+      "id": "n2_l_12",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 11 (ID: n2_l_12)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 12,
+      "id": "n2_l_13",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 12 (ID: n2_l_13)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 13,
+      "id": "n2_l_14",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 13 (ID: n2_l_14)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 14,
+      "id": "n2_l_15",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 14 (ID: n2_l_15)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 15,
+      "id": "n2_l_16",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 15 (ID: n2_l_16)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 16,
+      "id": "n2_l_17",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 16 (ID: n2_l_17)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 17,
+      "id": "n2_l_18",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 17 (ID: n2_l_18)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 18,
+      "id": "n2_l_19",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 18 (ID: n2_l_19)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 19,
+      "id": "n2_l_20",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 19 (ID: n2_l_20)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 20,
+      "id": "n2_l_21",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 20 (ID: n2_l_21)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 21,
+      "id": "n2_l_22",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 21 (ID: n2_l_22)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 22,
+      "id": "n2_l_23",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 22 (ID: n2_l_23)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 23,
+      "id": "n2_l_24",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 23 (ID: n2_l_24)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 24,
+      "id": "n2_l_25",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 24 (ID: n2_l_25)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 25,
+      "id": "n2_l_26",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 25 (ID: n2_l_26)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 26,
+      "id": "n2_l_27",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 26 (ID: n2_l_27)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 27,
+      "id": "n2_l_28",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 27 (ID: n2_l_28)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 28,
+      "id": "n2_l_29",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 28 (ID: n2_l_29)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_listening",
+      "index": 29,
+      "id": "n2_l_30",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_listening, Index 29 (ID: n2_l_30)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 68,
+      "id": "n2_l_1",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 68 (ID: n2_l_1)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 69,
+      "id": "n2_l_2",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 69 (ID: n2_l_2)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 70,
+      "id": "n2_l_3",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 70 (ID: n2_l_3)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 71,
+      "id": "n2_l_4",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 71 (ID: n2_l_4)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 72,
+      "id": "n2_l_5",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 72 (ID: n2_l_5)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 73,
+      "id": "n2_l_6",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 73 (ID: n2_l_6)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 74,
+      "id": "n2_l_7",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 74 (ID: n2_l_7)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 75,
+      "id": "n2_l_8",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 75 (ID: n2_l_8)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 76,
+      "id": "n2_l_9",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 76 (ID: n2_l_9)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 77,
+      "id": "n2_l_10",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 77 (ID: n2_l_10)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 78,
+      "id": "n2_l_11",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 78 (ID: n2_l_11)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 79,
+      "id": "n2_l_12",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 79 (ID: n2_l_12)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 80,
+      "id": "n2_l_13",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 80 (ID: n2_l_13)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 81,
+      "id": "n2_l_14",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 81 (ID: n2_l_14)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 82,
+      "id": "n2_l_15",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 82 (ID: n2_l_15)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 83,
+      "id": "n2_l_16",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 83 (ID: n2_l_16)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 84,
+      "id": "n2_l_17",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 84 (ID: n2_l_17)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 85,
+      "id": "n2_l_18",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 85 (ID: n2_l_18)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 86,
+      "id": "n2_l_19",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 86 (ID: n2_l_19)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 87,
+      "id": "n2_l_20",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 87 (ID: n2_l_20)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 88,
+      "id": "n2_l_21",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 88 (ID: n2_l_21)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 89,
+      "id": "n2_l_22",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 89 (ID: n2_l_22)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 90,
+      "id": "n2_l_23",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 90 (ID: n2_l_23)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 91,
+      "id": "n2_l_24",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 91 (ID: n2_l_24)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 92,
+      "id": "n2_l_25",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 92 (ID: n2_l_25)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 93,
+      "id": "n2_l_26",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 93 (ID: n2_l_26)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 94,
+      "id": "n2_l_27",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 94 (ID: n2_l_27)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 95,
+      "id": "n2_l_28",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 95 (ID: n2_l_28)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 96,
+      "id": "n2_l_29",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 96 (ID: n2_l_29)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "questions_jlpt_n2.js",
+      "export": "n2_master_final",
+      "index": 97,
+      "id": "n2_l_30",
+      "type": "MISSING_AUDIO_SCRIPT",
+      "loc": "[questions_jlpt_n2.js] Export: n2_master_final, Index 97 (ID: n2_l_30)",
+      "detail": "Listening question missing both 'audioPath' and 'script'"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 0,
+      "id": "n2_listen_expr_custom_001",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 0 (ID: n2_listen_expr_custom_001)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 1,
+      "id": "n2_listen_expr_custom_002",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 1 (ID: n2_listen_expr_custom_002)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 2,
+      "id": "n2_listen_expr_custom_003",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 2 (ID: n2_listen_expr_custom_003)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 3,
+      "id": "n2_listen_expr_custom_07",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 3 (ID: n2_listen_expr_custom_07)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 4,
+      "id": "n2_listen_expr_custom_08",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 4 (ID: n2_listen_expr_custom_08)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 5,
+      "id": "n2_listen_expr_custom_09",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 5 (ID: n2_listen_expr_custom_09)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 6,
+      "id": "n2_listen_expr_custom_007",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 6 (ID: n2_listen_expr_custom_007)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 7,
+      "id": "n2_listen_expr_custom_008",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 7 (ID: n2_listen_expr_custom_008)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 8,
+      "id": "n2_listen_expr_custom_009",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 8 (ID: n2_listen_expr_custom_009)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 9,
+      "id": "n2_listen_expr_custom_010",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 9 (ID: n2_listen_expr_custom_010)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 10,
+      "id": "n2_listen_expr_custom_011",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 10 (ID: n2_listen_expr_custom_011)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 11,
+      "id": "n2_listen_expr_custom_012",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 11 (ID: n2_listen_expr_custom_012)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 12,
+      "id": "n2_listen_expr_custom_013",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 12 (ID: n2_listen_expr_custom_013)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 13,
+      "id": "n2_listen_expr_custom_014",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 13 (ID: n2_listen_expr_custom_014)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 14,
+      "id": "n2_listen_expr_custom_015",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 14 (ID: n2_listen_expr_custom_015)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 15,
+      "id": "n2_listen_expr_custom_016",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 15 (ID: n2_listen_expr_custom_016)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 16,
+      "id": "n2_listen_expr_custom_017",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 16 (ID: n2_listen_expr_custom_017)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 17,
+      "id": "n2_listen_expr_custom_018",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 17 (ID: n2_listen_expr_custom_018)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 18,
+      "id": "n2_listen_expr_custom_007_01",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 18 (ID: n2_listen_expr_custom_007_01)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 19,
+      "id": "n2_listen_expr_custom_007_02",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 19 (ID: n2_listen_expr_custom_007_02)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 20,
+      "id": "n2_listen_expr_custom_007_03",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 20 (ID: n2_listen_expr_custom_007_03)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 21,
+      "id": "n2_listen_expr_custom_022",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 21 (ID: n2_listen_expr_custom_022)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 22,
+      "id": "n2_listen_expr_custom_023",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 22 (ID: n2_listen_expr_custom_023)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 23,
+      "id": "n2_listen_expr_custom_024",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 23 (ID: n2_listen_expr_custom_024)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 24,
+      "id": "n2_listen_expr_custom_01",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 24 (ID: n2_listen_expr_custom_01)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 25,
+      "id": "n2_listen_expr_custom_02",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 25 (ID: n2_listen_expr_custom_02)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 26,
+      "id": "n2_listen_expr_custom_03",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 26 (ID: n2_listen_expr_custom_03)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 27,
+      "id": "n2_listen_expr_custom_028",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 27 (ID: n2_listen_expr_custom_028)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 28,
+      "id": "n2_listen_expr_custom_029",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 28 (ID: n2_listen_expr_custom_029)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_expression_custom.js",
+      "export": "listeningExpressionData",
+      "index": 29,
+      "id": "n2_listen_expr_custom_030",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_expression_custom.js] Export: listeningExpressionData, Index 29 (ID: n2_listen_expr_custom_030)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 0,
+      "id": "n2_listen_overview_custom_01",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 0 (ID: n2_listen_overview_custom_01)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 1,
+      "id": "n2_listen_overview_custom_02",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 1 (ID: n2_listen_overview_custom_02)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 2,
+      "id": "n2_listen_overview_custom_03",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 2 (ID: n2_listen_overview_custom_03)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 3,
+      "id": "n2_listen_overview_custom_004",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 3 (ID: n2_listen_overview_custom_004)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 4,
+      "id": "n2_listen_overview_custom_005",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 4 (ID: n2_listen_overview_custom_005)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 5,
+      "id": "n2_listen_overview_custom_006",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 5 (ID: n2_listen_overview_custom_006)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 6,
+      "id": "n2_listen_overview_custom_007",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 6 (ID: n2_listen_overview_custom_007)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 7,
+      "id": "n2_listen_overview_custom_008",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 7 (ID: n2_listen_overview_custom_008)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 8,
+      "id": "n2_listen_overview_custom_009",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 8 (ID: n2_listen_overview_custom_009)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 9,
+      "id": "n2_listen_overview_custom_010",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 9 (ID: n2_listen_overview_custom_010)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 10,
+      "id": "n2_listen_overview_custom_011",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 10 (ID: n2_listen_overview_custom_011)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 11,
+      "id": "n2_listen_overview_custom_012",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 11 (ID: n2_listen_overview_custom_012)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 12,
+      "id": "n2_listen_overview_custom_013",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 12 (ID: n2_listen_overview_custom_013)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 13,
+      "id": "n2_listen_overview_custom_014",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 13 (ID: n2_listen_overview_custom_014)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 14,
+      "id": "n2_listen_overview_custom_015",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 14 (ID: n2_listen_overview_custom_015)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 15,
+      "id": "n2_listen_overview_custom_016",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 15 (ID: n2_listen_overview_custom_016)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 16,
+      "id": "n2_listen_overview_custom_017",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 16 (ID: n2_listen_overview_custom_017)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 17,
+      "id": "n2_listen_overview_custom_018",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 17 (ID: n2_listen_overview_custom_018)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 18,
+      "id": "n2_listen_overview_custom_019",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 18 (ID: n2_listen_overview_custom_019)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 19,
+      "id": "n2_listen_overview_custom_020",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 19 (ID: n2_listen_overview_custom_020)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 20,
+      "id": "n2_listen_overview_custom_021",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 20 (ID: n2_listen_overview_custom_021)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 21,
+      "id": "n2_listen_overview_custom_022",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 21 (ID: n2_listen_overview_custom_022)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 22,
+      "id": "n2_listen_overview_custom_023",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 22 (ID: n2_listen_overview_custom_023)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 23,
+      "id": "n2_listen_overview_custom_024",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 23 (ID: n2_listen_overview_custom_024)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 24,
+      "id": "n2_listen_overview_custom_025",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 24 (ID: n2_listen_overview_custom_025)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 25,
+      "id": "n2_listen_overview_custom_026",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 25 (ID: n2_listen_overview_custom_026)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 26,
+      "id": "n2_listen_overview_custom_027",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 26 (ID: n2_listen_overview_custom_027)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 27,
+      "id": "n2_listen_overview_custom_028",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 27 (ID: n2_listen_overview_custom_028)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 28,
+      "id": "n2_listen_overview_custom_029",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 28 (ID: n2_listen_overview_custom_029)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_overview_custom.js",
+      "export": "listeningOverviewData",
+      "index": 29,
+      "id": "n2_listen_overview_custom_030",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_overview_custom.js] Export: listeningOverviewData, Index 29 (ID: n2_listen_overview_custom_030)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 0,
+      "id": "n2_listen_point_custom_001",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 0 (ID: n2_listen_point_custom_001)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 1,
+      "id": "n2_listen_point_custom_002",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 1 (ID: n2_listen_point_custom_002)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 2,
+      "id": "n2_listen_point_custom_003",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 2 (ID: n2_listen_point_custom_003)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 3,
+      "id": "n2_listen_point_custom_004",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 3 (ID: n2_listen_point_custom_004)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 4,
+      "id": "n2_listen_point_custom_005",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 4 (ID: n2_listen_point_custom_005)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 5,
+      "id": "n2_listen_point_custom_006",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 5 (ID: n2_listen_point_custom_006)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 6,
+      "id": "n2_listen_point_custom_007",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 6 (ID: n2_listen_point_custom_007)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 7,
+      "id": "n2_listen_point_custom_008",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 7 (ID: n2_listen_point_custom_008)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 8,
+      "id": "n2_listen_point_custom_009",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 8 (ID: n2_listen_point_custom_009)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 9,
+      "id": "n2_listen_point_custom_01",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 9 (ID: n2_listen_point_custom_01)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 10,
+      "id": "n2_listen_point_custom_02",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 10 (ID: n2_listen_point_custom_02)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 11,
+      "id": "n2_listen_point_custom_03",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 11 (ID: n2_listen_point_custom_03)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 12,
+      "id": "n2_listen_point_custom_013",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 12 (ID: n2_listen_point_custom_013)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 13,
+      "id": "n2_listen_point_custom_014",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 13 (ID: n2_listen_point_custom_014)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 14,
+      "id": "n2_listen_point_custom_015",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 14 (ID: n2_listen_point_custom_015)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 15,
+      "id": "n2_listen_point_custom_016",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 15 (ID: n2_listen_point_custom_016)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 16,
+      "id": "n2_listen_point_custom_017",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 16 (ID: n2_listen_point_custom_017)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 17,
+      "id": "n2_listen_point_custom_018",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 17 (ID: n2_listen_point_custom_018)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 18,
+      "id": "n2_listen_point_custom_07_01",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 18 (ID: n2_listen_point_custom_07_01)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 19,
+      "id": "n2_listen_point_custom_07_02",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 19 (ID: n2_listen_point_custom_07_02)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 20,
+      "id": "n2_listen_point_custom_07_03",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 20 (ID: n2_listen_point_custom_07_03)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 21,
+      "id": "n2_listen_point_custom_B8_01",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 21 (ID: n2_listen_point_custom_B8_01)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 22,
+      "id": "n2_listen_point_custom_B8_02",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 22 (ID: n2_listen_point_custom_B8_02)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 23,
+      "id": "n2_listen_point_custom_B8_03",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 23 (ID: n2_listen_point_custom_B8_03)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 24,
+      "id": "n2_listen_point_custom_025",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 24 (ID: n2_listen_point_custom_025)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 25,
+      "id": "n2_listen_point_custom_026",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 25 (ID: n2_listen_point_custom_026)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 26,
+      "id": "n2_listen_point_custom_027",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 26 (ID: n2_listen_point_custom_027)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 27,
+      "id": "n2_listen_point_custom_028",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 27 (ID: n2_listen_point_custom_028)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 28,
+      "id": "n2_listen_point_custom_029",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 28 (ID: n2_listen_point_custom_029)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_point_custom.js",
+      "export": "listeningPointData",
+      "index": 29,
+      "id": "n2_listen_point_custom_030",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_point_custom.js] Export: listeningPointData, Index 29 (ID: n2_listen_point_custom_030)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 0,
+      "id": "n2_listen_quick_custom_001",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 0 (ID: n2_listen_quick_custom_001)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 1,
+      "id": "n2_listen_quick_custom_002",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 1 (ID: n2_listen_quick_custom_002)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 2,
+      "id": "n2_listen_quick_custom_003",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 2 (ID: n2_listen_quick_custom_003)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 3,
+      "id": "n2_listen_quick_custom_004",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 3 (ID: n2_listen_quick_custom_004)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 4,
+      "id": "n2_listen_quick_custom_005",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 4 (ID: n2_listen_quick_custom_005)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 5,
+      "id": "n2_listen_quick_custom_006",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 5 (ID: n2_listen_quick_custom_006)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 6,
+      "id": "n2_listen_quick_custom_007",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 6 (ID: n2_listen_quick_custom_007)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 7,
+      "id": "n2_listen_quick_custom_008",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 7 (ID: n2_listen_quick_custom_008)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 8,
+      "id": "n2_listen_quick_custom_009",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 8 (ID: n2_listen_quick_custom_009)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 9,
+      "id": "n2_listen_quick_custom_010",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 9 (ID: n2_listen_quick_custom_010)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 10,
+      "id": "n2_listen_quick_custom_011",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 10 (ID: n2_listen_quick_custom_011)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 11,
+      "id": "n2_listen_quick_custom_012",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 11 (ID: n2_listen_quick_custom_012)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 12,
+      "id": "n2_listen_quick_custom_013",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 12 (ID: n2_listen_quick_custom_013)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 13,
+      "id": "n2_listen_quick_custom_014",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 13 (ID: n2_listen_quick_custom_014)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 14,
+      "id": "n2_listen_quick_custom_015",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 14 (ID: n2_listen_quick_custom_015)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 15,
+      "id": "n2_listen_quick_custom_016",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 15 (ID: n2_listen_quick_custom_016)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 16,
+      "id": "n2_listen_quick_custom_017",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 16 (ID: n2_listen_quick_custom_017)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 17,
+      "id": "n2_listen_quick_custom_018",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 17 (ID: n2_listen_quick_custom_018)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 18,
+      "id": "n2_listen_quick_custom_019",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 18 (ID: n2_listen_quick_custom_019)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 19,
+      "id": "n2_listen_quick_custom_020",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 19 (ID: n2_listen_quick_custom_020)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 20,
+      "id": "n2_listen_quick_custom_021",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 20 (ID: n2_listen_quick_custom_021)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 21,
+      "id": "n2_listen_quick_custom_022",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 21 (ID: n2_listen_quick_custom_022)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 22,
+      "id": "n2_listen_quick_custom_023",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 22 (ID: n2_listen_quick_custom_023)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 23,
+      "id": "n2_listen_quick_custom_024",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 23 (ID: n2_listen_quick_custom_024)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 24,
+      "id": "n2_listen_quick_custom_025",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 24 (ID: n2_listen_quick_custom_025)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 25,
+      "id": "n2_listen_quick_custom_026",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 25 (ID: n2_listen_quick_custom_026)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 26,
+      "id": "n2_listen_quick_custom_027",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 26 (ID: n2_listen_quick_custom_027)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 27,
+      "id": "n2_listen_quick_custom_028",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 27 (ID: n2_listen_quick_custom_028)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 28,
+      "id": "n2_listen_quick_custom_029",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 28 (ID: n2_listen_quick_custom_029)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 29,
+      "id": "n2_listen_quick_custom_030",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 29 (ID: n2_listen_quick_custom_030)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 30,
+      "id": "n2_listen_quick_custom_031",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 30 (ID: n2_listen_quick_custom_031)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 31,
+      "id": "n2_listen_quick_custom_032",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 31 (ID: n2_listen_quick_custom_032)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 32,
+      "id": "n2_listen_quick_custom_033",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 32 (ID: n2_listen_quick_custom_033)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 33,
+      "id": "n2_listen_quick_custom_034",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 33 (ID: n2_listen_quick_custom_034)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 34,
+      "id": "n2_listen_quick_custom_035",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 34 (ID: n2_listen_quick_custom_035)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 35,
+      "id": "n2_listen_quick_custom_036",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 35 (ID: n2_listen_quick_custom_036)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 36,
+      "id": "n2_listen_quick_custom_037",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 36 (ID: n2_listen_quick_custom_037)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 37,
+      "id": "n2_listen_quick_custom_038",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 37 (ID: n2_listen_quick_custom_038)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 38,
+      "id": "n2_listen_quick_custom_039",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 38 (ID: n2_listen_quick_custom_039)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 39,
+      "id": "n2_listen_quick_custom_040",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 39 (ID: n2_listen_quick_custom_040)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 40,
+      "id": "n2_listen_quick_custom_041",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 40 (ID: n2_listen_quick_custom_041)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 41,
+      "id": "n2_listen_quick_custom_042",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 41 (ID: n2_listen_quick_custom_042)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 42,
+      "id": "n2_listen_quick_custom_043",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 42 (ID: n2_listen_quick_custom_043)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 43,
+      "id": "n2_listen_quick_custom_044",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 43 (ID: n2_listen_quick_custom_044)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 44,
+      "id": "n2_listen_quick_custom_045",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 44 (ID: n2_listen_quick_custom_045)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 45,
+      "id": "n2_listen_quick_custom_046",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 45 (ID: n2_listen_quick_custom_046)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 46,
+      "id": "n2_listen_quick_custom_047",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 46 (ID: n2_listen_quick_custom_047)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 47,
+      "id": "n2_listen_quick_custom_048",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 47 (ID: n2_listen_quick_custom_048)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 48,
+      "id": "n2_listen_quick_custom_049",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 48 (ID: n2_listen_quick_custom_049)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_quick_response_custom.js",
+      "export": "listeningQuickResponseData",
+      "index": 49,
+      "id": "n2_listen_quick_custom_050",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_quick_response_custom.js] Export: listeningQuickResponseData, Index 49 (ID: n2_listen_quick_custom_050)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 0,
+      "id": "n2_listen_task_custom_001",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 0 (ID: n2_listen_task_custom_001)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 1,
+      "id": "n2_listen_task_custom_002",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 1 (ID: n2_listen_task_custom_002)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 2,
+      "id": "n2_listen_task_custom_003",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 2 (ID: n2_listen_task_custom_003)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 3,
+      "id": "n2_listen_task_custom_004",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 3 (ID: n2_listen_task_custom_004)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 4,
+      "id": "n2_listen_task_custom_005",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 4 (ID: n2_listen_task_custom_005)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 5,
+      "id": "n2_listen_task_custom_006",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 5 (ID: n2_listen_task_custom_006)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 6,
+      "id": "n2_listen_task_custom_07",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 6 (ID: n2_listen_task_custom_07)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 7,
+      "id": "n2_listen_task_custom_08",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 7 (ID: n2_listen_task_custom_08)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 8,
+      "id": "n2_listen_task_custom_09",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 8 (ID: n2_listen_task_custom_09)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 9,
+      "id": "n2_listen_task_custom_010",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 9 (ID: n2_listen_task_custom_010)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 10,
+      "id": "n2_listen_task_custom_011",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 10 (ID: n2_listen_task_custom_011)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 11,
+      "id": "n2_listen_task_custom_012",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 11 (ID: n2_listen_task_custom_012)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 12,
+      "id": "n2_listen_task_custom_013",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 12 (ID: n2_listen_task_custom_013)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 13,
+      "id": "n2_listen_task_custom_014",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 13 (ID: n2_listen_task_custom_014)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 14,
+      "id": "n2_listen_task_custom_015",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 14 (ID: n2_listen_task_custom_015)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 15,
+      "id": "n2_listen_task_custom_016",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 15 (ID: n2_listen_task_custom_016)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 16,
+      "id": "n2_listen_task_custom_017",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 16 (ID: n2_listen_task_custom_017)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 17,
+      "id": "n2_listen_task_custom_018",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 17 (ID: n2_listen_task_custom_018)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 18,
+      "id": "n2_listen_task_custom_019",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 18 (ID: n2_listen_task_custom_019)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 19,
+      "id": "n2_listen_task_custom_020",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 19 (ID: n2_listen_task_custom_020)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 20,
+      "id": "n2_listen_task_custom_021",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 20 (ID: n2_listen_task_custom_021)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 21,
+      "id": "n2_listen_task_custom_022",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 21 (ID: n2_listen_task_custom_022)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 22,
+      "id": "n2_listen_task_custom_023",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 22 (ID: n2_listen_task_custom_023)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 23,
+      "id": "n2_listen_task_custom_024",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 23 (ID: n2_listen_task_custom_024)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 24,
+      "id": "n2_listen_task_custom_025",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 24 (ID: n2_listen_task_custom_025)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 25,
+      "id": "n2_listen_task_custom_026",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 25 (ID: n2_listen_task_custom_026)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 26,
+      "id": "n2_listen_task_custom_027",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 26 (ID: n2_listen_task_custom_027)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 27,
+      "id": "n2_listen_task_custom_028",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 27 (ID: n2_listen_task_custom_028)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 28,
+      "id": "n2_listen_task_custom_029",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 28 (ID: n2_listen_task_custom_029)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    },
+    {
+      "file": "listening_task_custom.js",
+      "export": "listeningTaskData",
+      "index": 29,
+      "id": "n2_listen_task_custom_030",
+      "type": "STRING_EXPLANATION",
+      "loc": "[listening_task_custom.js] Export: listeningTaskData, Index 29 (ID: n2_listen_task_custom_030)",
+      "detail": "Explanation is a single string instead of a premium日英 `{ en, ja }` object"
+    }
+  ]
+}

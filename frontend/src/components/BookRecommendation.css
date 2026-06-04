@@ -1,0 +1,215 @@
+.book-recommendation-card {
+    background: var(--card-bg, #ffffff);
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    border: 2px solid var(--card-border, #f0f0f0);
+    text-align: center;
+    margin: 25px 0 10px 0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.book-recommendation-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        45deg,
+        transparent 40%,
+        rgba(255, 153, 0, 0.03) 50%,
+        transparent 60%
+    );
+    animation: bookShimmer 4s ease-in-out infinite;
+    pointer-events: none;
+}
+
+@keyframes bookShimmer {
+    0%, 100% { transform: translateX(-100%) rotate(0deg); }
+    50% { transform: translateX(100%) rotate(0deg); }
+}
+
+.book-recommendation-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Companion bubble */
+.book-recommendation-bubble {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.book-recommendation-companion {
+    font-size: 2.2em;
+    line-height: 1;
+    animation: companionBounce 2s ease-in-out infinite;
+}
+
+@keyframes companionBounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-3px); }
+}
+
+.book-recommendation-bubble-text {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    background: rgba(255, 153, 0, 0.06);
+    border-radius: 14px;
+    padding: 8px 14px;
+    border: 1px solid rgba(255, 153, 0, 0.12);
+    position: relative;
+}
+
+.book-recommendation-bubble-text::before {
+    content: '';
+    position: absolute;
+    left: -6px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-right: 6px solid rgba(255, 153, 0, 0.12);
+    border-top: 5px solid transparent;
+    border-bottom: 5px solid transparent;
+}
+
+.book-recommendation-bubble-name {
+    font-size: 0.75em;
+    font-weight: 800;
+    color: #ff9900;
+    letter-spacing: 0.5px;
+}
+
+.book-recommendation-bubble-says {
+    font-size: 1em;
+    font-weight: 700;
+    color: var(--text-primary, #333);
+}
+
+.book-recommendation-pr-badge {
+    font-size: 0.65em;
+    font-weight: 800;
+    color: #fff;
+    background: var(--primary, #3498db);
+    padding: 2px 6px;
+    border-radius: 6px;
+    letter-spacing: 0.5px;
+    align-self: flex-start;
+    flex-shrink: 0;
+}
+
+.book-recommendation-desc {
+    font-size: 0.95em;
+    font-weight: 700;
+    color: var(--text-secondary, #666);
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+/* Star rating */
+.book-recommendation-stars {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 16px;
+    font-size: 1em;
+    color: #ff9900;
+    letter-spacing: 1px;
+}
+
+.book-recommendation-stars-text {
+    font-size: 0.75em;
+    font-weight: 700;
+    color: var(--text-secondary, #888);
+    letter-spacing: 0;
+}
+
+.book-recommendation-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #ff9900, #ffb84d);
+    color: #fff !important;
+    font-weight: 900;
+    font-size: 1.05em;
+    padding: 16px 32px;
+    border-radius: 15px;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(255, 153, 0, 0.3);
+    transition: all 0.2s ease;
+    border: none;
+    position: relative;
+    z-index: 1;
+    animation: ctaPulse 2.5s ease-in-out infinite;
+}
+
+@keyframes ctaPulse {
+    0%, 100% { box-shadow: 0 4px 10px rgba(255, 153, 0, 0.3); }
+    50% { box-shadow: 0 4px 25px rgba(255, 153, 0, 0.6), 0 0 40px rgba(255, 153, 0, 0.15); }
+}
+
+.book-recommendation-btn:hover {
+    background: linear-gradient(135deg, #e68a00, #ffa31a);
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 6px 20px rgba(255, 153, 0, 0.5);
+    color: #fff !important;
+    animation: none;
+}
+
+/* Urgency badge */
+.book-recommendation-urgency {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: linear-gradient(135deg, #ff4444, #ff6b6b);
+    color: #fff;
+    font-size: 0.75em;
+    font-weight: 800;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    animation: urgencyPulse 1.8s ease-in-out infinite;
+    letter-spacing: 0.3px;
+}
+
+@keyframes urgencyPulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.85; transform: scale(1.03); }
+}
+
+/* Benefit chips */
+.book-recommendation-benefits {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 10px 0 14px 0;
+}
+
+.book-recommendation-benefit-chip {
+    background: rgba(255, 153, 0, 0.08);
+    border: 1px solid rgba(255, 153, 0, 0.15);
+    border-radius: 20px;
+    padding: 4px 10px;
+    font-size: 0.72em;
+    font-weight: 700;
+    color: var(--text-secondary, #666);
+}
+
+.book-recommendation-disclaimer {
+    font-size: 10px;
+    color: #888;
+    line-height: 1.4;
+    margin-top: 25px;
+    text-align: center;
+    max-width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+    opacity: 0.8;
+}

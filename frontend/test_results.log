@@ -1,0 +1,117 @@
+
+> soya-project-eagle@0.1.0 test
+> react-scripts test src/test_quiz_logic.test.js --watchAll=false
+
+  console.error
+    Q6 (n2_m1_kanji_0_1): NO CORRECT ANSWER FOUND!
+
+      27 |         
+      28 |         if (!correctFound) {
+    > 29 |             console.error(`Q${i+1} (${q.id}): NO CORRECT ANSWER FOUND!`);
+         |                     ^
+      30 |             falseNegativeCount++;
+      31 |         }
+      32 |     }
+
+      at Object.<anonymous> (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/src/test_quiz_logic.test.js:29:21)
+      at TestScheduler.scheduleTests (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/cli/index.js:173:3)
+
+  console.error
+    Q7 (n2_m1_kanji_0_2): NO CORRECT ANSWER FOUND!
+
+      27 |         
+      28 |         if (!correctFound) {
+    > 29 |             console.error(`Q${i+1} (${q.id}): NO CORRECT ANSWER FOUND!`);
+         |                     ^
+      30 |             falseNegativeCount++;
+      31 |         }
+      32 |     }
+
+      at Object.<anonymous> (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/src/test_quiz_logic.test.js:29:21)
+      at TestScheduler.scheduleTests (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/cli/index.js:173:3)
+
+  console.error
+    Q8 (n2_m1_kanji_0_3): NO CORRECT ANSWER FOUND!
+
+      27 |         
+      28 |         if (!correctFound) {
+    > 29 |             console.error(`Q${i+1} (${q.id}): NO CORRECT ANSWER FOUND!`);
+         |                     ^
+      30 |             falseNegativeCount++;
+      31 |         }
+      32 |     }
+
+      at Object.<anonymous> (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/src/test_quiz_logic.test.js:29:21)
+      at TestScheduler.scheduleTests (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/cli/index.js:173:3)
+
+  console.error
+    Q9 (n2_m1_kanji_3_1): NO CORRECT ANSWER FOUND!
+
+      27 |         
+      28 |         if (!correctFound) {
+    > 29 |             console.error(`Q${i+1} (${q.id}): NO CORRECT ANSWER FOUND!`);
+         |                     ^
+      30 |             falseNegativeCount++;
+      31 |         }
+      32 |     }
+
+      at Object.<anonymous> (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/src/test_quiz_logic.test.js:29:21)
+      at TestScheduler.scheduleTests (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/cli/index.js:173:3)
+
+  console.error
+    Q10 (n2_m1_kanji_3_2): NO CORRECT ANSWER FOUND!
+
+      27 |         
+      28 |         if (!correctFound) {
+    > 29 |             console.error(`Q${i+1} (${q.id}): NO CORRECT ANSWER FOUND!`);
+         |                     ^
+      30 |             falseNegativeCount++;
+      31 |         }
+      32 |     }
+
+      at Object.<anonymous> (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/src/test_quiz_logic.test.js:29:21)
+      at TestScheduler.scheduleTests (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/cli/index.js:173:3)
+
+FAIL src/test_quiz_logic.test.js
+  ✕ N2 Mock Exam Quiz Logic does not crash and evaluates correctly (16 ms)
+
+  ● N2 Mock Exam Quiz Logic does not crash and evaluates correctly
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 0
+    Received: 5
+
+      32 |     }
+      33 |     
+    > 34 |     expect(falseNegativeCount).toBe(0);
+         |                                ^
+      35 | });
+      36 |
+
+      at Object.<anonymous> (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/src/test_quiz_logic.test.js:34:32)
+      at TestScheduler.scheduleTests (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (/Users/soyanogamimackbookairm5/Desktop/project-eagle (メイン)../../../../../frontend/node_modules/@jest/core/build/cli/index.js:173:3)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 1 total
+Snapshots:   0 total
+Time:        0.448 s, estimated 1 s
+Ran all test suites matching /src\/test_quiz_logic.test.js/i.

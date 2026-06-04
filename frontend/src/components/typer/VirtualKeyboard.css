@@ -1,0 +1,131 @@
+.virtual-keyboard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-top: 30px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    width: 100%;
+    max-width: 800px;
+    position: relative;
+}
+
+.vk-row {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+}
+
+.vk-key {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 45px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: #8b949e;
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.5);
+    text-transform: uppercase;
+    font-weight: 600;
+    transition: all 0.1s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.1),
+                0 4px 6px rgba(0, 0, 0, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hand specific ambient tinting */
+.vk-hand-left {
+    background: rgba(79, 172, 254, 0.08);
+    border-bottom: 2px solid rgba(79, 172, 254, 0.2);
+}
+
+.vk-hand-right {
+    background: rgba(255, 8, 68, 0.08);
+    border-bottom: 2px solid rgba(255, 8, 68, 0.2);
+}
+
+/* Base key states */
+.vk-key:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+}
+
+/* Active Press / Physical Key Sync */
+.vk-key.vk-active, .vk-key:active {
+    background: #4facfe;
+    color: #fff;
+    transform: translateY(4px);
+    box-shadow: 0 0px 0px rgba(0, 0, 0, 0);
+    border-color: #00f2fe;
+}
+
+/* Next Expected Key (Navigtor) */
+/* Finger-specific colors for next expected key */
+.vk-expected-pinky-l { --finger-color: 255, 71, 87; }    /* Red */
+.vk-expected-ring-l { --finger-color: 255, 165, 2; }     /* Orange */
+.vk-expected-middle-l { --finger-color: 236, 204, 104; } /* Yellow */
+.vk-expected-index-l { --finger-color: 46, 213, 115; }   /* Green */
+
+.vk-expected-index-r { --finger-color: 30, 144, 255; }   /* Blue */
+.vk-expected-middle-r { --finger-color: 55, 66, 250; }   /* Indigo */
+.vk-expected-ring-r { --finger-color: 156, 136, 255; }   /* Purple */
+.vk-expected-pinky-r { --finger-color: 255, 107, 129; }  /* Pink */
+
+.vk-expected-thumb { --finger-color: 255, 255, 255; }    /* White */
+
+/* Apply dynamic color */
+.vk-expected {
+    border-color: rgb(var(--finger-color, 0, 230, 118));
+    color: rgb(var(--finger-color, 0, 230, 118));
+    background: rgba(var(--finger-color, 0, 230, 118), 0.1);
+    box-shadow: 0 0 15px rgba(var(--finger-color, 0, 230, 118), 0.3);
+    animation: vk-pulse 1.5s infinite;
+}
+
+/* Home Position Indicator (F and J) */
+.vk-home-key::after {
+    content: '';
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 14px;
+    height: 3px;
+    background: #4facfe;
+    border-radius: 2px;
+    opacity: 0.8;
+}
+
+/* Error/Weak Key (Heatmap) */
+.vk-key.vk-weak-1 { background: rgba(255, 165, 0, 0.2); border-color: rgba(255, 165, 0, 0.5); color: #ffa500; }
+.vk-key.vk-weak-2 { background: rgba(255, 69, 0, 0.3); border-color: rgba(255, 69, 0, 0.6); color: #ff4500; }
+.vk-key.vk-weak-3 { background: rgba(255, 0, 0, 0.4); border-color: rgba(255, 0, 0, 0.8); color: #ff0000; }
+
+.vk-space {
+    width: 40%;
+    min-width: 200px;
+}
+
+@keyframes vk-pulse {
+    0% { box-shadow: 0 0 10px rgba(0, 230, 118, 0.2); }
+    50% { box-shadow: 0 0 20px rgba(0, 230, 118, 0.6); }
+    100% { box-shadow: 0 0 10px rgba(0, 230, 118, 0.2); }
+}
+
+/* Mobile Adjustments */
+@media (max-width: 600px) {
+    .vk-key {
+        min-width: 30px;
+        height: 45px;
+        font-size: 0.9rem;
+    }
+}

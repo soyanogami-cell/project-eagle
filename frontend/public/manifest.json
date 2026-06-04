@@ -1,0 +1,34 @@
+{
+  "short_name": "Project Eagle",
+  "name": "Project Eagle — AI Language Learning",
+  "description": "Master Japanese & English with AI-powered gamified learning. JLPT, TOEIC, Hiragana, Katakana courses with spaced repetition.",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1a1a2e",
+  "background_color": "#1a1a2e",
+  "categories": ["education", "productivity"],
+  "lang": "ja",
+  "dir": "ltr",
+  "prefer_related_applications": false
+}

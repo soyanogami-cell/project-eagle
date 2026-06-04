@@ -1,0 +1,71 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Users collection + ALL subcollections: only the owner can read/write
+    match /users/{userId}/{document=**} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Leaderboard collection (Weekly): anyone authenticated can read, only the owner can write/delete
+    match /leaderboard/{userId} {
+      allow read: if request.auth != null;
+      allow write, delete: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Typer Leaderboard: anyone authenticated can read, anyone authenticated can write
+    match /typer_leaderboard/{docId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+    }
+
+    // Typer Daily Leaderboard: anyone authenticated can read/write
+    match /typer_daily_leaderboard/{docId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+    }
+
+    // Typer Audio Reports: anyone authenticated can create
+    match /typer_audio_reports/{docId} {
+      allow create: if request.auth != null;
+      allow read: if false;
+    }
+
+    // Feedback collection: anyone authenticated can create
+    match /feedback/{docId} {
+      allow create: if request.auth != null;
+      allow read: if false;
+    }
+
+    // Global Learned Answers: anyone authenticated can read
+    match /global_learned_answers/{docId} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    // CPM Stats (admin analytics): anyone authenticated can read
+    match /cpm_stats/{docId} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    // Stripe/RevenueCat subscriptions sub-collection
+    match /customers/{userId}/subscriptions/{subId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // SEO TOEIC Vocab: TEMPORARY public write access for migration
+    match /seo_vocab_toeic/{docId} {
+      allow read, write: if true;
+    }
+
+    // SEO JLPT Vocab: TEMPORARY public write access for migration
+    match /seo_vocab_jlpt/{docId} {
+      allow read, write: if true;
+    }
+
+    // SEO EIKEN Vocab: TEMPORARY public write access for migration
+    match /seo_vocab_eiken/{docId} {
+      allow read, write: if true;
+    }
+  }
+}

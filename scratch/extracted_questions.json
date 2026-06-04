@@ -1,0 +1,2578 @@
+[
+  {
+    "id": "n3_r_1",
+    "file": "questions_n3_reading",
+    "passage": "明日は試験があるので、今日は早く寝ることにします。",
+    "question": "どうして今日は早く寝ますか。",
+    "correct": "明日は試験があるから",
+    "wrong": [
+      "明日は早く起きなくてはいけないから",
+      "毎日早く寝ることにしているから",
+      "今日は試験が終わって疲れているから"
+    ],
+    "english": "Because there is an exam tomorrow, I will go to bed early today. - Q: Why will you go to bed early today?",
+    "originalExplanation": "The clear reason \"Because there is a test tomorrow\" is stated."
+  },
+  {
+    "id": "n3_r_2",
+    "file": "questions_n3_reading",
+    "passage": "インターネットの発達によって、私たちは瞬時に世界中の情報を知ることができる。昔は図書館で一日中かけて調べていたことが、今では数秒で検索できる。しかし、情報が多すぎるため、正しい情報を見分ける力が必要になっている。",
+    "question": "現代において必要な力は何ですか。",
+    "correct": "正しい情報を見分ける力",
+    "wrong": [
+      "世界中の何でも瞬時に検索する力",
+      "図書館の情報を数秒で調べる力",
+      "昔のように時間をかけて情報を探す力"
+    ],
+    "english": "With the development of the internet, we can instantly know information from all over the world. Things that used to take all day at the library can now be searched in seconds. However, because there is too much information, the ability to distinguish correct information is necessary. - Q: What ability is necessary in modern times?",
+    "originalExplanation": "It is written that \"Because there is too much information, the ability to distinguish correct information is becoming necessary.\""
+  },
+  {
+    "id": "n3_r_3",
+    "file": "questions_n3_reading",
+    "passage": "最近、健康のために歩いて通勤する人が増えています。電車なら30分のところを、1時間かけて歩くそうです。体力がつく上に、ストレス解消にもなるからです。",
+    "question": "なぜ歩いて通勤する人が増えていますか。",
+    "correct": "健康のため",
+    "wrong": [
+      "電車で30分かけてストレスを解消するため",
+      "1時間長く歩いて通勤時間を減らすため",
+      "電車に乗るよりも体力を消耗させるため"
+    ],
+    "english": "Recently, the number of people walking to work for their health is increasing. It is said they take 1 hour to walk what would be 30 minutes by train. This is because on top of building stamina, it relieves stress. - Q: Why are more people walking to work?",
+    "originalExplanation": "It says, \"More people are commuting to work by walking for their health. This is because it builds stamina and also relieves stress.\""
+  },
+  {
+    "id": "n3_r_4",
+    "file": "questions_n3_reading",
+    "passage": "昨日の会議で、新しいプロジェクトの責任者が田中さんに決まりました。彼は経験が豊富で、みんなから信頼されているからです。",
+    "question": "どうして田中さんが責任者になりましたか。",
+    "correct": "経験が豊富で信頼されているから",
+    "wrong": [
+      "みんなから信頼される新しい人だから",
+      "昨日の会議で一番経験が豊富だと言ったから",
+      "みんなから信頼されている責任者になりたいと言ったから"
+    ],
+    "english": "At yesterday's meeting, Mr. Tanaka was chosen as the manager of the new project. Because he has abundant experience and is trusted by everyone. - Q: Why did Mr. Tanaka become the manager?",
+    "originalExplanation": "The reason \"Because he has a lot of experience and is trusted by everyone\" is clearly written."
+  },
+  {
+    "id": "n3_r_5",
+    "file": "questions_n3_reading",
+    "passage": "このアパートは駅から近いですが、家賃が高いです。その代わり、とても静かで住みやすい環境です。",
+    "question": "このアパートはどうですか。",
+    "correct": "家賃は高いが、静かで住みやすい",
+    "wrong": [
+      "駅から離れているため、静かで住みやすい",
+      "家賃は高いが、駅に近いのでとてもにぎやかだ",
+      "駅から近いから便利だが、少しうるさい"
+    ],
+    "english": "This apartment is close to the station, but the rent is high. Instead, it is very quiet and a comfortable environment. - Q: How is this apartment?",
+    "originalExplanation": "It is stated that \"The rent is high. However, in exchange, it is a very quiet and easy-to-live environment.\""
+  },
+  {
+    "id": "n3_r_6",
+    "file": "questions_n3_reading",
+    "passage": "明日の運動会は、雨が降った場合、来週の日曜日に延期されます。晴れることを祈っています。",
+    "question": "もし明日雨が降ったら、運動会はどうなりますか。",
+    "correct": "来週の日曜日に延期される",
+    "wrong": [
+      "来週の日曜日まで中止になる",
+      "明日ではなく明後日に延期される",
+      "来週の日曜日に雨の中で行われる"
+    ],
+    "english": "Tomorrow's sports day will be postponed to next Sunday in case of rain. I am praying for sunny weather. - Q: What will happen to the sports day if it rains tomorrow?",
+    "originalExplanation": "It says, \"If it rains, it will be postponed to next Sunday.\""
+  },
+  {
+    "id": "n3_r_7",
+    "file": "questions_n3_reading",
+    "passage": "日本料理は見た目が美しいだけでなく、栄養のバランスも良いと言われています。",
+    "question": "日本料理についてどう言われていますか。",
+    "correct": "見た目が美しくて栄養のバランスが良い",
+    "wrong": [
+      "栄養のバランスが良いため、見た目も美しくなる",
+      "見た目は美しい料理が多いが、栄養のバランスは一部良くない",
+      "見た目が美しい日本料理だけが、栄養のバランスも良い"
+    ],
+    "english": "Japanese food is said to not only look beautiful but also have a good nutritional balance. - Q: What is said about Japanese food?",
+    "originalExplanation": "It is evaluated that \"Not only is the appearance beautiful, but the nutritional balance is also good.\""
+  },
+  {
+    "id": "n3_r_8",
+    "file": "questions_n3_reading",
+    "passage": "言葉を学ぶとき、文法を覚えることも大切ですが、実際に使ってみることのほうがもっと重要です。",
+    "question": "筆者は言葉を学ぶとき、何が一番重要だと考えていますか。",
+    "correct": "実際に使ってみること",
+    "wrong": [
+      "正しい文法を完全に覚えてから実際に使うこと",
+      "文法より、たくさん言葉や単語を暗記すること",
+      "実際に使ってみることで、文法を早く覚えること"
+    ],
+    "english": "When learning a language, it is important to memorize grammar, but it is even more important to actually try using it. - Q: What does the author consider most important when learning a language?",
+    "originalExplanation": "It is clearly written that \"Actually trying it out is more important.\""
+  },
+  {
+    "id": "n3_r_9",
+    "file": "questions_n3_reading",
+    "passage": "私はコーヒーを飲むと眠れなくなる体質なので、夜はお茶しか飲みません。",
+    "question": "この人はなぜ夜コーヒーを飲みませんか。",
+    "correct": "眠れなくなるから",
+    "wrong": [
+      "夜はコーヒーとお茶しか飲まない体質だから",
+      "コーヒーを飲むと目が覚めてお茶が飲みたくなるから",
+      "夜にお茶を飲むと眠れなくなる体質だから"
+    ],
+    "english": "Because I have a constitution where I cannot sleep when I drink coffee, I only drink tea at night. - Q: Why does this person not drink coffee at night?",
+    "originalExplanation": "The reason \"Because I become unable to sleep if I drink coffee\" is stated."
+  },
+  {
+    "id": "n3_r_10",
+    "file": "questions_n3_reading",
+    "passage": "あのレストランは人気があるので、予約しておかないと、入れないかもしれません。",
+    "question": "レストランに入るためにどうしたほうがいいですか。",
+    "correct": "予約しておいたほうがいい",
+    "wrong": [
+      "人気があるので、予約がいらない時に入ったほうがいい",
+      "予約をしておかないと人気の料理が食べられない",
+      "予約がなくても入れないかもしれないから、早く行く"
+    ],
+    "english": "That restaurant is popular, so if you don't make a reservation in advance, you might not be able to get in. - Q: What should you do to get into the restaurant?",
+    "originalExplanation": "Because it says, \"You might not be able to get in if you don't make a reservation,\" a reservation is necessary."
+  },
+  {
+    "id": "n3_r_11",
+    "file": "questions_n3_reading",
+    "passage": "最近、睡眠不足の人が多いようです。仕事が忙しいせいかもしれませんが、健康には気をつけたいものです。",
+    "question": "筆者は何に気をつけるべきだと言っていますか。",
+    "correct": "健康",
+    "wrong": [
+      "仕事が忙しい理由",
+      "健康のために仕事を休むこと",
+      "健康に気をつけている人の忙しい仕事"
+    ],
+    "english": "Recently, it seems many people suffer from lack of sleep. It might be due to busy work, but we should be careful about our health. - Q: What does the author say we should be careful about?",
+    "originalExplanation": "It is directly stated that \"I want to be careful about my health.\""
+  },
+  {
+    "id": "n3_r_12",
+    "file": "questions_n3_reading",
+    "passage": "彼はいつも遅刻してくる。今日は早く来ると約束したのに、やっぱり遅れてきた。",
+    "question": "今日、彼はどうしましたか。",
+    "correct": "遅れてきた",
+    "wrong": [
+      "今日は早く来ると約束したので早く着いた",
+      "早く来る約束だったが少し時間を間違えた",
+      "今日もはやく来る約束を破って一日休んだ"
+    ],
+    "english": "He is always late. Even though he promised to come early today, as expected, he came late. - Q: What did he do today?",
+    "originalExplanation": "It is written that \"Even though we had made a promise, they were late after all.\""
+  },
+  {
+    "id": "n3_r_13",
+    "file": "questions_n3_reading",
+    "passage": "外国語をマスターするには、毎日少しずつでも続けることが不可欠です。",
+    "question": "外国語をマスターするために一番大切なのは何ですか。",
+    "correct": "毎日続けること",
+    "wrong": [
+      "外国語をマスターするまで少し休むこと",
+      "毎日不可欠な勉強を少しずつ減らすこと",
+      "毎日ではなく、不可欠な時だけ続けること"
+    ],
+    "english": "To master a foreign language, it is indispensable to continue a little bit every day. - Q: What is most important to master a foreign language?",
+    "originalExplanation": "It is stated that \"Continuing, even if only a little each day, is essential (absolutely necessary).\""
+  },
+  {
+    "id": "n3_r_14",
+    "file": "questions_n3_reading",
+    "passage": "週末は掃除をしたり、洗濯をしたりして、あっという間に終わってしまいます。",
+    "question": "週末はどうなりますか。",
+    "correct": "あっという間に終わる",
+    "wrong": [
+      "週末はあっという間なので何もすることがない",
+      "掃除や洗濯を長い時間しても終わらない",
+      "掃除や洗濯ができないくらい週末は退屈だ"
+    ],
+    "english": "Weekends end in the blink of an eye, doing things like cleaning and laundry. - Q: What happens to the weekend?",
+    "originalExplanation": "It is stated that \"It ends in the blink of an eye.\""
+  },
+  {
+    "id": "n3_r_15",
+    "file": "questions_n3_reading",
+    "passage": "失敗を恐れて何もしないより、失敗しても挑戦するほうが、得るものが大きいです。",
+    "question": "筆者はどちらのほうが良いと考えていますか。",
+    "correct": "挑戦するほう",
+    "wrong": [
+      "失敗しないように安全を確かめること",
+      "得るものが大きくなければ何もしないほう",
+      "失敗を恐れずに何も考えないこと"
+    ],
+    "english": "Rather than doing nothing out of fear of failure, challenging yourself even if you fail yields greater gains. - Q: Which does the author think is better?",
+    "originalExplanation": "It is written that \"Even if you fail, challenging yourself yields greater rewards.\""
+  },
+  {
+    "id": "n3_r_16",
+    "file": "questions_n3_reading",
+    "passage": "この町は昔は静かでしたが、今は工場ができて、とてもにぎやかになりました。",
+    "question": "この町はどう変わりましたか。",
+    "correct": "静かだったがにぎやかになった",
+    "wrong": [
+      "昔は工場があって静かだったが、今はにぎやかだ",
+      "にぎやかだったが、工場ができてとても静かになった",
+      "昔から静かだったが、今も同じように静かになった"
+    ],
+    "english": "This town used to be quiet, but now factories have been built and it has become very lively. - Q: How did this town change?",
+    "originalExplanation": "The change is explained: \"It used to be quiet, but now... it has become very lively.\""
+  },
+  {
+    "id": "n3_r_17",
+    "file": "questions_n3_reading",
+    "passage": "どんなに忙しくても、家族と過ごす時間は大切にしたいと思っています。",
+    "question": "筆者は何を大切にしたいですか。",
+    "correct": "家族と過ごす時間",
+    "wrong": [
+      "どんなに忙しくても自分の時間を大切にすること",
+      "忙しくても仕事の時間を最も大切にしたいこと",
+      "家族と過ごすために仕事を全くしないこと"
+    ],
+    "english": "No matter how busy I am, I want to cherish the time spent with my family. - Q: What does the author want to cherish?",
+    "originalExplanation": "It is clearly stated that \"I want to cherish the time spent with my family.\""
+  },
+  {
+    "id": "n3_r_18",
+    "file": "questions_n3_reading",
+    "passage": "この本は難しそうに見えたが、私には理解できないわけがないと思っていた。しかし、やはり難しかった。",
+    "question": "結局、この本はどうでしたか。",
+    "correct": "やはり難しかった",
+    "wrong": [
+      "難しそうに見えたが自分には完璧に理解できた",
+      "自分には理解できないと最初は思わなかったし、簡単だった",
+      "難しそうだったが、やはり私にはとても簡単だった"
+    ],
+    "english": "This book looked difficult, but I thought there was no way I couldn't understand it. However, as expected, it was difficult. - Q: In the end, how was this book?",
+    "originalExplanation": "It concludes with \"However, it was difficult after all.\""
+  },
+  {
+    "id": "n3_r_19",
+    "file": "questions_n3_reading",
+    "passage": "彼はまるで日本人のように日本語を上手に話します。",
+    "question": "彼の日本語はどうですか。",
+    "correct": "日本人のように上手だ",
+    "wrong": [
+      "日本人ではないのであまり上手ではない",
+      "彼が話す日本語は本当の日本人には通じない",
+      "日本人の先生が話す日本語のほうが彼より上手だ"
+    ],
+    "english": "He speaks Japanese skillfully as if he were Japanese. - Q: How is his Japanese?",
+    "originalExplanation": "It is written that \"He speaks Japanese skillfully, just like a Japanese person.\""
+  },
+  {
+    "id": "n3_r_20",
+    "file": "questions_n3_reading",
+    "passage": "環境問題について、一人ひとりが真剣に考えなければならない時代だ。",
+    "question": "筆者は何について真剣に考えるべきだと言っていますか。",
+    "correct": "環境問題",
+    "wrong": [
+      "一人ひとりが抱える個人的で真剣な問題",
+      "一人ひとりではなく、専門家が考えるべき環境問題",
+      "これからの時代に真剣に考えなくてはならない教育問題"
+    ],
+    "english": "It is an era where each individual must seriously think about environmental problems. - Q: What does the author say we must seriously think about?",
+    "originalExplanation": "It says, \"Regarding environmental problems, each individual should seriously...\""
+  },
+  {
+    "id": "n3_r_21",
+    "file": "questions_n3_reading",
+    "passage": "会議の資料は、明日の朝までに完成させるようにしてください。",
+    "question": "いつまでに資料を完成させますか。",
+    "correct": "明日の朝までに",
+    "wrong": [
+      "明日の朝から完成させるように",
+      "明日の夜から完成させ始めるように",
+      "来週の会議の朝までに"
+    ],
+    "english": "Please make sure to have the meeting materials completed by tomorrow morning. - Q: By when should the materials be completed?",
+    "originalExplanation": "It is instructed, 'Please complete it by tomorrow morning.'"
+  },
+  {
+    "id": "n3_r_22",
+    "file": "questions_n3_reading",
+    "passage": "スマートフォンの普及により、生活は便利になりましたが、その一方で本を読む時間が減りました。",
+    "question": "スマートフォンの普及によって何が減りましたか。",
+    "correct": "本を読む時間",
+    "wrong": [
+      "スマートフォンで本を読む時間",
+      "生活が便利にならない時間",
+      "本を読んで生活を便利にする時間"
+    ],
+    "english": "With the spread of smartphones, life has become convenient, but on the other hand, reading time has decreased. - Q: What decreased due to the spread of smartphones?",
+    "originalExplanation": "It is stated, 'On the other hand, the time to read books decreased.'"
+  },
+  {
+    "id": "n3_r_23",
+    "file": "questions_n3_reading",
+    "passage": "あの人はいつも笑顔で、周りの人を明るくする力を持っています。",
+    "question": "あの人はどんな力を持っていますか。",
+    "correct": "周りの人を明るくする力",
+    "wrong": [
+      "周りの人が明るいと笑顔になる力",
+      "いつも笑顔で周りの人を急がせる力",
+      "笑顔だけで周りの人を明るくできない力"
+    ],
+    "english": "That person always has a smile and has the power to brighten the people around them. - Q: What kind of power does that person have?",
+    "originalExplanation": "It is written, 'It has the power to brighten the people around you.'"
+  },
+  {
+    "id": "n3_r_24",
+    "file": "questions_n3_reading",
+    "passage": "今年の夏は異常なほど暑く、クーラーをつけっぱなしにしないと眠れません。",
+    "question": "今年の夏はどうですか。",
+    "correct": "異常なほど暑い",
+    "wrong": [
+      "クーラーをつけっぱなしにできるほど暑い",
+      "異常なほど暑いが、クーラーはいらない",
+      "今年はいつもと同じくらい暑い"
+    ],
+    "english": "This summer is abnormally hot, and I cannot sleep unless I leave the AC on constantly. - Q: How is this summer?",
+    "originalExplanation": "It is stated at the beginning, 'This summer is abnormally hot.'"
+  },
+  {
+    "id": "n3_r_25",
+    "file": "questions_n3_reading",
+    "passage": "約束したからには、絶対に守らなければなりません。",
+    "question": "筆者は約束についてどう考えていますか。",
+    "correct": "絶対に守らなければならない",
+    "wrong": [
+      "約束したからには守らなくてもいい時がある",
+      "無理をしてまで絶対に守る必要はない",
+      "誰かと約束した時だけは守らなければならない"
+    ],
+    "english": "Now that passing a promise, it must absolutely be kept. - Q: What does the author think about promises?",
+    "originalExplanation": "It is argued, 'We must absolutely follow it.'"
+  },
+  {
+    "id": "n3_r_26",
+    "file": "questions_n3_reading",
+    "passage": "子供には、自然の中で自由に遊ばせたいと思っている親が多い。",
+    "question": "多くの親はどう思っていますか。",
+    "correct": "自然の中で自由に遊ばせたい",
+    "wrong": [
+      "子供が自然の中で遊びたがっている",
+      "自由に遊ばせるより自然について勉強させたい",
+      "自然の中より家で自由に遊ばせたい"
+    ],
+    "english": "Many parents want to let their children play freely in nature. - Q: What do many parents think?",
+    "originalExplanation": "It is written, 'I want to let them play freely in nature.'"
+  },
+  {
+    "id": "n3_r_27",
+    "file": "questions_n3_reading",
+    "passage": "彼は才能があるうえに、努力も惜しまないので、成功するのは当然だ。",
+    "question": "なぜ彼は成功するのが当然ですか。",
+    "correct": "才能があって努力もするから",
+    "wrong": [
+      "才能があるから努力しなくてもいいから",
+      "努力は少し惜しむが、素晴らしい才能があるから",
+      "特別な才能はないが、努力を惜しまないから"
+    ],
+    "english": "Because he has talent and on top of that spares no effort, it is natural he succeeds. - Q: Why is it natural for him to succeed?",
+    "originalExplanation": "It states that both reasons, 'not only talented but also willing to work hard,' are factors for success."
+  },
+  {
+    "id": "n3_r_28",
+    "file": "questions_n3_reading",
+    "passage": "旅行先で道に迷ってしまい、結局タクシーに乗ってホテルへ帰った。",
+    "question": "道に迷った後、どうやってホテルへ帰りましたか。",
+    "correct": "タクシーに乗って帰った",
+    "wrong": [
+      "道に迷わなかったので歩いて帰った",
+      "結局タクシーに乗らずにホテルへ帰った",
+      "ホテルに向かうタクシーの中で道に迷った"
+    ],
+    "english": "I got lost at the travel destination, and ultimately took a taxi back to the hotel. - Q: How did they return to the hotel after getting lost?",
+    "originalExplanation": "It says, 'In the end, I took a taxi back to the hotel.'"
+  },
+  {
+    "id": "n3_r_29",
+    "file": "questions_n3_reading",
+    "passage": "この仕事は、体力というより、精神力が必要な仕事です。",
+    "question": "この仕事には何がより必要ですか。",
+    "correct": "精神力",
+    "wrong": [
+      "精神力というより体力",
+      "体力ではなくお金",
+      "精神力よりも時間"
+    ],
+    "english": "This job requires mental strength rather than physical strength. - Q: What is more necessary for this job?",
+    "originalExplanation": "It states, 'More than physical strength, mental strength is necessary,' so mental strength is more required."
+  },
+  {
+    "id": "n3_r_30",
+    "file": "questions_n3_reading",
+    "passage": "期待していたわりには、映画は面白くなかった。",
+    "question": "映画はどうでしたか。",
+    "correct": "期待していたほど面白くなかった",
+    "wrong": [
+      "期待していた通りに面白かった",
+      "期待していなかったがとても面白かった",
+      "期待通りではなかったが面白かった"
+    ],
+    "english": "Considering my expectations, the movie was not interesting. - Q: How was the movie?",
+    "originalExplanation": "It evaluates, 'The movie was not as interesting as I had expected.'"
+  },
+  {
+    "id": "n3_r_p4_31",
+    "file": "questions_n3_reading",
+    "passage": "図書館からのお知らせ\n来月10日から15日まで、本の整理のため、図書館は休みになります。この間、本を借りることはできませんが、返すことはできます。返す時は、図書館の入り口にある「返却ポスト」に入れてください。また、休みの間に返す予定だった本は、20日までに返せば問題ありません。",
+    "question": "[1/3] 休みの間、図書館で何ができますか。",
+    "correct": "本を返すこと",
+    "wrong": [
+      "本を借りたり返すこと",
+      "図書館の中で本を読むこと",
+      "休みの間に入口で本を借りること"
+    ],
+    "english": "Notice from the Library\nFrom the 10th to the 15th of next month, the library will be closed for book inventory. During this time, you cannot borrow books, but you can return them. When returning, please put them in the \"Return Post\" at the library entrance. Also, there is no problem if books scheduled to be returned during the closure are returned by the 20th. - Q: What can you do at the library during the closure?",
+    "originalExplanation": "The text states, 'You cannot borrow books, but you can return them.'"
+  },
+  {
+    "id": "n3_r_p4_32",
+    "file": "questions_n3_reading",
+    "passage": "図書館からのお知らせ\n来月10日から15日まで、本の整理のため、図書館は休みになります。この間、本を借りることはできませんが、返すことはできます。返す時は、図書館の入り口にある「返却ポスト」に入れてください。また、休みの間に返す予定だった本は、20日までに返せば問題ありません。",
+    "question": "[2/3] 本を返す時、どうすればいいですか。",
+    "correct": "入り口のポストに入れる",
+    "wrong": [
+      "図書館の中のポストに返す",
+      "20日までに受付の人に渡す",
+      "休みが終わるまで本をポストに入れておく"
+    ],
+    "english": "... Q: What should you do when you return a book?",
+    "originalExplanation": "The text states, 'When returning, please put them in the \"Return Post\" located at the library entrance.'"
+  },
+  {
+    "id": "n3_r_p4_33",
+    "file": "questions_n3_reading",
+    "passage": "図書館からのお知らせ\n来月10日から15日まで、本の整理のため、図書館は休みになります。この間、本を借りることはできませんが、返すことはできます。返す時は、図書館の入り口にある「返却ポスト」に入れてください。また、休みの間に返す予定だった本は、20日までに返せば問題ありません。",
+    "question": "[3/3] 休みの間に返す予定だった本は、いつまでに返せばいいですか。",
+    "correct": "20日まで",
+    "wrong": [
+      "10日まで",
+      "15日まで",
+      "休みの間に返す予定の日に"
+    ],
+    "english": "... Q: By when should books scheduled to be returned during the closure be returned?",
+    "originalExplanation": "At the end of the text, it says, 'Books that were scheduled to be returned during the break can be returned by the 20th without any problem.'"
+  },
+  {
+    "id": "n3_r_p4_34",
+    "file": "questions_n3_reading",
+    "passage": "田中先輩、お疲れ様です。\n来週の火曜日に予定していた歓迎会ですが、新入社員の山田さんが熱を出してしまい、来られないそうです。せっかくなので全員が揃う日にしたいと思い、金曜日に変更することは可能でしょうか。ご都合を教えていただけると助かります。よろしくお願いします。",
+    "question": "[1/3] このメールを書いた一番の目的は何ですか。",
+    "correct": "歓迎会の日を金曜日に変えたいと相談すること",
+    "wrong": [
+      "山田さんが熱を出したことを知らせて謝ること",
+      "山田さんが来られるように歓迎会を中止すること",
+      "田中先輩が金曜日に何をするか質問すること"
+    ],
+    "english": "Senior Tanaka, good work.\nRegarding the welcome party scheduled for next Tuesday, it seems the new employee Yamada caught a fever and cannot come. Since it is a special occasion, I want to make it a day everyone can gather, so would it be possible to change it to Friday? It would be helpful if you could let me know your availability. Best regards. - Q: What is the main purpose of this email?",
+    "originalExplanation": "The core purpose of the email is a consultation about the schedule: 'I want to set a day when everyone can attend, so would it be possible to change it to Friday?'"
+  },
+  {
+    "id": "n3_r_p4_35",
+    "file": "questions_n3_reading",
+    "passage": "田中先輩、お疲れ様です。\n来週の火曜日に予定していた歓迎会ですが、新入社員の山田さんが熱を出してしまい、来られないそうです。せっかくなので全員が揃う日にしたいと思い、金曜日に変更することは可能でしょうか。ご都合を教えていただけると助かります。よろしくお願いします。",
+    "question": "[2/3] なぜ予定を変えたいのですか。",
+    "correct": "新しく入った人が病気で来られないから",
+    "wrong": [
+      "新しく入った人が金曜日に熱を出したから",
+      "全員が揃う日に新しい人が来られないから",
+      "田中先輩の都合が悪くて来られないから"
+    ],
+    "english": "... Q: Why do they want to change the schedule?",
+    "originalExplanation": "The reason for wanting to change the schedule is, 'New employee Ms. Yamada caught a fever and apparently cannot come (therefore, I want a day when everyone can attend).'"
+  },
+  {
+    "id": "n3_r_p4_36",
+    "file": "questions_n3_reading",
+    "passage": "田中先輩、お疲れ様です。\n来週の火曜日に予定していた歓迎会ですが、新入社員の山田さんが熱を出してしまい、来られないそうです。せっかくなので全員が揃う日にしたいと思い、金曜日に変更することは可能でしょうか。ご都合を教えていただけると助かります。よろしくお願いします。",
+    "question": "[3/3] メールを受け取った人（田中先輩）は、この後何をしなければなりませんか。",
+    "correct": "金曜日に出席できるかどうかを返事する",
+    "wrong": [
+      "金曜日までに山田さんに自分の都合を返事する",
+      "来週の火曜日に歓迎会に出席するか返事する",
+      "山田さんが来られる金曜日に歓迎会を準備する"
+    ],
+    "english": "... Q: What must the person who received the email (Senior Tanaka) do after this?",
+    "originalExplanation": "Since the sender wrote, 'I would appreciate it if you could let me know your availability,' you need to reply about your availability for Friday (whether you can attend)."
+  },
+  {
+    "id": "n3_r_p4_37",
+    "file": "questions_n3_reading",
+    "passage": "最近、私の周りで「朝活」をしている人が多い。朝活とは、仕事が始まる前の朝の時間を使って、勉強をしたり運動をしたりすることだ。毎日忙しくて自分の時間が取れないという人も、いつもより1時間早く起きるだけで、色々なことができると気がつくのだ。私も先週から朝に英語の勉強を始めてみたが、夜に勉強するよりも頭がすっきりしていて、とてもはかどっている。ただ、夜は早く寝ないと次の日が辛くなるのが少し問題だ。",
+    "question": "[1/4] 「朝活」とは何ですか。",
+    "correct": "仕事の前の時間に勉強や運動をすること",
+    "wrong": [
+      "いつもより1時間早く起きて仕事をすること",
+      "夜にやっていた勉強を朝に少しだけ見直すこと",
+      "毎日忙しくて取れない自分の時間を夜に作ること"
+    ],
+    "english": "Recently, many people around me are doing \"Asakatsu\" (morning activities). Asakatsu is using the morning time before work starts to study or exercise. Even people who say they are busy every day and have no time for themselves realize they can do various things just by waking up one hour earlier. I also started studying English in the morning last week, and my head is clearer than when studying at night, making good progress. However, it is a bit of a problem that if I don't sleep early at night, the next day becomes tough. - Q: What is \"Asakatsu\"?",
+    "originalExplanation": "The second sentence defines it: 'Morning activity means using the time before work starts to study or exercise.'"
+  },
+  {
+    "id": "n3_r_p4_38",
+    "file": "questions_n3_reading",
+    "passage": "最近、私の周りで「朝活」をしている人が多い。朝活とは、仕事が始まる前の朝の時間を使って、勉強をしたり運動をしたりすることだ。毎日忙しくて自分の時間が取れないという人も、いつもより1時間早く起きるだけで、色々なことができると気がつくのだ。私も先週から朝に英語の勉強を始めてみたが、夜に勉強するよりも頭がすっきりしていて、とてもはかどっている。ただ、夜は早く寝ないと次の日が辛くなるのが少し問題だ。",
+    "question": "[2/4] なぜ朝活をする人が多いと言っていますか。",
+    "correct": "自分の時間が持てることに気づくから",
+    "wrong": [
+      "いつもより1時間早く起きるだけで仕事ができるから",
+      "毎日忙しくて仕事が始まる前の時間が取れないから",
+      "夜に勉強するよりも英語の勉強がはかどるから"
+    ],
+    "english": "... Q: Why does the author say many people are doing Asakatsu?",
+    "originalExplanation": "The reason is explained: 'You realize you can do various things just by waking up one hour earlier than usual.'"
+  },
+  {
+    "id": "n3_r_p4_39",
+    "file": "questions_n3_reading",
+    "passage": "最近、私の周りで「朝活」をしている人が多い。朝活とは、仕事が始まる前の朝の時間を使って、勉強をしたり運動をしたりすることだ。毎日忙しくて自分の時間が取れないという人も、いつもより1時間早く起きるだけで、色々なことができると気がつくのだ。私も先週から朝に英語の勉強を始めてみたが、夜に勉強するよりも頭がすっきりしていて、とてもはかどっている。ただ、夜は早く寝ないと次の日が辛くなるのが少し問題だ。",
+    "question": "[3/4] 筆者が朝活を始めてどう感じましたか。",
+    "correct": "頭がはっきりしていて勉強が良いペースで進む",
+    "wrong": [
+      "勉強ははかどるが、夜に勉強するよりも頭がすっきりしない",
+      "英語の勉強が夜よりはかどって、次の日が辛くなる",
+      "頭はすっきりしているが、夜早く寝ないと勉強できない"
+    ],
+    "english": "... Q: How did the author feel after starting Asakatsu?",
+    "originalExplanation": "It states, 'Studying at night is less effective because my mind is clearer in the morning, and I'm making good progress.'"
+  },
+  {
+    "id": "n3_r_p4_40",
+    "file": "questions_n3_reading",
+    "passage": "最近、私の周りで「朝活」をしている人が多い。朝活とは、仕事が始まる前の朝の時間を使って、勉強をしたり運動をしたりすることだ。毎日忙しくて自分の時間が取れないという人も、いつもより1時間早く起きるだけで、色々なことができると気がつくのだ。私も先週から朝に英語の勉強を始めてみたが、夜に勉強するよりも頭がすっきりしていて、とてもはかどっている。ただ、夜は早く寝ないと次の日が辛くなるのが少し問題だ。",
+    "question": "[4/4] 筆者が感じている「問題」は何ですか。",
+    "correct": "夜早く寝ないと翌朝起きるのがしんどいこと",
+    "wrong": [
+      "次の日が辛くなるので、夜は早めに起きなくてはいけないこと",
+      "朝活をすると、夜の時間が短くなって勉強できないこと",
+      "毎朝1時間早く起きると、仕事中に眠くなってしまうこと"
+    ],
+    "english": "... Q: What is the \"problem\" the author is feeling?",
+    "originalExplanation": "At the end of the text, it is written, 'However, the slight problem is that if I don't go to bed early at night, the next day becomes tough.'"
+  },
+  {
+    "id": "n3_r_p5_41",
+    "file": "questions_n3_reading",
+    "passage": "日本の温泉には独特のルールがあります。まず、お湯に入る前に必ず体を洗わなければなりません。また、タオルをお湯の中に入れてはいけません。これはお湯を綺麗に保つためです。そして、お風呂から上がる時は、脱衣所に出る前にタオルで体を軽く拭くのがマナーです。これらのルールさえ守れば、温泉はとてもリラックスできる場所です。",
+    "question": "[1/3] 温泉に入る前に、何をしなければなりませんか。",
+    "correct": "体を洗うこと",
+    "wrong": [
+      "タオルをお湯の中に入れて体を洗うこと",
+      "体を洗ってから水を飲むこと",
+      "お風呂から上がるときに脱衣所で体を洗うこと"
+    ],
+    "english": "There are unique rules in Japanese hot springs. First, you must wash your body before entering the water. Also, you must not put your towel in the water. This is to keep the water clean. And when getting out of the bath, it is manners to lightly wipe your body with a towel before going to the dressing room. As long as you follow these rules, a hot spring is a very relaxing place. - Q: What must you do before entering the hot spring?",
+    "originalExplanation": "It states, \"Before entering the hot water, you must wash your body.\""
+  },
+  {
+    "id": "n3_r_p5_42",
+    "file": "questions_n3_reading",
+    "passage": "日本の温泉には独特のルールがあります。まず、お湯に入る前に必ず体を洗わなければなりません。また、タオルをお湯の中に入れてはいけません。これはお湯を綺麗に保つためです。そして、お風呂から上がる時は、脱衣所に出る前にタオルで体を軽く拭くのがマナーです。これらのルールさえ守れば、温泉はとてもリラックスできる場所です。",
+    "question": "[2/3] なぜタオルをお湯の中に入れてはいけないのですか。",
+    "correct": "お湯を綺麗に保つため",
+    "wrong": [
+      "体を洗うためのタオルが濡れてしまうから",
+      "お湯の中でタオルを使うのがマナーだから",
+      "タオルをお湯の中に入れるとリラックスできないから"
+    ],
+    "english": "... Q: Why must you not put the towel in the water?",
+    "originalExplanation": "The reason is clearly stated: \"This is to keep the hot water clean.\""
+  },
+  {
+    "id": "n3_r_p5_43",
+    "file": "questions_n3_reading",
+    "passage": "日本の温泉には独特のルールがあります。まず、お湯に入る前に必ず体を洗わなければなりません。また、タオルをお湯の中に入れてはいけません。これはお湯を綺麗に保つためです。そして、お風呂から上がる時は、脱衣所に出る前にタオルで体を軽く拭くのがマナーです。これらのルールさえ守れば、温泉はとてもリラックスできる場所です。",
+    "question": "[3/3] お風呂から上がる時のマナーは何ですか。",
+    "correct": "脱衣所に出る前に体を軽く拭くこと",
+    "wrong": [
+      "お風呂から出た後、脱衣所で体を軽く拭くこと",
+      "タオルを綺麗に保つために服を着てから拭くこと",
+      "お湯の中でタオルを使って体を軽く洗うこと"
+    ],
+    "english": "... Q: What is the manners when getting out of the bath?",
+    "originalExplanation": "It is written, \"It is good manners to lightly dry your body with a towel before going to the changing room.\""
+  },
+  {
+    "id": "n3_r_p5_44",
+    "file": "questions_n3_reading",
+    "passage": "最近の調査で、若者の読書量が減っていることが分かりました。1ヶ月に全く本を読まないと答えた人は約50%で、その理由の多くは「スマートフォンで動画やSNSを見るのに忙しいから」でした。しかし、電子書籍でなら読むという人も増えており、紙の本を持つ人が減っているだけで、文字を読む習慣が完全になくなったわけではありません。",
+    "question": "[1/3] 1ヶ月に本を全く読まない若者はどのくらいいますか。",
+    "correct": "約半分",
+    "wrong": [
+      "3人に1人くらい",
+      "月に1冊だけ本を読む人の約半数",
+      "読書量が減っている若者の全員"
+    ],
+    "english": "Recent surveys show that the amount of reading among young people is decreasing. About 50% of people answered they do not read books at all in a month, and the reason for many was \"because I am busy watching videos and SNS on my smartphone\". However, the number of people who say they would read if it is an e-book is increasing, and it is just that people holding paper books are decreasing, not that the habit of reading texts has completely disappeared. - Q: About how many young people do not read books at all in a month?",
+    "originalExplanation": "It says that about 50% of people answered that they don't read books at all in a month, and 50% is about half."
+  },
+  {
+    "id": "n3_r_p5_45",
+    "file": "questions_n3_reading",
+    "passage": "最近の調査で、若者の読書量が減っていることが分かりました。1ヶ月に全く本を読まないと答えた人は約50%で、その理由の多くは「スマートフォンで動画やSNSを見るのに忙しいから」でした。しかし、電子書籍でなら読むという人も増えており、紙の本を持つ人が減っているだけで、文字を読む習慣が完全になくなったわけではありません。",
+    "question": "[2/3] 本を読まない一番の理由は何ですか。",
+    "correct": "スマホで動画などを見るのに忙しいから",
+    "wrong": [
+      "紙の本を持つ若者が減って忙しいから",
+      "動画は見るが、電子書籍を読む習慣がないから",
+      "スマートフォンで読書するための時間がないから"
+    ],
+    "english": "... Q: What is the primary reason for not reading books?",
+    "originalExplanation": "It is explained that \"The main reason for this was 'being busy watching videos and SNS on smartphones'.\""
+  },
+  {
+    "id": "n3_r_p5_46",
+    "file": "questions_n3_reading",
+    "passage": "最近の調査で、若者の読書量が減っていることが分かりました。1ヶ月に全く本を読まないと答えた人は約50%で、その理由の多くは「スマートフォンで動画やSNSを見るのに忙しいから」でした。しかし、電子書籍でなら読むという人も増えており、紙の本を持つ人が減っているだけで、文字を読む習慣が完全になくなったわけではありません。",
+    "question": "[3/3] 筆者は若者の活字ばなれについてどう考えていますか。",
+    "correct": "電子書籍を読む人もいるので、文字を読む習慣は完全にはなくなっていない",
+    "wrong": [
+      "紙の本を持つ人が減ったので、文字を読む習慣はなくなった",
+      "スマートフォンの普及で、電子書籍も完全に読まれなくなった",
+      "若者は約50%の人が完全に文字を読まなくなっている"
+    ],
+    "english": "... Q: What does the author think about young people moving away from print?",
+    "originalExplanation": "It concludes, \"The habit of reading is not completely lost.\""
+  },
+  {
+    "id": "n3_r_p5_47",
+    "file": "questions_n3_reading",
+    "passage": "私は先月、新しいアパートに引っ越しました。前の部屋は駅から近くて便利でしたが、大きな道路に面していたため、夜でも車の音がうるさくてよく眠れませんでした。新しい部屋は駅から歩いて20分もかかりますが、静かな住宅街にあるので、とても生活しやすいです。最初は「駅から遠いのは不便だ」と思っていましたが、毎日20分歩くことで良い運動になり、結果的に体調も良くなりました。住む場所を選ぶ時は、便利さだけでなく「環境」も大切だと学びました。",
+    "question": "[1/4] なぜ筆者は引っ越しをしましたか。",
+    "correct": "前の部屋の車の音がうるさくて眠れなかったから",
+    "wrong": [
+      "新しい部屋が大きな道路に面していて静かだから",
+      "毎日20分歩いて結果的に体調を良くしたかったから",
+      "前の部屋は駅から近かったが不便だったから"
+    ],
+    "english": "I moved to a new apartment last month. The previous room was close to the station and convenient, but because it faced a large road, the sound of cars was loud even at night and I could not sleep well. The new room takes 20 minutes to walk from the station, but because it is in a quiet residential area, it is very easy to live in. At first I thought \"being far from the station is inconvenient\", but walking 20 minutes every day became good exercise, and as a result, my physical condition improved. I learned that when choosing a place to live, not only convenience but also \"environment\" is important. - Q: Why did the author move?",
+    "originalExplanation": "Regarding the previous room, the person says, \"The noise from the cars made it difficult to sleep.\""
+  },
+  {
+    "id": "n3_r_p5_48",
+    "file": "questions_n3_reading",
+    "passage": "私は先月、新しいアパートに引っ越しました。前の部屋は駅から近くて便利でしたが、大きな道路に面していたため、夜でも車の音がうるさくてよく眠れませんでした。新しい部屋は駅から歩いて20分もかかりますが、静かな住宅街にあるので、とても生活しやすいです。最初は「駅から遠いのは不便だ」と思っていましたが、毎日20分歩くことで良い運動になり、結果的に体調も良くなりました。住む場所を選ぶ時は、便利さだけでなく「環境」も大切だと学びました。",
+    "question": "[2/4] 新しい部屋の悪いところは何ですか。",
+    "correct": "駅から歩いて20分かかること",
+    "wrong": [
+      "大きな道路から遠くて車の音が聞こえないこと",
+      "毎日20分歩くと体調が悪くなってしまうこと",
+      "静かな住宅街にあるので生活が不便なこと"
+    ],
+    "english": "... Q: What is the bad part about the new room?",
+    "originalExplanation": "It is mentioned that the new room is a 20-minute walk from the station, which is a negative point."
+  },
+  {
+    "id": "n3_r_p5_49",
+    "file": "questions_n3_reading",
+    "passage": "私は先月、新しいアパートに引っ越しました。前の部屋は駅から近くて便利でしたが、大きな道路に面していたため、夜でも車の音がうるさくてよく眠れませんでした。新しい部屋は駅から歩いて20分もかかりますが、静かな住宅街にあるので、とても生活しやすいです。最初は「駅から遠いのは不便だ」と思っていましたが、毎日20分歩くことで良い運動になり、結果的に体調も良くなりました。住む場所を選ぶ時は、便利さだけでなく「環境」も大切だと学びました。",
+    "question": "[3/4] 駅から遠いことについて、筆者は今どう思っていますか。",
+    "correct": "良い運動になって体調が良くなったので満足している",
+    "wrong": [
+      "毎日の運動にはなるが、やはり不便で生活しにくい",
+      "駅から遠くて不便なので、毎日車を使うようになった",
+      "便利だが、環境がよくないのであまり満足していない"
+    ],
+    "english": "... Q: What does the author think now about being far from the station?",
+    "originalExplanation": "Although initially finding it inconvenient, the person now views it positively, stating, \"Walking for 20 minutes every day has become good exercise, and as a result, my physical condition has improved.\""
+  },
+  {
+    "id": "n3_r_p5_50",
+    "file": "questions_n3_reading",
+    "passage": "私は先月、新しいアパートに引っ越しました。前の部屋は駅から近くて便利でしたが、大きな道路に面していたため、夜でも車の音がうるさくてよく眠れませんでした。新しい部屋は駅から歩いて20分もかかりますが、静かな住宅街にあるので、とても生活しやすいです。最初は「駅から遠いのは不便だ」と思っていましたが、毎日20分歩くことで良い運動になり、結果的に体調も良くなりました。住む場所を選ぶ時は、便利さだけでなく「環境」も大切だと学びました。",
+    "question": "[4/4] 筆者が部屋選びで一番大切だと思ったことは何ですか。",
+    "correct": "便利さだけではなく、生活の環境",
+    "wrong": [
+      "駅から歩いて20分もかかるという便利さ",
+      "大きな道路に面している便利で静かな環境",
+      "毎日20分歩けるような駅から近いという環境"
+    ],
+    "english": "... Q: What did the author think is most important when choosing a room?",
+    "originalExplanation": "At the end of the text, the author states, \"I learned that not only convenience but also the 'environment' is important.\""
+  },
+  {
+    "id": "n3_r4_01",
+    "file": "questions_n3_reading_short",
+    "passage": "先週、駅前に新しいパン屋ができた。値段は少し高いが、どのパンもとてもおいしい。特に朝焼きたてのクロワッサンは、外はサクサクで中はふわふわだ。朝早くから並ぶ人もいるらしい。私は毎朝ここで朝食を買うようになったが、財布には少し厳しい。",
+    "question": "筆者は この パン屋 について どう 思っているか。",
+    "correct": "おいしいが値段が高いのが少し困る",
+    "wrong": [
+      "値段が安くておいしいので毎日通っている",
+      "朝早く並ぶのが大変なのでもう行きたくない",
+      "クロワッサン以外のパンはあまりおいしくない"
+    ],
+    "english": "A new bakery opened in front of the station last week... Q: What does the author think about this bakery?",
+    "originalExplanation": "This can be understood from the author stating that while the bread is delicious, buying it every morning is a bit tough on their wallet."
+  },
+  {
+    "id": "n3_r4_02",
+    "file": "questions_n3_reading_short",
+    "passage": "私は犬を飼っている。毎朝6時に起きて散歩に連れて行く。正直、寒い冬の朝は起きるのがつらい。しかし、散歩から帰ってくると犬がうれしそうに尻尾を振っているのを見ると、「明日もがんばろう」という気持ちになる。",
+    "question": "筆者が 「明日も がんばろう」と 思うのは なぜか。",
+    "correct": "犬がうれしそうにしている姿を見るから",
+    "wrong": [
+      "冬の朝でも散歩をすると体が温まるから",
+      "毎朝6時に起きる習慣が健康に良いと感じるから",
+      "犬が散歩に行きたがって尻尾を振るから"
+    ],
+    "english": "I have a dog. I wake up at 6 every morning to take it for a walk... Q: Why does the author think \"I'll do my best tomorrow too\"?",
+    "originalExplanation": "The author states they feel motivated when they return from a walk and see their dog wagging its tail happily."
+  },
+  {
+    "id": "n3_r4_03",
+    "file": "questions_n3_reading_short",
+    "passage": "最近、スマートフォンで本を読む人が増えている。紙の本は重くて持ち運びが大変だが、電子書籍なら何冊でも持ち歩ける。しかし、私は紙の本をめくる感覚が好きなので、やはり紙の本を選んでしまう。便利さだけが大切なわけではないと思う。",
+    "question": "筆者が 言いたいことは 何か。",
+    "correct": "便利さよりも自分の好きな感覚を大切にしたい",
+    "wrong": [
+      "電子書籍の方が便利なので紙の本は読まなくなった",
+      "スマートフォンで本を読む人が増えているのは問題だ",
+      "紙の本は重いので電子書籍に変えるべきだ"
+    ],
+    "english": "Recently, more people are reading books on smartphones... Q: What does the author want to say?",
+    "originalExplanation": "The author states that while e-books are convenient, they still choose physical books because they like the feeling of turning pages, showing that convenience isn't everything."
+  },
+  {
+    "id": "n3_r4_04",
+    "file": "questions_n3_reading_short",
+    "passage": "友達に「日本語が上手ですね」と言われると、うれしい反面、少し困ることがある。相手がゆっくり話してくれなくなるからだ。実際にはまだ分からない言葉もたくさんあるのに、全部分かると思われてしまう。褒められるのはうれしいが、本当のレベルを知ってほしいとも思う。",
+    "question": "筆者が 困っていることは 何か。",
+    "correct": "上手だと思われて、相手が話すスピードを落としてくれなくなること",
+    "wrong": [
+      "友達に褒められることが少なくて自信が持てないこと",
+      "日本語が上手になったので、勉強する気持ちがなくなったこと",
+      "分からない言葉があっても、友達に聞くのが恥ずかしいこと"
+    ],
+    "english": "When friends say \"Your Japanese is good\", I'm happy but also a bit troubled... Q: What is the author troubled about?",
+    "originalExplanation": "The author is troubled because when people assume they are fluent in Japanese, they stop speaking slowly, even though the author still doesn't understand many words."
+  },
+  {
+    "id": "n3_r4_05",
+    "file": "questions_n3_reading_short",
+    "passage": "最近、料理を始めた。最初は簡単なものしか作れなかったが、少しずつレシピを見ながら新しい料理に挑戦している。失敗することも多いが、家族が「おいしい」と言ってくれた時は、苦労した甲斐があったと感じる。",
+    "question": "筆者が 料理について 感じていることは 何か。",
+    "correct": "失敗もあるが、家族に喜ばれるとやりがいを感じる",
+    "wrong": [
+      "簡単な料理しか作れないので料理をやめようと思っている",
+      "家族が毎回おいしいと言ってくれるので失敗したことがない",
+      "レシピを見なくても新しい料理が作れるようになった"
+    ],
+    "english": "I recently started cooking... Q: What does the author feel about cooking?",
+    "originalExplanation": "The author states that even though they often fail, they feel it is worth the effort when their family tells them the food is delicious."
+  },
+  {
+    "id": "n3_r4_06",
+    "file": "questions_n3_reading_short",
+    "passage": "先月、10年ぶりに小学校の同窓会に行った。みんな大人になっていて、最初は誰が誰だか分からなかった。しかし、話し始めると昔の記憶がよみがえり、あっという間に時間が過ぎた。やはり子供の頃の友達は特別だと改めて感じた。",
+    "question": "筆者が 同窓会で 感じたことは 何か。",
+    "correct": "子供の頃の友達とのつながりは特別なものだ",
+    "wrong": [
+      "10年経つと友達の顔は分からなくなるので寂しい",
+      "大人になると昔の話をしても楽しくなくなる",
+      "同窓会は時間の無駄なのでもう行かないと決めた"
+    ],
+    "english": "Last month, I went to my elementary school reunion for the first time in 10 years... Q: What did the author feel at the reunion?",
+    "originalExplanation": "The author states that when they started talking, old memories came back, making them feel once again that childhood friends are indeed special."
+  },
+  {
+    "id": "n3_r4_07",
+    "file": "questions_n3_reading_short",
+    "passage": "会社の近くに新しくできたラーメン屋に行った。味は悪くなかったが、店員の態度があまり良くなかった。注文してから30分も待たされたのに、謝りの言葉もなかった。どんなにおいしくても、接客が悪い店にはもう行きたくない。",
+    "question": "筆者が この 店に 行きたくない 理由は 何か。",
+    "correct": "味は問題ないが、店員の対応が悪かったから",
+    "wrong": [
+      "ラーメンの味があまりおいしくなかったから",
+      "30分待ったが結局注文できなかったから",
+      "新しい店なので味がまだ安定していないから"
+    ],
+    "english": "I went to a new ramen shop near my company... Q: Why doesn't the author want to go to this shop again?",
+    "originalExplanation": "The author explains that they don't want to go back because they were made to wait 30 minutes without an apology, showing that the staff's attitude was very poor."
+  },
+  {
+    "id": "n3_r4_08",
+    "file": "questions_n3_reading_short",
+    "passage": "日本では、電車の中でスマートフォンを見ている人がとても多い。ニュースを読んだり、ゲームをしたり、動画を見たりしている。私もつい見てしまうが、たまには窓の外の景色を楽しむのもいいのではないかと思う。",
+    "question": "筆者が 言いたいことは 何か。",
+    "correct": "スマートフォンばかり見ないで、たまには周りの景色も楽しんだほうがいい",
+    "wrong": [
+      "電車の中でスマートフォンを使うのは禁止すべきだ",
+      "電車で動画を見るのが1番楽しい時間の過ごし方だ",
+      "自分はスマートフォンを持っていないので窓の外を見ている"
+    ],
+    "english": "In Japan, many people look at their smartphones on the train... Q: What does the author want to say?",
+    "originalExplanation": "The author points out that many people are looking at their phones, and suggests that it would be nice to enjoy the scenery outside the window once in a while."
+  },
+  {
+    "id": "n3_r4_09",
+    "file": "questions_n3_reading_short",
+    "passage": "子供の頃、母がよく言っていた。「今やりたくないことは、大人になってもやりたくない。だから、やるなら今のうちだよ」と。当時はその意味がよく分からなかったが、大人になった今、その言葉の重みを実感している。",
+    "question": "筆者は 母の 言葉について どう 思っているか。",
+    "correct": "子供の頃は分からなかったが、今はその通りだと感じている",
+    "wrong": [
+      "子供の頃から母の言葉の意味をよく理解していた",
+      "大人になっても母の言葉は正しくないと思っている",
+      "母にもっと厳しく言ってほしかったと後悔している"
+    ],
+    "english": "When I was a child, my mother often said... Q: What does the author think about the mother's words?",
+    "originalExplanation": "The author states that although they didn't understand the meaning as a child, they have now grown up and truly realize the weight and truth of those words."
+  },
+  {
+    "id": "n3_r4_10",
+    "file": "questions_n3_reading_short",
+    "passage": "昨日、傘を持たずに出かけたら、突然雨が降ってきた。近くのコンビニでビニール傘を買ったが、家にはもう使わないビニール傘が五本もある。毎回買うのはもったいないので、折りたたみ傘をかばんに入れておこうと思った。",
+    "question": "筆者は なぜ 折りたたみ傘を 持ち歩こうと 思ったのか。",
+    "correct": "毎回ビニール傘を買うのがもったいないから",
+    "wrong": [
+      "ビニール傘は壊れやすくてすぐ使えなくなるから",
+      "折りたたみ傘の方がデザインがおしゃれだから",
+      "家にビニール傘が1本もないことに気づいたから"
+    ],
+    "english": "Yesterday, I went out without an umbrella and suddenly it started raining... Q: Why did the author decide to carry a folding umbrella?",
+    "originalExplanation": "The author mentions that they already have 5 unwanted plastic umbrellas at home and that buying one every time it rains is a waste of money."
+  },
+  {
+    "id": "n3_r4_11",
+    "file": "questions_n3_reading_short",
+    "passage": "引っ越しをして、新しいアパートに住み始めた。駅からは少し遠いが、近くに大きな公園があって静かだ。以前のアパートは駅に近くて便利だったが、夜も車の音がうるさかった。私にとっては、便利さよりも静かな環境のほうが大切だと気づいた。",
+    "question": "筆者が 新しい アパートを 選んだ 1番の 理由は 何か。",
+    "correct": "静かな環境で暮らしたかったから",
+    "wrong": [
+      "駅に近くて通勤に便利だったから",
+      "以前のアパートより家賃が安かったから",
+      "大きな公園で毎日運動ができるから"
+    ],
+    "english": "I moved and started living in a new apartment... Q: What is the main reason the author chose the new apartment?",
+    "originalExplanation": "The author states that while the previous apartment was convenient, it was noisy, so they realized that a quiet environment is more important to them."
+  },
+  {
+    "id": "n3_r4_12",
+    "file": "questions_n3_reading_short",
+    "passage": "日本語を勉強し始めて3年になる。最初の1年はひらがなとカタカナを覚えるだけで精一杯だった。しかし、最近はドラマを字幕なしで見られるようになり、自分の成長を感じている。あの時あきらめなくてよかったと心から思う。",
+    "question": "筆者が 1番 伝えたいことは 何か。",
+    "correct": "あきらめずに続けたおかげで成長を実感できている",
+    "wrong": [
+      "3年間で日本語を完璧にマスターすることができた",
+      "ひらがなとカタカナを覚えるのが1番難しかった",
+      "ドラマを見ることが日本語の勉強に最もよい方法だ"
+    ],
+    "english": "It's been 3 years since I started studying Japanese... Q: What does the author most want to convey?",
+    "originalExplanation": "The author states that through their recent ability to watch dramas without subtitles, they realize how glad they are that they didn't give up."
+  },
+  {
+    "id": "n3_r4_13",
+    "file": "questions_n3_reading_short",
+    "passage": "私の祖母は80歳だが、毎日30分のウォーキングを欠かさない。「歩くのをやめたら、体も心も年を取る」と言う。実際、祖母は同じ年齢の人より元気で、いつも笑顔だ。体を動かし続けることの大切さを、祖母から教わっている。",
+    "question": "筆者が この文章で 伝えたいことは 何か。",
+    "correct": "体を動かし続けることが健康を保つために大切だ",
+    "wrong": [
+      "80歳になったら毎日30分歩かなければならない",
+      "祖母は元気だが、もう歩くのをやめたほうがいい",
+      "同じ年齢の人より元気なのは笑顔でいるからだ"
+    ],
+    "english": "My grandmother is 80 years old but never misses her daily 30-minute walk... Q: What does the author want to convey?",
+    "originalExplanation": "The author states that seeing their 80-year-old grandmother stay energetic by walking 30 minutes every day taught them the importance of continuously exercising."
+  },
+  {
+    "id": "n3_r4_14",
+    "file": "questions_n3_reading_short",
+    "passage": "新しい仕事を始めて半年が経った。最初は覚えることが多くて毎日不安だった。しかし、先輩がいつも「困ったらいつでも聞いてね」と声をかけてくれたおかげで、少しずつ仕事に慣れることができた。周りの支えがあったからこそ、今の自分がある。",
+    "question": "筆者が 仕事に 慣れることができた 理由は 何か。",
+    "correct": "先輩がいつも助けてくれたから",
+    "wrong": [
+      "覚えることが少なくて簡単な仕事だったから",
+      "半年間一人で黙々と努力し続けたから",
+      "最初から不安なく仕事ができたから"
+    ],
+    "english": "Half a year has passed since I started my new job... Q: Why was the author able to get used to the job?",
+    "originalExplanation": "The author mentions that they were able to get used to the job little by little thanks to the support of a senior colleague who told them to ask questions anytime."
+  },
+  {
+    "id": "n3_r4_15",
+    "file": "questions_n3_reading_short",
+    "passage": "私はよく遅刻をする。目覚まし時計を三つセットしても、全部止めてまた寝てしまう。友達には「もっと早く寝ればいいのに」と言われるが、夜はなかなか眠れないのだ。早起きが得意な人がうらやましい。",
+    "question": "筆者が 遅刻する 原因は 何か。",
+    "correct": "夜なかなか眠れないので朝起きられない",
+    "wrong": [
+      "目覚まし時計を持っていないから",
+      "友達が起こしてくれないから",
+      "早く寝るのが嫌いだから"
+    ],
+    "english": "I often arrive late. Even if I set 3 alarm clocks... Q: What is the cause of the author being late?",
+    "originalExplanation": "The author states that the reason they can't wake up in the morning, despite setting 3 alarms, is that they have trouble falling asleep at night."
+  },
+  {
+    "id": "n3_r4_16",
+    "file": "questions_n3_reading_short",
+    "passage": "先日、電車の中で若い人が席を立ち、お年寄りに席を譲っているのを見た。お年寄りは「ありがとう」と笑顔で座った。小さなことだが、こうした思いやりの行動が社会を温かくするのだと思う。自分もできることから始めたい。",
+    "question": "筆者が 最も 伝えたいことは 何か。",
+    "correct": "小さな思いやりの行動が社会をより良くする",
+    "wrong": [
+      "電車ではいつもお年寄りに席を譲るべきだ",
+      "若い人はお年寄りに対してもっと厳しくすべきだ",
+      "席を譲られたお年寄りが笑顔だったので安心した"
+    ],
+    "english": "The other day, on a train, I saw a young person give up their seat to an elderly person... Q: What does the author most want to convey?",
+    "originalExplanation": "The author expresses that although it is a small act, seeing a young person give up their seat to an elderly person makes them feel that such consideration makes society better."
+  },
+  {
+    "id": "n3_r4_17",
+    "file": "questions_n3_reading_short",
+    "passage": "私の部屋には本棚が三つある。どれも本でいっぱいだ。読み終わった本は売ればいいと友達に言われるが、いつかまた読みたくなるかもしれないと思うと、なかなか手放せない。部屋は狭くなる一方だが、本に囲まれた生活が好きなのだから仕方がない。",
+    "question": "筆者が 本を 売らない 理由は 何か。",
+    "correct": "またいつか読みたくなるかもしれないから",
+    "wrong": [
+      "古い本は売っても高く売れないから",
+      "友達に本を売ってはいけないと言われたから",
+      "本棚にまだ空きスペースがたくさんあるから"
+    ],
+    "english": "I have 3 bookshelves in my room, all full of books... Q: Why doesn't the author sell the books?",
+    "originalExplanation": "The author states that they can't easily part with the books because they think they might want to read them again someday."
+  },
+  {
+    "id": "n3_r4_18",
+    "file": "questions_n3_reading_short",
+    "passage": "旅行は好きだが、計画を立てるのは苦手だ。いつも出発の前日になって慌てて準備を始める。先日も、ホテルの予約を忘れていて、当日に空いている部屋を探し回った。次こそは早めに準備しようと毎回思うが、結局同じことを繰り返している。",
+    "question": "筆者は どういう人だと 考えられるか。",
+    "correct": "旅行は好きだが、準備を後回しにしてしまう人",
+    "wrong": [
+      "旅行の計画を立てるのが得意で楽しんでいる人",
+      "旅行に行くのが嫌いで、いつも断る人",
+      "ホテルの予約を必ず早めにする几帳面な人"
+    ],
+    "english": "I like traveling, but I'm not good at making plans... Q: What kind of person is the author?",
+    "originalExplanation": "The author states that they like traveling, but they are not good at making plans, leaving reservations and preparations until the very last minute."
+  },
+  {
+    "id": "n3_r4_19",
+    "file": "questions_n3_reading_short",
+    "passage": "最近、コーヒーを飲みすぎて夜眠れなくなった。医者に相談したら、「午後3時以降はカフェインを取らないように」と言われた。それ以来、午後はカフェインの入っていないお茶を飲むようにしている。おかげで、夜ぐっすり眠れるようになった。",
+    "question": "筆者が 夜 眠れるように なった 理由は 何か。",
+    "correct": "午後にカフェインを取るのをやめたから",
+    "wrong": [
+      "コーヒーを飲む量を朝も含めてすべてやめたから",
+      "医者にもらった薬を毎晩飲んでいるから",
+      "午後3時以降にコーヒーを2杯だけ飲むようにしたから"
+    ],
+    "english": "Recently, I drank too much coffee and couldn't sleep at night... Q: Why is the author now able to sleep at night?",
+    "originalExplanation": "The author explains that they followed the doctor's advice to stop taking caffeine after 3 PM, which solved their sleep problem."
+  },
+  {
+    "id": "n3_r4_20",
+    "file": "questions_n3_reading_short",
+    "passage": "日本語には敬語がある。初めて使った時はとても緊張した。間違えたら失礼だと思ったからだ。しかし、日本人の先生に「間違えてもいい。使おうとする気持ちが大切だ」と言われて安心した。完璧でなくても、相手を大切にする気持ちが伝われば、それで十分なのだ。",
+    "question": "筆者が 先生 の 言葉から 学んだことは 何か。",
+    "correct": "敬語は完璧でなくても、使おうとする気持ちが大切だ",
+    "wrong": [
+      "敬語を間違えると相手にとても失礼になる",
+      "日本人は外国人の敬語の間違いを気にしない",
+      "敬語は難しいので使わないほうがいい"
+    ],
+    "english": "Japanese has keigo (polite language). The first time I used it, I was very nervous... Q: What did the author learn from the teacher's words?",
+    "originalExplanation": "The author learned from their teacher that even if their Japanese is not perfect, the intention and feeling of wanting to use polite language to show respect is what matters most."
+  },
+  {
+    "id": "n3_r4_21",
+    "file": "questions_n3_reading_short",
+    "passage": "SNSで友達の旅行の写真を見ると、うらやましいと思うことがある。しかし、SNSに載せるのは楽しい瞬間だけだ。本当は大変なこともあるはずだ。他人と比べて落ち込むのではなく、自分の日常を大切にしたほうがいいと最近思うようになった。",
+    "question": "筆者が 言いたいことは 何か。",
+    "correct": "SNSの情報だけを見て他人と比べず、自分の生活を大切にすべきだ",
+    "wrong": [
+      "SNSに旅行の写真を載せるのはやめるべきだ",
+      "SNSを見ると楽しい気分になるので毎日見たほうがいい",
+      "友達の旅行がうらやましいので自分も旅行に行くべきだ"
+    ],
+    "english": "When I see friends' travel photos on SNS, I feel envious... Q: What does the author want to say?",
+    "originalExplanation": "The author asserts that instead of comparing yourself to others based on their fun SNS posts, you should value your own daily life."
+  },
+  {
+    "id": "n3_r4_22",
+    "file": "questions_n3_reading_short",
+    "passage": "日本には四季がある。春は桜、夏は花火、秋は紅葉、冬は雪。私は特に秋が好きだ。暑くもなく寒くもなく、過ごしやすい。紅葉を見ながら温かいお茶を飲む時間が、1年で最も幸せだと感じる。",
+    "question": "筆者 が 秋 を 好きな 理由 として 述べていない こと は どれか。",
+    "correct": "秋は食べ物がおいしいから",
+    "wrong": [
+      "暑くも寒くもなく過ごしやすいから",
+      "紅葉を見ながらお茶を楽しめるから",
+      "1年で最も幸せだと感じる季節だから"
+    ],
+    "english": "Japan has four seasons... Q: What is NOT mentioned as a reason the author likes autumn?",
+    "originalExplanation": "Delicious food is not mentioned in the passage. The reasons the author gives for liking autumn are its comfortable temperature and enjoying tea while watching the autumn leaves."
+  },
+  {
+    "id": "n3_r4_23",
+    "file": "questions_n3_reading_short",
+    "passage": "アルバイトを始めて一か月になる。レジの操作は難しくないが、忙しい時間帯にお客さんが列を作ると焦ってしまう。先輩には「慌てなくていい。正確にやることが大事だよ」と言われた。速さよりも正確さを心がけるようにしてから、ミスが減った。",
+    "question": "筆者の ミスが 減った 理由は 何か。",
+    "correct": "速さよりも正確にやることを意識するようになったから",
+    "wrong": [
+      "レジの操作が簡単で覚えやすかったから",
+      "忙しい時間帯に働かなくなったから",
+      "先輩が隣でいつも手伝ってくれるようになったから"
+    ],
+    "english": "I've been at my part-time job for a month... Q: Why did the author's mistakes decrease?",
+    "originalExplanation": "The author states that their mistakes decreased after they started focusing on accuracy rather than speed, following their senior colleague's advice."
+  },
+  {
+    "id": "n3_r4_24",
+    "file": "questions_n3_reading_short",
+    "passage": "最近、手紙を書く人が少なくなった。メールやメッセージアプリのほうが速くて便利だからだ。しかし、手書きの手紙をもらうと、相手が時間をかけて書いてくれたことが伝わり、とてもうれしい。便利な時代だからこそ、手書きの温かさが際立つのかもしれない。",
+    "question": "筆者 が 手書き の 手紙 について 思っている こと は 何か。",
+    "correct": "便利な時代だからこそ、手書きの温かさが特別に感じられる",
+    "wrong": [
+      "手紙は時間がかかるので、メールに変えるべきだ",
+      "手書きの手紙をもらっても特にうれしくない",
+      "メールのほうが気持ちが伝わりやすい"
+    ],
+    "english": "Recently, fewer people write letters... Q: What does the author think about handwritten letters?",
+    "originalExplanation": "The author states that precisely because we live in a convenient era with fast emails and apps, the warmth and time spent on a handwritten letter stand out and feel special."
+  },
+  {
+    "id": "n3_r4_25",
+    "file": "questions_n3_reading_short",
+    "passage": "最近、睡眠の質を上げるために寝る前にスマートフォンを見ないようにしている。以前は寝る直前までニュースや動画を見ていたが、画面の光で脳が覚醒してしまい、なかなか寝つけなかった。今は寝る1時間前から本を読むようにしたら、ぐっすり眠れるようになった。",
+    "question": "筆者 の 睡眠 が 改善 した 原因 は 何か。",
+    "correct": "寝る前にスマートフォンを見るのをやめ、本を読むようにしたから",
+    "wrong": [
+      "寝る前にニュースを見て安心するようになったから",
+      "画面の光を明るくして目を疲れさせるようにしたから",
+      "寝る直前まで動画を見る習慣を続けたから"
+    ],
+    "english": "Recently, I stopped looking at my smartphone before bed... Q: What improved the author's sleep?",
+    "originalExplanation": "The author explains that they are now able to sleep soundly because they stopped looking at their smartphone before bed and started reading books instead."
+  },
+  {
+    "id": "n3_r4_26",
+    "file": "questions_n3_reading_short",
+    "passage": "毎朝、会社に着いたらまずコーヒーを入れる。これが私の1日のスタートだ。忙しい日も、この5分間だけは自分のための時間だ。コーヒーの香りを楽しみながら、今日やるべきことを頭の中で整理する。小さな習慣だが、これがないと1日が始まらない気がする。",
+    "question": "筆者 にとって 朝 の コーヒー の 時間 は どのような ものか。",
+    "correct": "1日を始めるために欠かせない大切な習慣",
+    "wrong": [
+      "仕事が忙しいのでやめたいと思っている習慣",
+      "コーヒーの味を研究するための勉強の時間",
+      "同僚と話しながら飲む楽しいコミュニケーションの時間"
+    ],
+    "english": "Every morning, when I arrive at the office, I first make coffee... Q: What is the morning coffee time for the author?",
+    "originalExplanation": "The author describes their morning coffee time as a small but unmissable routine to organize their day, feeling like their day cannot start without it."
+  },
+  {
+    "id": "n3_r4_27",
+    "file": "questions_n3_reading_short",
+    "passage": "友達の誕生日プレゼントを選ぶのは難しい。相手の好みに合うかどうか心配だからだ。去年は本をあげたが、あまり読書が好きではないことを後で知った。今年は、直接「何がほしい？」と聞いてから買おうと思っている。サプライズは減るが、確実に喜んでもらえる。",
+    "question": "筆者が 今年 プレゼントの 選び方を 変えようと 思った 理由は 何か。",
+    "correct": "去年のプレゼントが相手の好みに合わなかった経験があるから",
+    "wrong": [
+      "サプライズのプレゼントが好きではないから",
+      "友達が「何でもいい」と言ったから",
+      "プレゼントにかけるお金を節約したいから"
+    ],
+    "english": "Choosing a birthday present for a friend is difficult... Q: Why did the author decide to change how they choose presents?",
+    "originalExplanation": "The author decided to ask directly this year because last year they gave a book to a friend without realizing the friend didn't like reading."
+  },
+  {
+    "id": "n3_r4_28",
+    "file": "questions_n3_reading_short",
+    "passage": "日本の夏祭りに初めて行った。浴衣を着た人がたくさんいて、屋台からはいい匂いがした。花火が上がった時、周りの人たちが一斉に「きれい！」と声を上げた。その瞬間、言葉は違っても美しいものに感動する気持ちは同じだと感じた。",
+    "question": "筆者 が 花火 を 見た 時 に 感じた こと は 何か。",
+    "correct": "言葉が違っても、美しさに感動する気持ちは人間共通だ",
+    "wrong": [
+      "日本の花火は外国の花火よりきれいだと思った",
+      "浴衣を着ないと祭りを楽しめないと思った",
+      "言葉が分からないので祭りを楽しめなかった"
+    ],
+    "english": "I went to a Japanese summer festival for the first time... Q: What did the author feel when seeing the fireworks?",
+    "originalExplanation": "The author realizes that even though people speak different languages, the feeling of being moved by something beautiful is common to all humans."
+  },
+  {
+    "id": "n3_r4_29",
+    "file": "questions_n3_reading_short",
+    "passage": "冷蔵庫に残っていた野菜で、適当にスープを作ってみた。レシピは見ずに、あるものだけで作った。見た目はあまり良くなかったが、意外とおいしかった。料理は完璧でなくてもいい。大事なのは、自分で作って食べる楽しさだと思った。",
+    "question": "筆者 が 料理 について 感じた こと は 何か。",
+    "correct": "完璧でなくても、自分で作って食べることが大切だ",
+    "wrong": [
+      "レシピを見ないと良い料理はできない",
+      "見た目が良くないので二度と作りたくない",
+      "残り物の野菜では美味しい料理は作れない"
+    ],
+    "english": "I made soup from leftover vegetables in the fridge... Q: What did the author feel about cooking?",
+    "originalExplanation": "The author expresses that cooking doesn't have to be perfect; the most important thing is the joy of making and eating the food yourself."
+  },
+  {
+    "id": "n3_r4_30",
+    "file": "questions_n3_reading_short",
+    "passage": "メールでは気持ちが伝わりにくいと感じることがある。同じ文章でも、読む人によって受け取り方が違うからだ。特に、短い返事は冷たく感じられることがある。大切なことは、できるだけ直接会って話すか、電話で伝えるようにしている。",
+    "question": "筆者が メールについて 問題だと 感じている ことは 何か。",
+    "correct": "同じ文章でも人によって受け取り方が違い、気持ちが伝わりにくいこと",
+    "wrong": [
+      "メールを書くのに時間がかかりすぎること",
+      "メールが届かないことが多いこと",
+      "電話よりもメールのほうが便利だと思っていること"
+    ],
+    "english": "I sometimes feel that feelings are hard to convey by email... Q: What does the author see as a problem with email?",
+    "originalExplanation": "The author states that the problem with email is that feelings are hard to convey, because the same text can be interpreted differently depending on the reader."
+  },
+  {
+    "id": "n3_r4_31",
+    "file": "questions_n3_reading_short",
+    "passage": "窓辺に小さな植物を置いてから、毎朝水をやるのが日課になった。最初はすぐ枯らしてしまうと思っていたが、少しずつ新しい葉が出てくるのを見ると、うれしくなる。植物の世話をすることで、自分の生活にもリズムができた気がする。",
+    "question": "植物を 育てる ことで 筆者に 起きた 変化は 何か。",
+    "correct": "生活にリズムができた",
+    "wrong": [
+      "植物をすぐに枯らしてしまい落ち込んだ",
+      "植物を育てるのが面倒になった",
+      "新しい葉が出ないので心配している"
+    ],
+    "english": "Since I put a small plant by the window, watering it every morning has become my daily routine... Q: What change happened to the author from growing plants?",
+    "originalExplanation": "The author states that taking care of the plants every morning has made them feel like their own daily life has gained a good rhythm."
+  },
+  {
+    "id": "n3_r4_32",
+    "file": "questions_n3_reading_short",
+    "passage": "天気予報を見ないで出かけると、よく困ることになる。先週も、晴れると思って薄着で外出したら、午後から急に気温が下がって寒くて仕方なかった。それ以来、毎朝家を出る前に必ず天気予報を確認するようになった。",
+    "question": "筆者が 天気予報を 確認する ように なった きっかけは 何か。",
+    "correct": "薄着で出かけて午後に急に寒くなり困ったから",
+    "wrong": [
+      "天気予報が当たらないことが多いので心配だから",
+      "毎朝テレビで天気予報を見る習慣があったから",
+      "友達に天気予報のアプリをすすめられたから"
+    ],
+    "english": "If I go out without checking the weather forecast, I often get in trouble... Q: What made the author start checking the weather forecast?",
+    "originalExplanation": "The author explains that they now check the weather because they recently assumed it would be sunny and went out in light clothing, but suffered when it suddenly got cold in the afternoon."
+  },
+  {
+    "id": "n3_r4_33",
+    "file": "questions_n3_reading_short",
+    "passage": "私は納豆が食べられなかった。匂いが苦手だったからだ。しかし、日本に来てから友達に「体にいいから食べてみて」と勧められ、思い切って食べてみた。最初は抵抗があったが、何度か食べているうちに慣れてきて、今では毎朝食べている。",
+    "question": "筆者と 納豆の 関係は どう 変わったか。",
+    "correct": "最初は匂いが苦手だったが、今は毎朝食べるようになった",
+    "wrong": [
+      "友達にも勧められたが、結局食べられるようにならなかった",
+      "匂いは好きだったが、味が苦手でやめてしまった",
+      "最初からおいしいと思って毎日食べていた"
+    ],
+    "english": "I couldn't eat natto. I didn't like the smell... Q: How did the author's relationship with natto change?",
+    "originalExplanation": "The author explains that although they used to hate the smell, they tried it on a friend's recommendation, got used to it, and now eat it every morning."
+  },
+  {
+    "id": "n3_r4_34",
+    "file": "questions_n3_reading_short",
+    "passage": "子供の頃は雨の日が嫌いだった。外で遊べないからだ。しかし大人になってから、雨の日は静かで落ち着くと感じるようになった。雨の音を聞きながらコーヒーを飲む時間は、私にとって贅沢なひとときだ。年齢とともに、好きなものも変わるものだと思う。",
+    "question": "筆者が 言いたいことは 何か。",
+    "correct": "年齢を重ねると物事の好き嫌いが変わることがある",
+    "wrong": [
+      "子供の頃から雨の日が好きだった",
+      "雨の日に外で遊ぶのは大人でも楽しい",
+      "コーヒーを飲まないと雨の日は楽しめない"
+    ],
+    "english": "When I was a child, I hated rainy days... Q: What does the author want to say?",
+    "originalExplanation": "The author asserts that as people get older and gain new perspectives, the things they like and dislike can naturally change."
+  },
+  {
+    "id": "n3_r4_35",
+    "file": "questions_n3_reading_short",
+    "passage": "自動販売機で飲み物を買おうとしたが、小銭が足りなかった。最近は電子マネーが使える自動販売機も増えているが、この自動販売機は現金のみだった。結局、隣のコンビニまで歩いて買いに行った。便利な世の中でも、現金がないと困ることはまだある。",
+    "question": "筆者が 伝えたい ことは 何か。",
+    "correct": "電子マネーが普及しても、現金が必要な場面はまだある",
+    "wrong": [
+      "電子マネーは使いにくいので現金だけを使うべきだ",
+      "自動販売機よりコンビニのほうが必ず便利だ",
+      "小銭を持ち歩くのはもう必要ない"
+    ],
+    "english": "I tried to buy a drink from a vending machine, but I didn't have enough coins... Q: What does the author want to convey?",
+    "originalExplanation": "The author asserts that even though electronic money has become widespread and convenient, there are still situations where you will be in trouble without cash."
+  },
+  {
+    "id": "n3_r4_36",
+    "file": "questions_n3_reading_short",
+    "passage": "妹が最近ダイエットを始めた。甘いものが好きなのに、ケーキもチョコレートもすべて我慢しているという。しかし、我慢しすぎるとストレスがたまり、逆に食べすぎてしまうこともある。大切なのは完全にやめることではなく、量を減らしながら楽しむことだと思う。",
+    "question": "筆者が ダイエットについて 考えている ことは 何か。",
+    "correct": "完全にやめるのではなく、量を調整しながら楽しむことが大切だ",
+    "wrong": [
+      "甘いものをすべてやめないと絶対に痩せられない",
+      "我慢すればするほどダイエットは成功する",
+      "妹のダイエット方法は正しいので続けるべきだ"
+    ],
+    "english": "My younger sister recently started a diet... Q: What does the author think about dieting?",
+    "originalExplanation": "The author thinks that instead of getting stressed by quitting sweet things completely, it is better to reduce the amount and still enjoy them."
+  },
+  {
+    "id": "n3_r4_37",
+    "file": "questions_n3_reading_short",
+    "passage": "最近、近所に新しい図書館ができた。本だけでなく、勉強スペースやカフェもあり、1日中いても飽きない。Wi-Fiも無料で使える。以前は図書館は静かで退屈な場所だと思っていたが、今の図書館は快適で、休日はいつもここで過ごしている。",
+    "question": "筆者の 図書館に 対する イメージは どう 変わったか。",
+    "correct": "退屈な場所だと思っていたが、今は快適で休日を過ごす場所になった",
+    "wrong": [
+      "以前から図書館が好きで、毎日通っていた",
+      "新しい図書館もやはり退屈な場所だと思っている",
+      "本を読むだけの場所なので、長くいると飽きてしまう"
+    ],
+    "english": "Recently, a new library was built in my neighborhood... Q: How has the author's image of the library changed?",
+    "originalExplanation": "The author states that they used to think libraries were quiet and boring, but their image changed completely when a new, comfortable library was built, and now they spend their holidays there."
+  },
+  {
+    "id": "n3_r4_38",
+    "file": "questions_n3_reading_short",
+    "passage": "満員電車に乗るのは誰でも嫌だと思う。でも、最近テレワークが増えたおかげで、以前より電車が空いている時間帯がある。私は通勤時間をずらして、少し遅い電車に乗るようにしている。座れることも多くなり、通勤のストレスが大幅に減った。",
+    "question": "筆者の 通勤 ストレスが 減った 理由は 何か。",
+    "correct": "通勤時間をずらして空いている電車に乗るようにしたから",
+    "wrong": [
+      "テレワークに切り替えて電車に乗らなくなったから",
+      "会社の近くに引っ越したから",
+      "満員電車に慣れて気にならなくなったから"
+    ],
+    "english": "No one likes riding on a packed train... Q: Why did the author's commuting stress decrease?",
+    "originalExplanation": "The author explains that because telework has increased, taking a slightly later train allows them to sit down more often, which has greatly reduced their commuting stress."
+  },
+  {
+    "id": "n3_r4_39",
+    "file": "questions_n3_reading_short",
+    "passage": "週末に友達とカラオケに行った。私は歌が得意ではないので、最初は恥ずかしかった。しかし、友達が「上手じゃなくても楽しめばいいんだよ」と言ってくれたので、思い切って歌ってみた。すると、意外と楽しくて、次はいつ行こうかとすでに計画している。",
+    "question": "筆者が カラオケを 楽しめた 理由は 何か。",
+    "correct": "友達が「上手じゃなくても楽しめばいい」と言ってくれたから",
+    "wrong": [
+      "もともと歌が得意で自信があったから",
+      "一人で行ったので恥ずかしくなかったから",
+      "歌わずに聞いているだけで楽しかったから"
+    ],
+    "english": "On the weekend, I went to karaoke with friends... Q: Why was the author able to enjoy karaoke?",
+    "originalExplanation": "The author explains that even though they are bad at singing, a friend's encouraging words made them try singing, which turned out to be unexpectedly fun."
+  },
+  {
+    "id": "n3_r4_40",
+    "file": "questions_n3_reading_short",
+    "passage": "「ありがとう」と「すみません」は、日本で最もよく使う言葉かもしれない。面白いのは、日本人が感謝する時に「すみません」と言うことがある点だ。これは「あなたに手間をかけて申し訳ない」という気持ちから来ている。外国人には不思議に見えるかもしれないが、相手への配慮が表れた、日本らしい表現だと思う。",
+    "question": "日本人が 感謝の 場面では 「すみません」と 言う 理由は 何か。",
+    "correct": "相手に手間をかけて申し訳ないという気持ちがあるから",
+    "wrong": [
+      "「ありがとう」という言葉を知らないから",
+      "「すみません」のほうが「ありがとう」より丁寧だから",
+      "外国人に日本の文化を教えたいから"
+    ],
+    "english": "\"Thank you\" and \"excuse me\" might be the most commonly used words in Japan... Q: Why do Japanese people say \"sumimasen\" when expressing gratitude?",
+    "originalExplanation": "The author explains that Japanese people say \"sumimasen\" out of consideration, expressing apologetic feelings for taking up the other person's time or effort."
+  },
+  {
+    "id": "n3_r5_01",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本には「おもてなし」という言葉がある。これは、相手のことを考えて、心を込めてサービスをするという意味だ。たとえば、レストランでは、お客様が来る前にテーブルを丁寧に準備し、料理を出すタイミングにも気を配る。ホテルでは、お客様の名前を覚えて呼びかけることもある。このようなサービスは、マニュアルに書いてあることだけをするのとは違う。相手が何を望んでいるかを想像し、言われる前に行動することが「おもてなし」の本質だ。最近では外国人観光客もこの文化に感動することが多く、日本の大きな魅力の一つになっている。",
+    "question": "「おもてなし」とは どういう 意味か。",
+    "correct": "相手のことを考え、心を込めてサービスすること",
+    "wrong": [
+      "マニュアルに書かれたサービスを正確にすること",
+      "外国人観光客を感動させるための特別なサービスのこと",
+      "相手の名前を覚えて丁寧に呼びかけること"
+    ],
+    "english": "",
+    "originalExplanation": "The author explains that \"omotenashi\" means to provide service wholeheartedly while considering the other person's needs."
+  },
+  {
+    "id": "n3_r5_02",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本には「おもてなし」という言葉がある。これは、相手のことを考えて、心を込めてサービスをするという意味だ。たとえば、レストランでは、お客様が来る前にテーブルを丁寧に準備し、料理を出すタイミングにも気を配る。ホテルでは、お客様の名前を覚えて呼びかけることもある。このようなサービスは、マニュアルに書いてあることだけをするのとは違う。相手が何を望んでいるかを想像し、言われる前に行動することが「おもてなし」の本質だ。最近では外国人観光客もこの文化に感動することが多く、日本の大きな魅力の一つになっている。",
+    "question": "「おもてなし」と マニュアル通りの サービスの 違いは 何か。",
+    "correct": "相手の望みを想像して、言われる前に行動するかどうか",
+    "wrong": [
+      "お客様の名前を覚えているかどうか",
+      "外国人観光客にも対応できるかどうか",
+      "料理を出すタイミングが速いかどうか"
+    ],
+    "english": "",
+    "originalExplanation": "The author explains that unlike just strictly following manual instructions, \"omotenashi\" involves imagining what the guest wants and acting before being asked."
+  },
+  {
+    "id": "n3_r5_03",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本には「おもてなし」という言葉がある。これは、相手のことを考えて、心を込めてサービスをするという意味だ。たとえば、レストランでは、お客様が来る前にテーブルを丁寧に準備し、料理を出すタイミングにも気を配る。ホテルでは、お客様の名前を覚えて呼びかけることもある。このようなサービスは、マニュアルに書いてあることだけをするのとは違う。相手が何を望んでいるかを想像し、言われる前に行動することが「おもてなし」の本質だ。最近では外国人観光客もこの文化に感動することが多く、日本の大きな魅力の一つになっている。",
+    "question": "筆者が 最も 言いたい ことは 何か。",
+    "correct": "相手を思いやる「おもてなし」は日本の大きな魅力である",
+    "wrong": [
+      "日本のレストランやホテルのサービスは世界一だ",
+      "外国人観光客のためにもっとマニュアルを作るべきだ",
+      "「おもてなし」のサービスは最近になってから始まったものだ"
+    ],
+    "english": "",
+    "originalExplanation": "The author concludes that Japan's \"omotenashi\" culture, which moves even foreign tourists, is one of its greatest charms."
+  },
+  {
+    "id": "n3_r5_04",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本では毎年、まだ食べられるのに捨てられる食品が約600万トンもある。これを「食品ロス」と呼ぶ。原因の一つは、スーパーやコンビニで売れ残った商品を捨てていることだ。もう一つは、家庭で買いすぎて使い切れなかったり、作りすぎて残してしまったりすることだ。最近では、賞味期限が近い食品を安く売る店や、余った食品を必要な人に届ける活動も増えている。食品ロスを減らすために、私たち一人一人が「必要な分だけ買う」「作りすぎない」ことを意識することが大切だ。",
+    "question": "「食品ロス」とは 何か。",
+    "correct": "まだ食べられるのに捨てられてしまう食品のこと",
+    "wrong": [
+      "賞味期限が過ぎて食べられなくなった食品のこと",
+      "スーパーやコンビニで安く売られている食品のこと",
+      "必要な人に届けられる余った食品のこと"
+    ],
+    "english": "",
+    "originalExplanation": "Food loss is defined as the problem of throwing away food that is still perfectly edible."
+  },
+  {
+    "id": "n3_r5_05",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本では毎年、まだ食べられるのに捨てられる食品が約600万トンもある。これを「食品ロス」と呼ぶ。原因の一つは、スーパーやコンビニで売れ残った商品を捨てていることだ。もう一つは、家庭で買いすぎて使い切れなかったり、作りすぎて残してしまったりすることだ。最近では、賞味期限が近い食品を安く売る店や、余った食品を必要な人に届ける活動も増えている。食品ロスを減らすために、私たち一人一人が「必要な分だけ買う」「作りすぎない」ことを意識することが大切だ。",
+    "question": "食品ロスの 原因として 挙げられて いない ものは どれか。",
+    "correct": "賞味期限が近い食品を安く売っていること",
+    "wrong": [
+      "スーパーやコンビニが売れ残りを捨てていること",
+      "家庭で食品を買いすぎて使い切れないこと",
+      "家庭で料理を作りすぎて残してしまうこと"
+    ],
+    "english": "",
+    "originalExplanation": "Selling food close to its expiration date at a lower price is mentioned as a countermeasure against food loss, not a cause."
+  },
+  {
+    "id": "n3_r5_06",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本では毎年、まだ食べられるのに捨てられる食品が約600万トンもある。これを「食品ロス」と呼ぶ。原因の一つは、スーパーやコンビニで売れ残った商品を捨てていることだ。もう一つは、家庭で買いすぎて使い切れなかったり、作りすぎて残してしまったりすることだ。最近では、賞味期限が近い食品を安く売る店や、余った食品を必要な人に届ける活動も増えている。食品ロスを減らすために、私たち一人一人が「必要な分だけ買う」「作りすぎない」ことを意識することが大切だ。",
+    "question": "筆者は 食品ロスを 減らす ために どう すべきだと 言っているか。",
+    "correct": "一人一人が必要な分だけ買い、作りすぎないことを心がけるべきだ",
+    "wrong": [
+      "スーパーやコンビニに売れ残りを捨てないよう法律で決めるべきだ",
+      "賞味期限の表示をすべての食品からなくすべきだ",
+      "余った食品は必ず必要な人に届けなければならない"
+    ],
+    "english": "",
+    "originalExplanation": "The author concludes that to reduce food loss, each individual needs to be conscious about buying only what they need and avoiding making too much food."
+  },
+  {
+    "id": "n3_r5_07",
+    "file": "questions_n3_reading_mid",
+    "passage": "最近、自転車で通勤する人が増えている。理由の一つは健康のためだ。毎日30分自転車に乗るだけで、運動不足の解消につながる。また、電車やバスと違って時刻表を気にする必要がなく、自分のペースで移動できるのも魅力だ。しかし、自転車通勤にはいくつかの課題もある。雨の日はずぶ濡れになるし、夏の暑い日は汗だくで会社に着いてしまう。さらに、自転車専用の道路が少ないため、車と一緒に走らなければならず、事故の危険もある。安全に自転車通勤を楽しむためには、自治体がインフラを整備することも必要だろう。",
+    "question": "自転車通勤が 増えている 理由として 挙げられている のは どれか。",
+    "correct": "健康に良く、自分のペースで通勤できるから",
+    "wrong": [
+      "自転車専用の道路が増えて安全になったから",
+      "電車やバスの料金が年々高くなっているから",
+      "雨の日でも快適に移動できるようになったから"
+    ],
+    "english": "",
+    "originalExplanation": "The passage states that one reason bicycle commuting is increasing is for health, as riding 30 minutes a day helps resolve a lack of exercise."
+  },
+  {
+    "id": "n3_r5_08",
+    "file": "questions_n3_reading_mid",
+    "passage": "最近、自転車で通勤する人が増えている。理由の一つは健康のためだ。毎日30分自転車に乗るだけで、運動不足の解消につながる。また、電車やバスと違って時刻表を気にする必要がなく、自分のペースで移動できるのも魅力だ。しかし、自転車通勤にはいくつかの課題もある。雨の日はずぶ濡れになるし、夏の暑い日は汗だくで会社に着いてしまう。さらに、自転車専用の道路が少ないため、車と一緒に走らなければならず、事故の危険もある。安全に自転車通勤を楽しむためには、自治体がインフラを整備することも必要だろう。",
+    "question": "自転車通勤の 課題として 述べられて いない のは どれか。",
+    "correct": "電車やバスより移動に時間がかかること",
+    "wrong": [
+      "雨の日にずぶ濡れになること",
+      "自転車専用の道路が少なく事故の危険があること",
+      "夏の暑い日に汗だくで会社に着いてしまうこと"
+    ],
+    "english": "",
+    "originalExplanation": "Travel time being longer than train or bus is not mentioned. The stated challenges are bad weather, summer heat, and the danger of accidents due to few bicycle paths."
+  },
+  {
+    "id": "n3_r5_09",
+    "file": "questions_n3_reading_mid",
+    "passage": "最近、自転車で通勤する人が増えている。理由の一つは健康のためだ。毎日30分自転車に乗るだけで、運動不足の解消につながる。また、電車やバスと違って時刻表を気にする必要がなく、自分のペースで移動できるのも魅力だ。しかし、自転車通勤にはいくつかの課題もある。雨の日はずぶ濡れになるし、夏の暑い日は汗だくで会社に着いてしまう。さらに、自転車専用の道路が少ないため、車と一緒に走らなければならず、事故の危険もある。安全に自転車通勤を楽しむためには、自治体がインフラを整備することも必要だろう。",
+    "question": "筆者は 自転車通勤の 安全の ために 何が 必要だ と 言っているか。",
+    "correct": "自治体が自転車用の道路などのインフラを整備すること",
+    "wrong": [
+      "自転車に乗る人全員がヘルメットを必ずかぶること",
+      "雨の日は自転車に乗らないようにルールを作ること",
+      "自転車通勤をする人の数を制限すること"
+    ],
+    "english": "",
+    "originalExplanation": "The author states that in order to safely enjoy bicycle commuting, it is necessary for local governments to improve infrastructure like bicycle-specific paths."
+  },
+  {
+    "id": "n3_r5_10",
+    "file": "questions_n3_reading_mid",
+    "passage": "ペットを飼いたいという人は多いが、飼う前に考えるべきことがある。まず、ペットにはエサ代や病院代など、思った以上にお金がかかる。犬の場合、年間で20万円以上かかることもある。また、旅行に行きたい時も、ペットを預ける場所を探さなければならない。さらに、ペットは10年以上生きることも多い。その間ずっと世話を続ける覚悟が必要だ。それでも、ペットがいることで孤独を感じにくくなったり、毎日の生活に楽しみが生まれたりすることも事実だ。大切なのは、かわいいという気持ちだけでなく、最後まで責任を持てるかどうかをよく考えてから飼うことだ。",
+    "question": "ペットを 飼う 前に 考えるべき こととして 書かれて いない のは どれか。",
+    "correct": "ペットが自分の家になれることができるかどうか",
+    "wrong": [
+      "エサ代や病院代などのお金がかかること",
+      "旅行の時にペットを預ける場所を探す必要があること",
+      "10年以上世話を続ける覚悟が必要であること"
+    ],
+    "english": "",
+    "originalExplanation": "Whether a pet can get used to a home is not mentioned. The passage lists expenses, finding pet sitters during travel, and the 10-plus year commitment as things to consider."
+  },
+  {
+    "id": "n3_r5_11",
+    "file": "questions_n3_reading_mid",
+    "passage": "ペットを飼いたいという人は多いが、飼う前に考えるべきことがある。まず、ペットにはエサ代や病院代など、思った以上にお金がかかる。犬の場合、年間で20万円以上かかることもある。また、旅行に行きたい時も、ペットを預ける場所を探さなければならない。さらに、ペットは10年以上生きることも多い。その間ずっと世話を続ける覚悟が必要だ。それでも、ペットがいることで孤独を感じにくくなったり、毎日の生活に楽しみが生まれたりすることも事実だ。大切なのは、かわいいという気持ちだけでなく、最後まで責任を持てるかどうかをよく考えてから飼うことだ。",
+    "question": "ペットを 飼う ことの 良い点として 述べられている ことは 何か。",
+    "correct": "孤独を感じにくくなり、毎日の生活に楽しみが増える",
+    "wrong": [
+      "旅行に一緒に連れて行けるので退屈しない",
+      "犬の場合、年間20万円の節約ができる",
+      "ペットがいると友達が増えて社交的になれる"
+    ],
+    "english": "",
+    "originalExplanation": "The author states that having a pet makes it harder to feel lonely and brings joy to everyday life."
+  },
+  {
+    "id": "n3_r5_12",
+    "file": "questions_n3_reading_mid",
+    "passage": "ペットを飼いたいという人は多いが、飼う前に考えるべきことがある。まず、ペットにはエサ代や病院代など、思った以上にお金がかかる。犬の場合、年間で20万円以上かかることもある。また、旅行に行きたい時も、ペットを預ける場所を探さなければならない。さらに、ペットは10年以上生きることも多い。その間ずっと世話を続ける覚悟が必要だ。それでも、ペットがいることで孤独を感じにくくなったり、毎日の生活に楽しみが生まれたりすることも事実だ。大切なのは、かわいいという気持ちだけでなく、最後まで責任を持てるかどうかをよく考えてから飼うことだ。",
+    "question": "筆者が 最も 言いたい ことは 何か。",
+    "correct": "かわいいだけでなく、最後まで責任を持てるかよく考えてから飼うべきだ",
+    "wrong": [
+      "ペットを飼うにはお金がかかるので、お金がない人は飼わないほうがいい",
+      "ペットがいると孤独にならないので、全員がペットを飼うべきだ",
+      "ペットは10年以上生きるので、若い人だけが飼ったほうがいい"
+    ],
+    "english": "",
+    "originalExplanation": "The author concludes that before getting a pet, you should think carefully not just about how cute they are, but whether you can take responsibility for them until the end."
+  },
+  {
+    "id": "n3_r5_13",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本には地域ごとにさまざまな方言がある。東京の標準語とは異なる言い方や発音があり、初めて聞くと理解できないこともある。以前は方言を恥ずかしいと感じる人もいたが、最近は「方言がかわいい」「方言に親しみを感じる」という声が増えている。テレビやSNSで方言が紹介されることで、以前より身近に感じる人が増えたのだろう。また、方言にはその土地の文化や歴史が反映されている。標準語にはない独特の表現には、その地域の人々の生活や考え方が詰まっている。方言は単なる「なまり」ではなく、大切な文化遺産なのだ。",
+    "question": "方言に 対する 人々の 考え方は どう 変わったか。",
+    "correct": "以前は恥ずかしいと思われていたが、最近はかわいいと感じる人が増えた",
+    "wrong": [
+      "以前から方言は人気があったが、最近は標準語のほうが好まれるようになった",
+      "方言を話す人が減って、標準語だけを使う人が増えた",
+      "以前も今も方言は恥ずかしいものだと思われている"
+    ],
+    "english": "",
+    "originalExplanation": "The author states that while dialects were previously considered embarrassing by some, recently more people feel that they are cute and familiar."
+  },
+  {
+    "id": "n3_r5_14",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本には地域ごとにさまざまな方言がある。東京の標準語とは異なる言い方や発音があり、初めて聞くと理解できないこともある。以前は方言を恥ずかしいと感じる人もいたが、最近は「方言がかわいい」「方言に親しみを感じる」という声が増えている。テレビやSNSで方言が紹介されることで、以前より身近に感じる人が増えたのだろう。また、方言にはその土地の文化や歴史が反映されている。標準語にはない独特の表現には、その地域の人々の生活や考え方が詰まっている。方言は単なる「なまり」ではなく、大切な文化遺産なのだ。",
+    "question": "方言が 身近に 感じられる ように なった 理由は 何か。",
+    "correct": "テレビやSNSで方言が紹介されるようになったから",
+    "wrong": [
+      "学校で方言を教えるようになったから",
+      "標準語が難しくなって、方言のほうが簡単だから",
+      "方言を使う有名人が標準語をやめたから"
+    ],
+    "english": "",
+    "originalExplanation": "The passage states that dialects have become more familiar because they are frequently introduced and featured on TV and social media."
+  },
+  {
+    "id": "n3_r5_15",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本には地域ごとにさまざまな方言がある。東京の標準語とは異なる言い方や発音があり、初めて聞くと理解できないこともある。以前は方言を恥ずかしいと感じる人もいたが、最近は「方言がかわいい」「方言に親しみを感じる」という声が増えている。テレビやSNSで方言が紹介されることで、以前より身近に感じる人が増えたのだろう。また、方言にはその土地の文化や歴史が反映されている。標準語にはない独特の表現には、その地域の人々の生活や考え方が詰まっている。方言は単なる「なまり」ではなく、大切な文化遺産なのだ。",
+    "question": "筆者は 方言を どのような ものだと 考えているか。",
+    "correct": "地域の文化や歴史が詰まった大切な文化遺産だ",
+    "wrong": [
+      "標準語に比べて劣っている古い言い方だ",
+      "若い人には理解できない過去の言葉だ",
+      "テレビやSNSのために作られた新しい表現だ"
+    ],
+    "english": "",
+    "originalExplanation": "The author concludes that dialects are not merely accents, but important cultural heritage that contains the culture, history, and way of thinking of a region."
+  },
+  {
+    "id": "n3_r5_16",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本には「もったいない」という言葉がある。物をすぐに捨てないで、最後まで大切に使うという考え方だ。例えば、古くなった服をぞうきんにしたり、残った野菜の皮でスープを作ったりする。この考え方は昔から日本人の生活に根付いていた。しかし、経済が発展するにつれて、使い捨ての文化が広がり、「もったいない」の精神は薄れてきた。近年、環境問題への関心が高まる中で、この言葉が再び注目されている。ケニアのワンガリ・マータイさんがこの言葉を世界に紹介したことで、「MOTTAINAI」は国際的にも知られるようになった。",
+    "question": "「もったいない」とは どのような 考え方か。",
+    "correct": "物を捨てずに最後まで大切に使うという考え方",
+    "wrong": [
+      "古い物を全部捨てて新しい物を買うという考え方",
+      "環境問題のために物を買わないようにする考え方",
+      "外国に日本の文化を紹介するための言葉"
+    ],
+    "english": "",
+    "originalExplanation": "The author explains that \"mottainai\" is the mindset of not throwing things away immediately, but valuing and using them until the very end."
+  },
+  {
+    "id": "n3_r5_17",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本には「もったいない」という言葉がある。物をすぐに捨てないで、最後まで大切に使うという考え方だ。例えば、古くなった服をぞうきんにしたり、残った野菜の皮でスープを作ったりする。この考え方は昔から日本人の生活に根付いていた。しかし、経済が発展するにつれて、使い捨ての文化が広がり、「もったいない」の精神は薄れてきた。近年、環境問題への関心が高まる中で、この言葉が再び注目されている。ケニアのワンガリ・マータイさんがこの言葉を世界に紹介したことで、「MOTTAINAI」は国際的にも知られるようになった。",
+    "question": "「もったいない」の 精神が 薄れてきた 原因は 何か。",
+    "correct": "経済が発展して、使い捨ての文化が広がったから",
+    "wrong": [
+      "日本人が環境問題に関心を持たなくなったから",
+      "ワンガリ・マータイさんが海外に紹介してしまったから",
+      "若い人が「もったいない」という言葉を知らなくなったから"
+    ],
+    "english": "",
+    "originalExplanation": "The passage explains that as the economy developed, a disposable culture spread, causing the spirit of \"mottainai\" to fade."
+  },
+  {
+    "id": "n3_r5_18",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本には「もったいない」という言葉がある。物をすぐに捨てないで、最後まで大切に使うという考え方だ。例えば、古くなった服をぞうきんにしたり、残った野菜の皮でスープを作ったりする。この考え方は昔から日本人の生活に根付いていた。しかし、経済が発展するにつれて、使い捨ての文化が広がり、「もったいない」の精神は薄れてきた。近年、環境問題への関心が高まる中で、この言葉が再び注目されている。ケニアのワンガリ・マータイさんがこの言葉を世界に紹介したことで、「MOTTAINAI」は国際的にも知られるようになった。",
+    "question": "筆者が 最も 言いたい ことは 何か。",
+    "correct": "一度薄れた「もったいない」の精神が環境問題を通じて再び注目されている",
+    "wrong": [
+      "日本人はもう「もったいない」という考え方を持っていない",
+      "「もったいない」は外国人には理解できない日本だけの文化だ",
+      "経済の発展のためには使い捨ての文化が必要だ"
+    ],
+    "english": "",
+    "originalExplanation": "The author's main point is that the once-faded spirit of \"mottainai\" is gaining attention worldwide again due to growing interest in environmental issues."
+  },
+  {
+    "id": "n3_r5_19",
+    "file": "questions_n3_reading_mid",
+    "passage": "コロナ禍をきっかけに、テレワークを導入する企業が増えた。通勤時間がなくなり、自分のペースで仕事ができるのは大きなメリットだ。子育て中の人にとっても、家で働けるのはありがたい。しかし、テレワークには課題もある。まず、仕事とプライベートの境界が曖昧になりやすい。つい長時間働いてしまい、休みが取りにくくなるという声も多い。また、同僚と直接会う機会が減るため、チームの一体感を保つのが難しくなった。雑談から生まれるアイデアや、困った時にすぐ相談できる環境も失われがちだ。テレワークと出社をうまく組み合わせる「ハイブリッド型」が、今後の働き方の鍵になるだろう。",
+    "question": "テレワークの メリットとして 挙げられている のは どれか。",
+    "correct": "通勤がなくなり、自分のペースで仕事ができること",
+    "wrong": [
+      "同僚と会う機会が増えてチームワークが良くなること",
+      "仕事とプライベートの区別がはっきりすること",
+      "雑談が増えて新しいアイデアが生まれやすくなること"
+    ],
+    "english": "",
+    "originalExplanation": "The passage states that the benefits of telework include eliminating commuting time and allowing people to work at their own pace."
+  },
+  {
+    "id": "n3_r5_20",
+    "file": "questions_n3_reading_mid",
+    "passage": "コロナ禍をきっかけに、テレワークを導入する企業が増えた。通勤時間がなくなり、自分のペースで仕事ができるのは大きなメリットだ。子育て中の人にとっても、家で働けるのはありがたい。しかし、テレワークには課題もある。まず、仕事とプライベートの境界が曖昧になりやすい。つい長時間働いてしまい、休みが取りにくくなるという声も多い。また、同僚と直接会う機会が減るため、チームの一体感を保つのが難しくなった。雑談から生まれるアイデアや、困った時にすぐ相談できる環境も失われがちだ。テレワークと出社をうまく組み合わせる「ハイブリッド型」が、今後の働き方の鍵になるだろう。",
+    "question": "テレワークの 課題として 述べられて いない のは どれか。",
+    "correct": "給料が下がること",
+    "wrong": [
+      "仕事とプライベートの境界が曖昧になること",
+      "チームの一体感を保つのが難しくなること",
+      "長時間働きすぎて休みが取りにくくなること"
+    ],
+    "english": "",
+    "originalExplanation": "A decrease in salary is not mentioned in the text. The stated challenges of telework are blurred boundaries between work and private life, difficulty taking time off, and loss of team unity."
+  },
+  {
+    "id": "n3_r5_21",
+    "file": "questions_n3_reading_mid",
+    "passage": "コロナ禍をきっかけに、テレワークを導入する企業が増えた。通勤時間がなくなり、自分のペースで仕事ができるのは大きなメリットだ。子育て中の人にとっても、家で働けるのはありがたい。しかし、テレワークには課題もある。まず、仕事とプライベートの境界が曖昧になりやすい。つい長時間働いてしまい、休みが取りにくくなるという声も多い。また、同僚と直接会う機会が減るため、チームの一体感を保つのが難しくなった。雑談から生まれるアイデアや、困った時にすぐ相談できる環境も失われがちだ。テレワークと出社をうまく組み合わせる「ハイブリッド型」が、今後の働き方の鍵になるだろう。",
+    "question": "筆者は 今後の 働き方に ついて どう 考えているか。",
+    "correct": "テレワークと出社を組み合わせるハイブリッド型が鍵になる",
+    "wrong": [
+      "全員がテレワークだけで働くのが最も効率的だ",
+      "テレワークはやめて全員が毎日出社すべきだ",
+      "テレワークは子育て中の人だけが利用すべきだ"
+    ],
+    "english": "",
+    "originalExplanation": "The author concludes that a hybrid model, which effectively combines telework and in-office work, will be the key to future work styles."
+  },
+  {
+    "id": "n3_r5_22",
+    "file": "questions_n3_reading_mid",
+    "passage": "最近の子供は外で遊ぶ機会が減っていると言われている。公園でサッカーをしたり、虫取りをしたりする代わりに、家でゲームをして過ごす子供が多い。確かにゲームも楽しいが、自然の中で遊ぶことには特別な意味がある。木に登ったり川で遊んだりする経験は、体力だけでなく、想像力や問題解決能力も育てる。また、季節の変化を肌で感じることで、自然を大切にする気持ちが生まれる。親が忙しくて外に連れ出す時間がないことも原因の一つだが、週末だけでも自然の中で過ごす時間を作ることが、子供の成長にとって大切だと思う。",
+    "question": "自然の 中で 遊ぶ ことで 育つ 力として 挙げられて いない のは どれか。",
+    "correct": "外国語を話す力",
+    "wrong": [
+      "体力",
+      "想像力",
+      "問題解決能力"
+    ],
+    "english": "",
+    "originalExplanation": "Foreign languages are not mentioned. The passage states that playing in nature develops physical strength, imagination, and problem-solving skills."
+  },
+  {
+    "id": "n3_r5_23",
+    "file": "questions_n3_reading_mid",
+    "passage": "最近の子供は外で遊ぶ機会が減っていると言われている。公園でサッカーをしたり、虫取りをしたりする代わりに、家でゲームをして過ごす子供が多い。確かにゲームも楽しいが、自然の中で遊ぶことには特別な意味がある。木に登ったり川で遊んだりする経験は、体力だけでなく、想像力や問題解決能力も育てる。また、季節の変化を肌で感じることで、自然を大切にする気持ちが生まれる。親が忙しくて外に連れ出す時間がないことも原因の一つだが、週末だけでも自然の中で過ごす時間を作ることが、子供の成長にとって大切だと思う。",
+    "question": "子供が 外で 遊ばなくなった 原因として 述べられている ことは 何か。",
+    "correct": "親が忙しくて外に連れ出す時間がないこと",
+    "wrong": [
+      "公園が危険な場所になって遊べなくなったこと",
+      "子供がゲームを禁止されてやることがなくなったこと",
+      "季節の変化がなくなって外で遊ぶ楽しみが減ったこと"
+    ],
+    "english": "",
+    "originalExplanation": "The author points out that children don't play outside as much partly because parents are too busy to take them out."
+  },
+  {
+    "id": "n3_r5_24",
+    "file": "questions_n3_reading_mid",
+    "passage": "最近の子供は外で遊ぶ機会が減っていると言われている。公園でサッカーをしたり、虫取りをしたりする代わりに、家でゲームをして過ごす子供が多い。確かにゲームも楽しいが、自然の中で遊ぶことには特別な意味がある。木に登ったり川で遊んだりする経験は、体力だけでなく、想像力や問題解決能力も育てる。また、季節の変化を肌で感じることで、自然を大切にする気持ちが生まれる。親が忙しくて外に連れ出す時間がないことも原因の一つだが、週末だけでも自然の中で過ごす時間を作ることが、子供の成長にとって大切だと思う。",
+    "question": "筆者が 最も 言いたい ことは 何か。",
+    "correct": "週末だけでも子供が自然と触れ合う時間を作ることが成長に大切だ",
+    "wrong": [
+      "ゲームは子供に悪影響なのですべて禁止すべきだ",
+      "自然の中で遊ぶよりゲームのほうが教育に良い",
+      "親が毎日子供を外に連れ出さないのは問題だ"
+    ],
+    "english": "",
+    "originalExplanation": "The author's main message is that spending time in nature, even if only on weekends, is highly important for a child's growth."
+  },
+  {
+    "id": "n3_r5_25",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本は世界的に見て現金の利用率が高い国だ。しかし、最近はクレジットカードやスマートフォンで支払う「キャッシュレス決済」が急速に広がっている。政府もキャッシュレス化を推進しており、ポイント還元キャンペーンなどで利用者を増やそうとしている。キャッシュレスには、お釣りのやり取りがなくなること、支出の記録が自動的に残ることなどのメリットがある。一方で、高齢者にはスマートフォンの操作が難しかったり、小さな個人商店では導入コストが負担だったりする。すべてを一気にキャッシュレスにするのではなく、現金も使える環境を残しながら、徐々に移行していくことが大切だろう。",
+    "question": "キャッシュレス決済の メリットとして 述べられている ことは どれか。",
+    "correct": "お釣りが不要で、支出記録が自動的に残ること",
+    "wrong": [
+      "高齢者でも簡単に操作できること",
+      "個人商店でも無料で導入できること",
+      "現金より安全で盗まれる心配がないこと"
+    ],
+    "english": "",
+    "originalExplanation": "The passage lists the elimination of exchanging change and the automatic recording of expenditures as merits of cashless payments."
+  },
+  {
+    "id": "n3_r5_26",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本は世界的に見て現金の利用率が高い国だ。しかし、最近はクレジットカードやスマートフォンで支払う「キャッシュレス決済」が急速に広がっている。政府もキャッシュレス化を推進しており、ポイント還元キャンペーンなどで利用者を増やそうとしている。キャッシュレスには、お釣りのやり取りがなくなること、支出の記録が自動的に残ることなどのメリットがある。一方で、高齢者にはスマートフォンの操作が難しかったり、小さな個人商店では導入コストが負担だったりする。すべてを一気にキャッシュレスにするのではなく、現金も使える環境を残しながら、徐々に移行していくことが大切だろう。",
+    "question": "キャッシュレス化の 課題として 述べられている のは どれか。",
+    "correct": "高齢者の操作の難しさや個人商店の導入コスト",
+    "wrong": [
+      "若い人がキャッシュレスに興味を持たないこと",
+      "政府がキャッシュレス化に反対していること",
+      "クレジットカードの手数料が毎年上がっていること"
+    ],
+    "english": "",
+    "originalExplanation": "The passage mentions that cashless payments can be difficult for the elderly to use and expensive for small shops to implement."
+  },
+  {
+    "id": "n3_r5_27",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本は世界的に見て現金の利用率が高い国だ。しかし、最近はクレジットカードやスマートフォンで支払う「キャッシュレス決済」が急速に広がっている。政府もキャッシュレス化を推進しており、ポイント還元キャンペーンなどで利用者を増やそうとしている。キャッシュレスには、お釣りのやり取りがなくなること、支出の記録が自動的に残ることなどのメリットがある。一方で、高齢者にはスマートフォンの操作が難しかったり、小さな個人商店では導入コストが負担だったりする。すべてを一気にキャッシュレスにするのではなく、現金も使える環境を残しながら、徐々に移行していくことが大切だろう。",
+    "question": "筆者は キャッシュレス化に ついて どう 考えているか。",
+    "correct": "現金も残しつつ、徐々にキャッシュレスに移行すべきだ",
+    "wrong": [
+      "現金は不便なので、すぐにすべてキャッシュレスにすべきだ",
+      "キャッシュレスは問題が多いので、現金だけを使うべきだ",
+      "高齢者はキャッシュレスを使う必要はない"
+    ],
+    "english": "",
+    "originalExplanation": "The author believes that society should not go totally cashless all at once, but rather gradually transition while keeping cash as an option."
+  },
+  {
+    "id": "n3_r5_28",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本は世界でも特に高齢化が進んでいる国だ。65歳以上の人口が全体の約30%を占めている。高齢者の中には一人暮らしで地域との交流が少なく、孤立している人も多い。こうした状況を支えるために、地域のボランティア活動が注目されている。例えば、高齢者の家を定期的に訪問して話し相手になったり、買い物を手伝ったりする活動がある。ボランティアをする側にとっても、人の役に立てることがやりがいにつながる。高齢化は避けられない問題だが、地域の人同士が助け合う仕組みを作ることで、誰もが安心して暮らせる社会に近づけるのではないだろうか。",
+    "question": "高齢者の 問題として 述べられている ことは 何か。",
+    "correct": "一人暮らしで地域との交流が少なく、孤立している人がいること",
+    "wrong": [
+      "高齢者の数が減っていて地域に人が足りないこと",
+      "高齢者がボランティア活動に参加しすぎて疲れていること",
+      "65歳以上の人口が全体の10%しかいないこと"
+    ],
+    "english": "",
+    "originalExplanation": "The passage explains that many elderly people live alone and are isolated with little interaction with their local community."
+  },
+  {
+    "id": "n3_r5_29",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本は世界でも特に高齢化が進んでいる国だ。65歳以上の人口が全体の約30%を占めている。高齢者の中には一人暮らしで地域との交流が少なく、孤立している人も多い。こうした状況を支えるために、地域のボランティア活動が注目されている。例えば、高齢者の家を定期的に訪問して話し相手になったり、買い物を手伝ったりする活動がある。ボランティアをする側にとっても、人の役に立てることがやりがいにつながる。高齢化は避けられない問題だが、地域の人同士が助け合う仕組みを作ることで、誰もが安心して暮らせる社会に近づけるのではないだろうか。",
+    "question": "ボランティアを する 人 にとっての メリットは 何か。",
+    "correct": "人の役に立てることがやりがいにつながること",
+    "wrong": [
+      "ボランティア活動で給料がもらえること",
+      "高齢者から料理やスキルを教えてもらえること",
+      "政府からポイント還元を受けられること"
+    ],
+    "english": "",
+    "originalExplanation": "The author states that for volunteers, being able to be useful to others provides a sense of fulfillment and purpose."
+  },
+  {
+    "id": "n3_r5_30",
+    "file": "questions_n3_reading_mid",
+    "passage": "日本は世界でも特に高齢化が進んでいる国だ。65歳以上の人口が全体の約30%を占めている。高齢者の中には一人暮らしで地域との交流が少なく、孤立している人も多い。こうした状況を支えるために、地域のボランティア活動が注目されている。例えば、高齢者の家を定期的に訪問して話し相手になったり、買い物を手伝ったりする活動がある。ボランティアをする側にとっても、人の役に立てることがやりがいにつながる。高齢化は避けられない問題だが、地域の人同士が助け合う仕組みを作ることで、誰もが安心して暮らせる社会に近づけるのではないだろうか。",
+    "question": "筆者が 最も 言いたい ことは 何か。",
+    "correct": "地域で助け合う仕組みを作ることで、安心できる社会を目指すべきだ",
+    "wrong": [
+      "高齢化を止めるために若い人がもっと子供を産むべきだ",
+      "ボランティアは義務化して全員が参加すべきだ",
+      "高齢者は一人暮らしをやめて家族と住むべきだ"
+    ],
+    "english": "",
+    "originalExplanation": "The author concludes that creating systems where community members help one another will bring us closer to a safe, reassuring society for everyone."
+  },
+  {
+    "id": "n3_r6_01",
+    "file": "questions_n3_reading_long",
+    "passage": "「失敗は成功のもと」ということわざがある。しかし、実際に失敗した時、多くの人はそれをポジティブに受け止めることが難しい。失敗すると、恥ずかしいとか、自分はダメだとか、ネガティブな感情が先に来てしまうからだ。\n\nしかし、歴史を振り返ると、多くの発明や発見は失敗から生まれている。例えば、エジソンは電球を発明する前に、約1万回の実験に失敗したと言われている。彼は「私は失敗したのではない。うまくいかない方法を1万通り見つけたのだ」と語った。つまり、失敗を「終わり」ではなく「次へのヒント」として捉えていたのだ。\n\n日本の教育では、「正解を出すこと」が重視される傾向がある。テストでは間違えると点数が下がるので、子供たちは間違いを恐れるようになる。しかし、間違いを恐れていては新しいことに挑戦できない。大切なのは、失敗した後に「なぜ失敗したのか」を考え、次に生かすことだ。\n\n失敗そのものに価値があるわけではない。失敗から何を学び、どう行動を変えるかが重要なのだ。失敗を恐れるのではなく、失敗から学ぶ姿勢を持つことが、成長への第一歩だと私は考える。",
+    "question": "多くの 人が 失敗を ポジティブに 受け止められない のは なぜか。",
+    "correct": "恥ずかしさや自己否定などネガティブな感情が先に来るから",
+    "wrong": [
+      "失敗した経験がないので、どう対処すればいいか分からないから",
+      "周りの人が失敗を許さない厳しい環境にいるから",
+      "ポジティブに考える方法を学校で教わっていないから"
+    ],
+    "english": "\"Failure is the mother of success\"... Q: Why can't many people view failure positively?",
+    "originalExplanation": "The passage explains that when people fail, negative emotions like embarrassment or feeling inadequate tend to come first."
+  },
+  {
+    "id": "n3_r6_02",
+    "file": "questions_n3_reading_long",
+    "passage": "「失敗は成功のもと」ということわざがある。しかし、実際に失敗した時、多くの人はそれをポジティブに受け止めることが難しい。失敗すると、恥ずかしいとか、自分はダメだとか、ネガティブな感情が先に来てしまうからだ。\n\nしかし、歴史を振り返ると、多くの発明や発見は失敗から生まれている。例えば、エジソンは電球を発明する前に、約1万回の実験に失敗したと言われている。彼は「私は失敗したのではない。うまくいかない方法を1万通り見つけたのだ」と語った。つまり、失敗を「終わり」ではなく「次へのヒント」として捉えていたのだ。\n\n日本の教育では、「正解を出すこと」が重視される傾向がある。テストでは間違えると点数が下がるので、子供たちは間違いを恐れるようになる。しかし、間違いを恐れていては新しいことに挑戦できない。大切なのは、失敗した後に「なぜ失敗したのか」を考え、次に生かすことだ。\n\n失敗そのものに価値があるわけではない。失敗から何を学び、どう行動を変えるかが重要なのだ。失敗を恐れるのではなく、失敗から学ぶ姿勢を持つことが、成長への第一歩だと私は考える。",
+    "question": "エジソンの 例 から 分かる ことは 何か。",
+    "correct": "エジソンは失敗を終わりではなく、次へのヒントとして捉えていた",
+    "wrong": [
+      "エジソンは1万回失敗した後、電球の発明をあきらめた",
+      "エジソンは失敗を恥ずかしいと思わない特別な性格だった",
+      "エジソンは最初から失敗しない方法を知っていた"
+    ],
+    "english": "... Q: What can we learn from Edison's example?",
+    "originalExplanation": "It is written that Edison saw failures not as an end, but as valuable hints for the next step."
+  },
+  {
+    "id": "n3_r6_03",
+    "file": "questions_n3_reading_long",
+    "passage": "「失敗は成功のもと」ということわざがある。しかし、実際に失敗した時、多くの人はそれをポジティブに受け止めることが難しい。失敗すると、恥ずかしいとか、自分はダメだとか、ネガティブな感情が先に来てしまうからだ。\n\nしかし、歴史を振り返ると、多くの発明や発見は失敗から生まれている。例えば、エジソンは電球を発明する前に、約1万回の実験に失敗したと言われている。彼は「私は失敗したのではない。うまくいかない方法を1万通り見つけたのだ」と語った。つまり、失敗を「終わり」ではなく「次へのヒント」として捉えていたのだ。\n\n日本の教育では、「正解を出すこと」が重視される傾向がある。テストでは間違えると点数が下がるので、子供たちは間違いを恐れるようになる。しかし、間違いを恐れていては新しいことに挑戦できない。大切なのは、失敗した後に「なぜ失敗したのか」を考え、次に生かすことだ。\n\n失敗そのものに価値があるわけではない。失敗から何を学び、どう行動を変えるかが重要なのだ。失敗を恐れるのではなく、失敗から学ぶ姿勢を持つことが、成長への第一歩だと私は考える。",
+    "question": "筆者は 日本の 教育の どのような 点を 問題だ と 考えているか。",
+    "correct": "正解を重視するあまり、子供たちが間違いを恐れるようになっている点",
+    "wrong": [
+      "テストの回数が多すぎて、子供たちが疲れている点",
+      "教師が子供の失敗を厳しく叱りすぎている点",
+      "学校で発明やものづくりの授業が少なすぎる点"
+    ],
+    "english": "... Q: What problem does the author see in Japanese education?",
+    "originalExplanation": "The author states that because schools place so much emphasis on getting the right answer and deduct points for mistakes, children become afraid of making errors."
+  },
+  {
+    "id": "n3_r6_04",
+    "file": "questions_n3_reading_long",
+    "passage": "「失敗は成功のもと」ということわざがある。しかし、実際に失敗した時、多くの人はそれをポジティブに受け止めることが難しい。失敗すると、恥ずかしいとか、自分はダメだとか、ネガティブな感情が先に来てしまうからだ。\n\nしかし、歴史を振り返ると、多くの発明や発見は失敗から生まれている。例えば、エジソンは電球を発明する前に、約1万回の実験に失敗したと言われている。彼は「私は失敗したのではない。うまくいかない方法を1万通り見つけたのだ」と語った。つまり、失敗を「終わり」ではなく「次へのヒント」として捉えていたのだ。\n\n日本の教育では、「正解を出すこと」が重視される傾向がある。テストでは間違えると点数が下がるので、子供たちは間違いを恐れるようになる。しかし、間違いを恐れていては新しいことに挑戦できない。大切なのは、失敗した後に「なぜ失敗したのか」を考え、次に生かすことだ。\n\n失敗そのものに価値があるわけではない。失敗から何を学び、どう行動を変えるかが重要なのだ。失敗を恐れるのではなく、失敗から学ぶ姿勢を持つことが、成長への第一歩だと私は考える。",
+    "question": "筆者が この 文章で 最も 言いたい ことは 何か。",
+    "correct": "失敗を恐れず、失敗から学ぶ姿勢こそが成長につながる",
+    "wrong": [
+      "失敗すること自体に大きな価値があるので、たくさん失敗すべきだ",
+      "日本の教育を変えれば、すべての人が成功できるようになる",
+      "エジソンのような天才だけが失敗から学ぶことができる"
+    ],
+    "english": "... Q: What is the author's main message?",
+    "originalExplanation": "The author concludes by stating that having an attitude of learning from mistakes, rather than fearing them, is the first step toward growth."
+  },
+  {
+    "id": "n3_r6_05",
+    "file": "questions_n3_reading_long",
+    "passage": "技術の発展によって、私たちの生活はどんどん便利になっている。スマートフォンがあれば、買い物も、友達との連絡も、調べ物も、すべてできる。スーパーやコンビニではセルフレジが増え、店員と話さなくても買い物ができる。飲食店でも、タブレットで注文する店が増えてきた。\n\nこのような変化は確かに効率的だ。並ぶ時間が減り、ミスも少なくなる。しかし、その一方で、人と人との関わりが減っていることに不安を感じることがある。以前は、近所の八百屋さんで「今日のおすすめは何ですか」と聞いたり、レジの人と天気の話をしたりすることがあった。そうした何気ない会話が、日常の楽しみの一つだったように思う。\n\n効率を求めるあまり、人間同士のつながりを失ってしまうのは、本当に「便利」と言えるのだろうか。私は、便利さを享受しつつも、人との温かい関わりを忘れないようにしたいと思う。技術は私たちの生活を助けるものであって、人と人との関係に取って代わるものではないはずだ。",
+    "question": "技術の 発展に よって どのような 変化が 起きているか。",
+    "correct": "セルフレジやタブレット注文が増え、人と話さなくても生活できるようになった",
+    "wrong": [
+      "店員の接客が以前より丁寧になった",
+      "買い物に行く人の数が大きく減少した",
+      "スマートフォンを持たない人が生活できなくなった"
+    ],
+    "english": "Through technological development, our lives have become more and more convenient... Q: What changes have occurred through technological development?",
+    "originalExplanation": "The passage mentions that self-checkout registers and tablet ordering are increasing, allowing people to live and shop without talking to staff."
+  },
+  {
+    "id": "n3_r6_06",
+    "file": "questions_n3_reading_long",
+    "passage": "技術の発展によって、私たちの生活はどんどん便利になっている。スマートフォンがあれば、買い物も、友達との連絡も、調べ物も、すべてできる。スーパーやコンビニではセルフレジが増え、店員と話さなくても買い物ができる。飲食店でも、タブレットで注文する店が増えてきた。\n\nこのような変化は確かに効率的だ。並ぶ時間が減り、ミスも少なくなる。しかし、その一方で、人と人との関わりが減っていることに不安を感じることがある。以前は、近所の八百屋さんで「今日のおすすめは何ですか」と聞いたり、レジの人と天気の話をしたりすることがあった。そうした何気ない会話が、日常の楽しみの一つだったように思う。\n\n効率を求めるあまり、人間同士のつながりを失ってしまうのは、本当に「便利」と言えるのだろうか。私は、便利さを享受しつつも、人との温かい関わりを忘れないようにしたいと思う。技術は私たちの生活を助けるものであって、人と人との関係に取って代わるものではないはずだ。",
+    "question": "筆者が 「不安を 感じている」 のは どのような ことか。",
+    "correct": "便利になった代わりに、人と人との関わりが減っていること",
+    "wrong": [
+      "スマートフォンの使い方が難しくなっていること",
+      "セルフレジの操作でミスが増えていること",
+      "近所の八百屋さんがなくなってしまったこと"
+    ],
+    "english": "... Q: What is the author feeling anxious about?",
+    "originalExplanation": "The author clearly states their anxiety about the decrease in human interaction despite the increase in convenience."
+  },
+  {
+    "id": "n3_r6_07",
+    "file": "questions_n3_reading_long",
+    "passage": "技術の発展によって、私たちの生活はどんどん便利になっている。スマートフォンがあれば、買い物も、友達との連絡も、調べ物も、すべてできる。スーパーやコンビニではセルフレジが増え、店員と話さなくても買い物ができる。飲食店でも、タブレットで注文する店が増えてきた。\n\nこのような変化は確かに効率的だ。並ぶ時間が減り、ミスも少なくなる。しかし、その一方で、人と人との関わりが減っていることに不安を感じることがある。以前は、近所の八百屋さんで「今日のおすすめは何ですか」と聞いたり、レジの人と天気の話をしたりすることがあった。そうした何気ない会話が、日常の楽しみの一つだったように思う。\n\n効率を求めるあまり、人間同士のつながりを失ってしまうのは、本当に「便利」と言えるのだろうか。私は、便利さを享受しつつも、人との温かい関わりを忘れないようにしたいと思う。技術は私たちの生活を助けるものであって、人と人との関係に取って代わるものではないはずだ。",
+    "question": "筆者が 「何気ない 会話」の 例として 挙げている ことは 何か。",
+    "correct": "八百屋でおすすめを聞いたり、レジの人と天気の話をしたりすること",
+    "wrong": [
+      "友達とスマートフォンでメッセージをやりとりすること",
+      "タブレットで注文した後、店員に料理の感想を伝えること",
+      "コンビニのセルフレジの使い方を店員に聞くこと"
+    ],
+    "english": "... Q: What does the author give as examples of \"casual conversations\"?",
+    "originalExplanation": "Specific examples of casual conversation given by the author include asking a greengrocer for recommendations or talking about the weather with the cashier."
+  },
+  {
+    "id": "n3_r6_08",
+    "file": "questions_n3_reading_long",
+    "passage": "技術の発展によって、私たちの生活はどんどん便利になっている。スマートフォンがあれば、買い物も、友達との連絡も、調べ物も、すべてできる。スーパーやコンビニではセルフレジが増え、店員と話さなくても買い物ができる。飲食店でも、タブレットで注文する店が増えてきた。\n\nこのような変化は確かに効率的だ。並ぶ時間が減り、ミスも少なくなる。しかし、その一方で、人と人との関わりが減っていることに不安を感じることがある。以前は、近所の八百屋さんで「今日のおすすめは何ですか」と聞いたり、レジの人と天気の話をしたりすることがあった。そうした何気ない会話が、日常の楽しみの一つだったように思う。\n\n効率を求めるあまり、人間同士のつながりを失ってしまうのは、本当に「便利」と言えるのだろうか。私は、便利さを享受しつつも、人との温かい関わりを忘れないようにしたいと思う。技術は私たちの生活を助けるものであって、人と人との関係に取って代わるものではないはずだ。",
+    "question": "筆者が この 文章で 最も 言いたい ことは 何か。",
+    "correct": "技術の便利さを活用しつつも、人との温かいつながりを大切にすべきだ",
+    "wrong": [
+      "セルフレジやタブレット注文をすべてやめて、昔の生活に戻るべきだ",
+      "効率を重視することが最も大切なので、人との会話は必要ない",
+      "技術の発展は人間の生活にとって良いことしかない"
+    ],
+    "english": "... Q: What is the author's main message?",
+    "originalExplanation": "The author's main conclusion is that while enjoying technological convenience, we should not forget warm human connections, and that technology shouldn't replace relationships."
+  },
+  {
+    "id": "n3_r6_09",
+    "file": "questions_n3_reading_long",
+    "passage": "最近の調査によると、日本人の読書量は年々減少しているという。特に若い世代では、一か月に1冊も本を読まない人が半数を超えているそうだ。忙しいから、動画のほうが楽だから、といった理由が多い。\n\nしかし、読書には動画やSNSでは得られない効果がある。まず、本を読むことで語彙が増え、文章を書く力が向上する。また、小説を読むと、登場人物の気持ちを想像するので、人の気持ちを理解する力、つまり「共感力」が育つと言われている。さらに、読書は集中力を高める効果もある。スマートフォンの通知に邪魔されることなく、一つの物語に没頭する時間は、脳にとっても良い休息になるのだ。\n\nもちろん、動画にも良い面はある。短時間で多くの情報を得られるし、映像で理解しやすい内容もある。しかし、深く考える力や想像力を養うためには、やはり読書が欠かせない。\n\n忙しい毎日の中で、1日10分でも本を読む時間を作ってみてほしい。最初は短い本やエッセイから始めてもいい。読書の習慣が、きっとあなたの人生を豊かにしてくれるはずだ。",
+    "question": "若い 世代が 本を 読まない 理由として 挙げられている のは どれか。",
+    "correct": "忙しいことと、動画のほうが楽だと感じていること",
+    "wrong": [
+      "本が高くて買えないこと",
+      "学校で読書の時間がなくなったこと",
+      "読みたい本が書店で見つからないこと"
+    ],
+    "english": "According to a recent survey, the amount Japanese people read is declining year by year... Q: What reasons are given for young people not reading books?",
+    "originalExplanation": "The author states that common reasons given by young people for not reading include being busy or finding videos easier to consume."
+  },
+  {
+    "id": "n3_r6_10",
+    "file": "questions_n3_reading_long",
+    "passage": "最近の調査によると、日本人の読書量は年々減少しているという。特に若い世代では、一か月に1冊も本を読まない人が半数を超えているそうだ。忙しいから、動画のほうが楽だから、といった理由が多い。\n\nしかし、読書には動画やSNSでは得られない効果がある。まず、本を読むことで語彙が増え、文章を書く力が向上する。また、小説を読むと、登場人物の気持ちを想像するので、人の気持ちを理解する力、つまり「共感力」が育つと言われている。さらに、読書は集中力を高める効果もある。スマートフォンの通知に邪魔されることなく、一つの物語に没頭する時間は、脳にとっても良い休息になるのだ。\n\nもちろん、動画にも良い面はある。短時間で多くの情報を得られるし、映像で理解しやすい内容もある。しかし、深く考える力や想像力を養うためには、やはり読書が欠かせない。\n\n忙しい毎日の中で、1日10分でも本を読む時間を作ってみてほしい。最初は短い本やエッセイから始めてもいい。読書の習慣が、きっとあなたの人生を豊かにしてくれるはずだ。",
+    "question": "読書に よって 育つ 「共感力」とは 何か。",
+    "correct": "人の気持ちを理解する力",
+    "wrong": [
+      "文章を速く読む力",
+      "物語を自分で作る力",
+      "著者と同じ意見を持つ力"
+    ],
+    "english": "... Q: What is the \"empathy\" that reading develops?",
+    "originalExplanation": "The passage explains \"empathy\" as the ability to imagine characters' feelings in a novel, and thereby understand the feelings of other people."
+  },
+  {
+    "id": "n3_r6_11",
+    "file": "questions_n3_reading_long",
+    "passage": "最近の調査によると、日本人の読書量は年々減少しているという。特に若い世代では、一か月に1冊も本を読まない人が半数を超えているそうだ。忙しいから、動画のほうが楽だから、といった理由が多い。\n\nしかし、読書には動画やSNSでは得られない効果がある。まず、本を読むことで語彙が増え、文章を書く力が向上する。また、小説を読むと、登場人物の気持ちを想像するので、人の気持ちを理解する力、つまり「共感力」が育つと言われている。さらに、読書は集中力を高める効果もある。スマートフォンの通知に邪魔されることなく、一つの物語に没頭する時間は、脳にとっても良い休息になるのだ。\n\nもちろん、動画にも良い面はある。短時間で多くの情報を得られるし、映像で理解しやすい内容もある。しかし、深く考える力や想像力を養うためには、やはり読書が欠かせない。\n\n忙しい毎日の中で、1日10分でも本を読む時間を作ってみてほしい。最初は短い本やエッセイから始めてもいい。読書の習慣が、きっとあなたの人生を豊かにしてくれるはずだ。",
+    "question": "筆者は 動画に ついて どう 思っているか。",
+    "correct": "良い面もあるが、深く考える力を養うためには読書のほうが大切だ",
+    "wrong": [
+      "動画は読書より優れているので、本を読む必要はない",
+      "動画は情報が多すぎて、脳に悪い影響を与える",
+      "動画と読書にはまったく同じ効果がある"
+    ],
+    "english": "... Q: What does the author think about videos?",
+    "originalExplanation": "While acknowledging that videos have their merits, the author states that reading is essential for cultivating deep thinking and imagination."
+  },
+  {
+    "id": "n3_r6_12",
+    "file": "questions_n3_reading_long",
+    "passage": "最近の調査によると、日本人の読書量は年々減少しているという。特に若い世代では、一か月に1冊も本を読まない人が半数を超えているそうだ。忙しいから、動画のほうが楽だから、といった理由が多い。\n\nしかし、読書には動画やSNSでは得られない効果がある。まず、本を読むことで語彙が増え、文章を書く力が向上する。また、小説を読むと、登場人物の気持ちを想像するので、人の気持ちを理解する力、つまり「共感力」が育つと言われている。さらに、読書は集中力を高める効果もある。スマートフォンの通知に邪魔されることなく、一つの物語に没頭する時間は、脳にとっても良い休息になるのだ。\n\nもちろん、動画にも良い面はある。短時間で多くの情報を得られるし、映像で理解しやすい内容もある。しかし、深く考える力や想像力を養うためには、やはり読書が欠かせない。\n\n忙しい毎日の中で、1日10分でも本を読む時間を作ってみてほしい。最初は短い本やエッセイから始めてもいい。読書の習慣が、きっとあなたの人生を豊かにしてくれるはずだ。",
+    "question": "筆者が この 文章で 最も 言いたい ことは 何か。",
+    "correct": "少しの時間でも読書を習慣にすることで人生が豊かになる",
+    "wrong": [
+      "動画やSNSをやめて、すべての時間を読書に使うべきだ",
+      "若い世代は本を読まないので、日本の将来は暗い",
+      "長い小説を読まない限り、読書の効果は得られない"
+    ],
+    "english": "... Q: What is the author's main message?",
+    "originalExplanation": "The author concludes by urging readers to start a reading habit, even for just 10 minutes a day, because it will enrich their lives."
+  },
+  {
+    "id": "n3_r6_13",
+    "file": "questions_n3_reading_long",
+    "passage": "SNSを使っていると、つい他の人と自分を比べてしまうことがある。友達がおしゃれなレストランで食事をしていたり、海外旅行をしていたりするのを見ると、「自分の生活はつまらない」と感じることがある。\n\nしかし、SNSに載せられている写真や投稿は、その人の生活の一部分に過ぎない。都合がいい写真だけを選んで載せているので、実際の生活とは異なることが多い。「いいね」の数を気にしすぎると、自分の価値を他人の評価で決めてしまう危険がある。\n\nもちろん、SNSには良い面もある。遠くにいる友達とつながりを保てたり、新しい情報を得たりできる。しかし、大切なのは、SNSの中の世界と現実の世界を混同しないことだ。他の人の「輝いている部分」だけを見て落ち込むのではなく、自分の日常の中にある小さな幸せに目を向けることが大切だと思う。",
+    "question": "SNSを 見て 落ち込んで しまう 原因は 何か。",
+    "correct": "友達の華やかな投稿と自分の生活を比べてしまうから",
+    "wrong": [
+      "SNSの操作が難しくてストレスがたまるから",
+      "友達が少なくて「いいね」がもらえないから",
+      "SNSを使う時間が長くて睡眠不足になるから"
+    ],
+    "english": "When using SNS, we sometimes compare ourselves to others... Q: Why do people feel down when seeing SNS?",
+    "originalExplanation": "The passage states that people feel down because they compare their own lives to the glamorous posts of their friends on social media."
+  },
+  {
+    "id": "n3_r6_14",
+    "file": "questions_n3_reading_long",
+    "passage": "SNSを使っていると、つい他の人と自分を比べてしまうことがある。友達がおしゃれなレストランで食事をしていたり、海外旅行をしていたりするのを見ると、「自分の生活はつまらない」と感じることがある。\n\nしかし、SNSに載せられている写真や投稿は、その人の生活の一部分に過ぎない。都合がいい写真だけを選んで載せているので、実際の生活とは異なることが多い。「いいね」の数を気にしすぎると、自分の価値を他人の評価で決めてしまう危険がある。\n\nもちろん、SNSには良い面もある。遠くにいる友達とつながりを保てたり、新しい情報を得たりできる。しかし、大切なのは、SNSの中の世界と現実の世界を混同しないことだ。他の人の「輝いている部分」だけを見て落ち込むのではなく、自分の日常の中にある小さな幸せに目を向けることが大切だと思う。",
+    "question": "SNSの 投稿が 実際の 生活と 異なる 理由は 何か。",
+    "correct": "見栄えのいい写真だけを選んで載せているから",
+    "wrong": [
+      "SNSには嘘の情報しか書けないルールがあるから",
+      "写真を加工するアプリを使って別人に見せているから",
+      "投稿する前に友達に内容をチェックしてもらっているから"
+    ],
+    "english": "... Q: Why do SNS posts differ from real life?",
+    "originalExplanation": "The author explains that people selectively post only visually appealing and convenient photos, making their SNS life look better than reality."
+  },
+  {
+    "id": "n3_r6_15",
+    "file": "questions_n3_reading_long",
+    "passage": "SNSを使っていると、つい他の人と自分を比べてしまうことがある。友達がおしゃれなレストランで食事をしていたり、海外旅行をしていたりするのを見ると、「自分の生活はつまらない」と感じることがある。\n\nしかし、SNSに載せられている写真や投稿は、その人の生活の一部分に過ぎない。都合がいい写真だけを選んで載せているので、実際の生活とは異なることが多い。「いいね」の数を気にしすぎると、自分の価値を他人の評価で決めてしまう危険がある。\n\nもちろん、SNSには良い面もある。遠くにいる友達とつながりを保てたり、新しい情報を得たりできる。しかし、大切なのは、SNSの中の世界と現実の世界を混同しないことだ。他の人の「輝いている部分」だけを見て落ち込むのではなく、自分の日常の中にある小さな幸せに目を向けることが大切だと思う。",
+    "question": "SNSの 良い 面として 述べられている ことは 何か。",
+    "correct": "遠くの友達とつながりを保てたり、新しい情報を得たりできること",
+    "wrong": [
+      "「いいね」をもらうことで自信がつくこと",
+      "おしゃれなレストランを簡単に予約できること",
+      "他の人の生活を詳しく知ることができること"
+    ],
+    "english": "... Q: What good points of SNS are mentioned?",
+    "originalExplanation": "The author mentions that SNS allows people to easily maintain connections with distant friends and effortlessly discover new information."
+  },
+  {
+    "id": "n3_r6_16",
+    "file": "questions_n3_reading_long",
+    "passage": "SNSを使っていると、つい他の人と自分を比べてしまうことがある。友達がおしゃれなレストランで食事をしていたり、海外旅行をしていたりするのを見ると、「自分の生活はつまらない」と感じることがある。\n\nしかし、SNSに載せられている写真や投稿は、その人の生活の一部分に過ぎない。都合がいい写真だけを選んで載せているので、実際の生活とは異なることが多い。「いいね」の数を気にしすぎると、自分の価値を他人の評価で決めてしまう危険がある。\n\nもちろん、SNSには良い面もある。遠くにいる友達とつながりを保てたり、新しい情報を得たりできる。しかし、大切なのは、SNSの中の世界と現実の世界を混同しないことだ。他の人の「輝いている部分」だけを見て落ち込むのではなく、自分の日常の中にある小さな幸せに目を向けることが大切だと思う。",
+    "question": "筆者が最も言いたいことは何か。",
+    "correct": "SNSと現実を混同せず、自分の日常の小さな幸せに目を向けることが大切だ",
+    "wrong": [
+      "SNSを使うのをすべてやめるべきだ",
+      "「いいね」をたくさんもらうことが自分の価値を高める",
+      "友達のSNS投稿を見ないようにブロックすべきだ"
+    ],
+    "english": "... Q: What is the author's main message?",
+    "originalExplanation": "The author's main message is that we should not confuse the SNS world with reality, but rather focus on finding small moments of happiness in our daily lives."
+  },
+  {
+    "id": "n3_r6_17",
+    "file": "questions_n3_reading_long",
+    "passage": "外国語を学ぶ方法は人それぞれだ。教科書で文法を勉強する人もいれば、ドラマや映画を見て自然に覚える人もいる。最近はアプリを使って毎日10分だけ勉強する人も多い。\n\nしかし、どの方法でも共通して大切なことがある。それは「継続すること」だ。短期間で集中的に勉強しても、やめたらすぐに忘れてしまう。毎日少しずつでも、長く続けたほうが効果的だ。また、「完璧にできなくても楽しむこと」も重要だ。間違えることを恐れていては、いつまでたっても話せるようにならない。\n\n言語学習に「1番良い方法」はない。自分に合った方法を見つけ、楽しみながら続けることが、上達への近道なのだ。",
+    "question": "言語学習で どの 方法 でも 共通して 大切な ことは 何か。",
+    "correct": "継続すること",
+    "wrong": [
+      "教科書を使うこと",
+      "毎日ドラマを見ること",
+      "アプリをダウンロードすること"
+    ],
+    "english": "There are many ways to learn a foreign language... Q: What is important regardless of the method?",
+    "originalExplanation": "The author states that while everyone learns differently, continuing the study habit is the most important factor for success."
+  },
+  {
+    "id": "n3_r6_18",
+    "file": "questions_n3_reading_long",
+    "passage": "外国語を学ぶ方法は人それぞれだ。教科書で文法を勉強する人もいれば、ドラマや映画を見て自然に覚える人もいる。最近はアプリを使って毎日10分だけ勉強する人も多い。\n\nしかし、どの方法でも共通して大切なことがある。それは「継続すること」だ。短期間で集中的に勉強しても、やめたらすぐに忘れてしまう。毎日少しずつでも、長く続けたほうが効果的だ。また、「完璧にできなくても楽しむこと」も重要だ。間違えることを恐れていては、いつまでたっても話せるようにならない。\n\n言語学習に「1番良い方法」はない。自分に合った方法を見つけ、楽しみながら続けることが、上達への近道なのだ。",
+    "question": "短期間で 集中的に 勉強 する ことに ついて、筆者は どう 考えているか。",
+    "correct": "やめたらすぐ忘れてしまうので、毎日少しずつ続けたほうが良い",
+    "wrong": [
+      "短期間で集中的に勉強するのが最も効果的だ",
+      "集中的に勉強した後、長期間休むのが良い",
+      "短期間の勉強と長期間の勉強の効果は同じだ"
+    ],
+    "english": "... Q: What does the author think about intensive short-term study?",
+    "originalExplanation": "The author notes that if you study intensively for a short period, you will quickly forget the material once you stop studying."
+  },
+  {
+    "id": "n3_r6_19",
+    "file": "questions_n3_reading_long",
+    "passage": "外国語を学ぶ方法は人それぞれだ。教科書で文法を勉強する人もいれば、ドラマや映画を見て自然に覚える人もいる。最近はアプリを使って毎日10分だけ勉強する人も多い。\n\nしかし、どの方法でも共通して大切なことがある。それは「継続すること」だ。短期間で集中的に勉強しても、やめたらすぐに忘れてしまう。毎日少しずつでも、長く続けたほうが効果的だ。また、「完璧にできなくても楽しむこと」も重要だ。間違えることを恐れていては、いつまでたっても話せるようにならない。\n\n言語学習に「1番良い方法」はない。自分に合った方法を見つけ、楽しみながら続けることが、上達への近道なのだ。",
+    "question": "「完璧に できなくても 楽しむ こと」とは どういう 意味か。",
+    "correct": "間違えることを恐れずに、言語学習を楽しむこと",
+    "wrong": [
+      "勉強しなくても、楽しく過ごしていればいいということ",
+      "完璧にできるまで誰にも見せないで練習すること",
+      "文法を完璧に覚えるまで話さないこと"
+    ],
+    "english": "... Q: What does \"enjoying even without perfection\" mean?",
+    "originalExplanation": "The author encourages learners to enjoy the process of learning a language rather than being paralyzed by the fear of making mistakes."
+  },
+  {
+    "id": "n3_r6_20",
+    "file": "questions_n3_reading_long",
+    "passage": "外国語を学ぶ方法は人それぞれだ。教科書で文法を勉強する人もいれば、ドラマや映画を見て自然に覚える人もいる。最近はアプリを使って毎日10分だけ勉強する人も多い。\n\nしかし、どの方法でも共通して大切なことがある。それは「継続すること」だ。短期間で集中的に勉強しても、やめたらすぐに忘れてしまう。毎日少しずつでも、長く続けたほうが効果的だ。また、「完璧にできなくても楽しむこと」も重要だ。間違えることを恐れていては、いつまでたっても話せるようにならない。\n\n言語学習に「1番良い方法」はない。自分に合った方法を見つけ、楽しみながら続けることが、上達への近道なのだ。",
+    "question": "筆者が最も言いたいことは何か。",
+    "correct": "自分に合った方法を見つけ、楽しみながら続けることが上達の近道だ",
+    "wrong": [
+      "教科書で文法を勉強するのが1番効果的だ",
+      "アプリでの学習よりドラマを見たほうが良い",
+      "外国語を学ぶには「1番良い方法」を見つけることが大切だ"
+    ],
+    "english": "... Q: What is the author's main message?",
+    "originalExplanation": "The author concludes that finding a personal, enjoyable learning method and sticking to it is the true shortcut to language improvement."
+  },
+  {
+    "id": "n3_r6_21",
+    "file": "questions_n3_reading_long",
+    "passage": "「勉強は学生の時にするもの」と思っている人は多いかもしれない。しかし、実際には、大人になってからも学ぶことはたくさんある。仕事で必要なスキルを身につけたり、趣味の分野を深めたりすることで、人生はより豊かになる。\n\n最近では、5歳でプログラミングを始めたり、定年後に大学に入ったりする人もいる。「学ぶのに遅すぎることはない」という考え方が広がっているのだ。オンライン講座や動画サイトのおかげで、自宅にいながら専門的な知識を学べる環境も整ってきた。\n\n大切なのは、「学びたい」という気持ちを持ち続けることだ。年齢に関係なく、学ぶこと自体が生活に張りを与え、心を若々しく保つ力があると思う。",
+    "question": "筆者は 「勉強は 学生の 時に する もの」と いう 考えに ついて どう 思っているか。",
+    "correct": "そうではなく、大人になってからも学ぶことはたくさんある",
+    "wrong": [
+      "その通りで、大人は勉強する必要はない",
+      "学生時代だけ勉強すれば、大人になっても十分だ",
+      "勉強は若い時のほうが効果が高いので、年を取ったら無駄だ"
+    ],
+    "english": "Many people might think \"studying is for when you're a student\"... Q: What does the author think about this idea?",
+    "originalExplanation": "The author disagrees with this idea, arguing that there are actually many things we can and should learn even after becoming adults."
+  },
+  {
+    "id": "n3_r6_22",
+    "file": "questions_n3_reading_long",
+    "passage": "「勉強は学生の時にするもの」と思っている人は多いかもしれない。しかし、実際には、大人になってからも学ぶことはたくさんある。仕事で必要なスキルを身につけたり、趣味の分野を深めたりすることで、人生はより豊かになる。\n\n最近では、5歳でプログラミングを始めたり、定年後に大学に入ったりする人もいる。「学ぶのに遅すぎることはない」という考え方が広がっているのだ。オンライン講座や動画サイトのおかげで、自宅にいながら専門的な知識を学べる環境も整ってきた。\n\n大切なのは、「学びたい」という気持ちを持ち続けることだ。年齢に関係なく、学ぶこと自体が生活に張りを与え、心を若々しく保つ力があると思う。",
+    "question": "大人に なって から 学ぶ ことが できる ように なった 理由は 何か。",
+    "correct": "オンライン講座や動画サイトで自宅でも学べる環境が整ったから",
+    "wrong": [
+      "会社が全員に勉強を義務化したから",
+      "学生時代に勉強しなかった人が後悔しているから",
+      "大学の入学試験が廃止されたから"
+    ],
+    "english": "... Q: Why has it become possible to learn as an adult?",
+    "originalExplanation": "The author states that the learning environment has greatly improved thanks to online courses and video sites, which allow people to study specialized knowledge from home."
+  },
+  {
+    "id": "n3_r6_23",
+    "file": "questions_n3_reading_long",
+    "passage": "「勉強は学生の時にするもの」と思っている人は多いかもしれない。しかし、実際には、大人になってからも学ぶことはたくさんある。仕事で必要なスキルを身につけたり、趣味の分野を深めたりすることで、人生はより豊かになる。\n\n最近では、5歳でプログラミングを始めたり、定年後に大学に入ったりする人もいる。「学ぶのに遅すぎることはない」という考え方が広がっているのだ。オンライン講座や動画サイトのおかげで、自宅にいながら専門的な知識を学べる環境も整ってきた。\n\n大切なのは、「学びたい」という気持ちを持ち続けることだ。年齢に関係なく、学ぶこと自体が生活に張りを与え、心を若々しく保つ力があると思う。",
+    "question": "定年後に 大学に 入った 人の 例は、どういう 考え方を 示しているか。",
+    "correct": "学ぶのに遅すぎることはないという考え方",
+    "wrong": [
+      "プログラミングは若い人だけが学ぶべきだという考え方",
+      "定年後は仕事より趣味だけに集中すべきだという考え方",
+      "オンラインより大学に行ったほうが良いという考え方"
+    ],
+    "english": "... Q: What idea does the example of someone entering university after retirement illustrate?",
+    "originalExplanation": "The author uses this example to express the idea that it is never too late to learn something new."
+  },
+  {
+    "id": "n3_r6_24",
+    "file": "questions_n3_reading_long",
+    "passage": "「勉強は学生の時にするもの」と思っている人は多いかもしれない。しかし、実際には、大人になってからも学ぶことはたくさんある。仕事で必要なスキルを身につけたり、趣味の分野を深めたりすることで、人生はより豊かになる。\n\n最近では、5歳でプログラミングを始めたり、定年後に大学に入ったりする人もいる。「学ぶのに遅すぎることはない」という考え方が広がっているのだ。オンライン講座や動画サイトのおかげで、自宅にいながら専門的な知識を学べる環境も整ってきた。\n\n大切なのは、「学びたい」という気持ちを持ち続けることだ。年齢に関係なく、学ぶこと自体が生活に張りを与え、心を若々しく保つ力があると思う。",
+    "question": "筆者が最も言いたいことは何か。",
+    "correct": "年齢に関係なく、学ぶことが生活に張りを与え、心を若々しく保つ",
+    "wrong": [
+      "学生のうちにたくさん勉強しておかないと後悔する",
+      "オンライン講座だけで専門的なスキルが身につく",
+      "定年後は勉強よりも体を休めることのほうが大切だ"
+    ],
+    "english": "... Q: What is the author's main message?",
+    "originalExplanation": "The author concludes that learning new things, regardless of your age, gives your life vitality and keeps your mind feeling young."
+  },
+  {
+    "id": "n3_r6_25",
+    "file": "questions_n3_reading_long",
+    "passage": "日本の食文化は2013年にユネスコ無形文化遺産に登録された。「和食」と呼ばれる日本の伝統的な食事は、栄養バランスが良く、季節の食材を大切にする特徴がある。\n\nしかし、最近の日本人の食生活は大きく変化している。ファストフードやコンビニ弁当を食べる人が増え、家庭で野菜や魚を中心とした和食を作る機会が減っている。特に若い世代では、洋食や肉料理を好む傾向が強い。\n\nその一方で、海外では和食の人気が高まっている。寿司、ラーメン、天ぷらは世界中で愛されている。健康への意識が高い外国人にとって、和食は理想的な食事なのだ。日本の誇るべき食文化を、次の世代にもきちんと伝えていくことが大切だと思う。",
+    "question": "和食が ユネスコに 登録 された のは いつか。",
+    "correct": "2013年",
+    "wrong": [
+      "2003年",
+      "2020年",
+      "2018年"
+    ],
+    "english": "Japanese food culture was registered as UNESCO Intangible Cultural Heritage in 2013... Q: When was washoku registered with UNESCO?",
+    "originalExplanation": "The passage clearly states that Japanese food culture was registered as a UNESCO Intangible Cultural Heritage in 2013."
+  },
+  {
+    "id": "n3_r6_26",
+    "file": "questions_n3_reading_long",
+    "passage": "日本の食文化は2013年にユネスコ無形文化遺産に登録された。「和食」と呼ばれる日本の伝統的な食事は、栄養バランスが良く、季節の食材を大切にする特徴がある。\n\nしかし、最近の日本人の食生活は大きく変化している。ファストフードやコンビニ弁当を食べる人が増え、家庭で野菜や魚を中心とした和食を作る機会が減っている。特に若い世代では、洋食や肉料理を好む傾向が強い。\n\nその一方で、海外では和食の人気が高まっている。寿司、ラーメン、天ぷらは世界中で愛されている。健康への意識が高い外国人にとって、和食は理想的な食事なのだ。日本の誇るべき食文化を、次の世代にもきちんと伝えていくことが大切だと思う。",
+    "question": "日本人の 食生活に どのような 変化が 起きているか。",
+    "correct": "ファストフードが増え、家庭で和食を作る機会が減っている",
+    "wrong": [
+      "和食を食べる人が増えて洋食の人気が下がっている",
+      "若い世代が魚や野菜を中心に食べるようになった",
+      "コンビニで和食のお弁当が増えている"
+    ],
+    "english": "... Q: What changes have occurred in Japanese eating habits?",
+    "originalExplanation": "The author states that more people are eating fast food and convenience store meals, leading to fewer opportunities to cook traditional Japanese food at home."
+  },
+  {
+    "id": "n3_r6_27",
+    "file": "questions_n3_reading_long",
+    "passage": "日本の食文化は2013年にユネスコ無形文化遺産に登録された。「和食」と呼ばれる日本の伝統的な食事は、栄養バランスが良く、季節の食材を大切にする特徴がある。\n\nしかし、最近の日本人の食生活は大きく変化している。ファストフードやコンビニ弁当を食べる人が増え、家庭で野菜や魚を中心とした和食を作る機会が減っている。特に若い世代では、洋食や肉料理を好む傾向が強い。\n\nその一方で、海外では和食の人気が高まっている。寿司、ラーメン、天ぷらは世界中で愛されている。健康への意識が高い外国人にとって、和食は理想的な食事なのだ。日本の誇るべき食文化を、次の世代にもきちんと伝えていくことが大切だと思う。",
+    "question": "海外で 和食が 人気な 理由は 何か。",
+    "correct": "健康への意識が高い外国人にとって、和食は理想的な食事だから",
+    "wrong": [
+      "日本政府が海外で和食の宣伝を大量に行っているから",
+      "海外の日本食レストランが安くなったから",
+      "和食が洋食より料理が簡単だから"
+    ],
+    "english": "... Q: Why is washoku popular overseas?",
+    "originalExplanation": "The author explains that traditional Japanese food is viewed as an ideal diet by foreigners who are highly conscious of their health."
+  },
+  {
+    "id": "n3_r6_28",
+    "file": "questions_n3_reading_long",
+    "passage": "日本の食文化は2013年にユネスコ無形文化遺産に登録された。「和食」と呼ばれる日本の伝統的な食事は、栄養バランスが良く、季節の食材を大切にする特徴がある。\n\nしかし、最近の日本人の食生活は大きく変化している。ファストフードやコンビニ弁当を食べる人が増え、家庭で野菜や魚を中心とした和食を作る機会が減っている。特に若い世代では、洋食や肉料理を好む傾向が強い。\n\nその一方で、海外では和食の人気が高まっている。寿司、ラーメン、天ぷらは世界中で愛されている。健康への意識が高い外国人にとって、和食は理想的な食事なのだ。日本の誇るべき食文化を、次の世代にもきちんと伝えていくことが大切だと思う。",
+    "question": "筆者が最も言いたいことは何か。",
+    "correct": "日本の食文化を次の世代にきちんと伝えていくことが大切だ",
+    "wrong": [
+      "日本人はファストフードを食べるのをすべてやめるべきだ",
+      "和食は海外で人気なので、日本国内では守る必要がない",
+      "ユネスコ登録されたから和食は変えてはいけない"
+    ],
+    "english": "... Q: What is the author's main message?",
+    "originalExplanation": "The author concludes that it is important to properly preserve Japan's proud food culture and pass it down to the next generation."
+  },
+  {
+    "id": "n3_r7_01",
+    "file": "questions_n3_reading_info",
+    "passage": "★ さくら市立図書館からのお知らせ ★\n\n【開館時間】\n平日：午前9時〜午後7時\n土日祝日：午前10時〜午後5時\n\n【休館日】毎週月曜日（祝日の場合は翌火曜日）、年末年始（12/29〜1/3）\n\n【本の貸し出し】\n・一般（18歳以上）：10冊まで、2週間\n・学生（中学生・高校生）：5冊まで、2週間\n・子ども（小学生以下）：3冊まで、1週間\n\n【新サービス】\n4月から、インターネットで本の予約ができるようになりました。\n※利用には図書カードの登録が必要です。\n※DVDとCDの予約はできません。",
+    "question": "高校生の 田中さんが 本を 借りたい。最大 何冊まで 借りられるか。",
+    "correct": "5冊",
+    "wrong": [
+      "3冊",
+      "10冊",
+      "2冊"
+    ],
+    "english": "Sakura City Library Notice... Q: How many books can high school student Tanaka borrow at most?",
+    "originalExplanation": "According to the library rules, students (which includes junior high and high school students) are allowed to borrow up to 5 books at a time."
+  },
+  {
+    "id": "n3_r7_02",
+    "file": "questions_n3_reading_info",
+    "passage": "★ さくら市立図書館からのお知らせ ★\n\n【開館時間】\n平日：午前9時〜午後7時\n土日祝日：午前10時〜午後5時\n\n【休館日】毎週月曜日（祝日の場合は翌火曜日）、年末年始（12/29〜1/3）\n\n【本の貸し出し】\n・一般（18歳以上）：10冊まで、2週間\n・学生（中学生・高校生）：5冊まで、2週間\n・子ども（小学生以下）：3冊まで、1週間\n\n【新サービス】\n4月から、インターネットで本の予約ができるようになりました。\n※利用には図書カードの登録が必要です。\n※DVDとCDの予約はできません。",
+    "question": "インターネット予約に ついて 正しい のは どれか。",
+    "correct": "本の予約はできるが、DVDとCDの予約はできない",
+    "wrong": [
+      "図書カードがなくても誰でもすぐに利用できる",
+      "本もDVDもCDもすべて予約できる",
+      "インターネット予約は来年の4月から始まる"
+    ],
+    "english": "... Q: Which is correct about internet reservations?",
+    "originalExplanation": "The rules explicitly state that while books can be reserved online, reservations for DVDs and CDs are not permitted."
+  },
+  {
+    "id": "n3_r7_03",
+    "file": "questions_n3_reading_info",
+    "passage": "🍳 はじめての料理教室 🍳\n\n料理が初めての方でも安心！基本から楽しく学べます。\n\n【コース】\nAコース（和食）：毎週火曜日 18:00〜20:00　月4回　月謝 8,000円\nBコース（洋食）：毎週木曜日 18:00〜20:00　月4回　月謝 8,000円\nCコース（お菓子）：毎週土曜日 14:00〜16:00　月4回　月謝 10,000円\n\n【場所】みどりコミュニティセンター 2階 調理室\n\n【持ち物】エプロン、タオル、筆記用具\n※食材費は月謝に含まれています。\n※見学は無料です。事前に電話でご予約ください。\n※Cコースのみ、材料費が別途500円/回かかります。",
+    "question": "山田さんは 平日の 夜に 和食を 学びたい。月に いくら 払えば いいか。",
+    "correct": "8,000円",
+    "wrong": [
+      "10,000円",
+      "8,500円",
+      "10,500円"
+    ],
+    "english": "Cooking class for beginners... Q: Yamada wants to learn Japanese cooking on weekday evenings. How much per month?",
+    "originalExplanation": "The Japanese cooking class (Course A) is held on Tuesday evenings and costs ¥8,000 per month, which already includes the cost of ingredients."
+  },
+  {
+    "id": "n3_r7_04",
+    "file": "questions_n3_reading_info",
+    "passage": "🍳 はじめての料理教室 🍳\n\n料理が初めての方でも安心！基本から楽しく学べます。\n\n【コース】\nAコース（和食）：毎週火曜日 18:00〜20:00　月4回　月謝 8,000円\nBコース（洋食）：毎週木曜日 18:00〜20:00　月4回　月謝 8,000円\nCコース（お菓子）：毎週土曜日 14:00〜16:00　月4回　月謝 10,000円\n\n【場所】みどりコミュニティセンター 2階 調理室\n\n【持ち物】エプロン、タオル、筆記用具\n※食材費は月謝に含まれています。\n※見学は無料です。事前に電話でご予約ください。\n※Cコースのみ、材料費が別途500円/回かかります。",
+    "question": "Cコース（お菓子）に 1か月 通うと、合計で いくら かかるか。",
+    "correct": "12,000円",
+    "wrong": [
+      "10,000円",
+      "10,500円",
+      "14,000円"
+    ],
+    "english": "... Q: How much does it cost in total to attend Course C for one month?",
+    "originalExplanation": "The total cost is ¥12,000. This is calculated by adding the ¥10,000 monthly fee to the ¥500 material fee that is charged for each of the 4 classes."
+  },
+  {
+    "id": "n3_r7_05",
+    "file": "questions_n3_reading_info",
+    "passage": "🎬 シネマパーク料金表 🎬\n\n【通常料金】\n大人（大学生以上）：1,800円\n高校生：1,400円\n小中学生：1,000円\n幼児（3歳以上）：900円\n\n【割引サービス】\n・レディースデー（毎週水曜日）：女性のみ 1,200円\n・メンズデー（毎週木曜日）：男性のみ 1,200円\n・レイトショー（20:00以降の上映）：全員 1,300円\n・シニア割（60歳以上）：いつでも 1,100円\n\n※割引の併用はできません。\n※レイトショーは18歳未満の方はご利用いただけません。",
+    "question": "25歳の 女性が 水曜日に 映画を 見に 行く 場合、いくらで 見られるか。",
+    "correct": "1,200円",
+    "wrong": [
+      "1,800円",
+      "1,300円",
+      "1,100円"
+    ],
+    "english": "Cinema Park Price List... Q: If a 25-year-old woman goes to see a movie on Wednesday, how much will it cost?",
+    "originalExplanation": "Since the person is a woman going on a Wednesday, she qualifies for the Ladies' Day discount, bringing her ticket price down to ¥1,200."
+  },
+  {
+    "id": "n3_r7_06",
+    "file": "questions_n3_reading_info",
+    "passage": "🎬 シネマパーク料金表 🎬\n\n【通常料金】\n大人（大学生以上）：1,800円\n高校生：1,400円\n小中学生：1,000円\n幼児（3歳以上）：900円\n\n【割引サービス】\n・レディースデー（毎週水曜日）：女性のみ 1,200円\n・メンズデー（毎週木曜日）：男性のみ 1,200円\n・レイトショー（20:00以降の上映）：全員 1,300円\n・シニア割（60歳以上）：いつでも 1,100円\n\n※割引の併用はできません。\n※レイトショーは18歳未満の方はご利用いただけません。",
+    "question": "17歳の 高校生が レイトショーを 見る ことは できるか。",
+    "correct": "できない。レイトショーは18歳未満は利用できないから",
+    "wrong": [
+      "できる。高校生も割引料金で見られるから",
+      "できるが、通常料金1,400円を払わなければならない",
+      "できるが、保護者と一緒でなければならない"
+    ],
+    "english": "... Q: Can a 17-year-old high school student watch a late show?",
+    "originalExplanation": "No, a 17-year-old cannot watch a late show because the rules explicitly state that customers under the age of 18 are not permitted for late shows."
+  },
+  {
+    "id": "n3_r7_07",
+    "file": "questions_n3_reading_info",
+    "passage": "💪 フィットネスクラブ「アクティブ」会員募集 💪\n\n【プラン】\n①フルタイム会員：月額 9,800円（営業時間中いつでも利用可）\n②デイタイム会員：月額 6,500円（平日 10:00〜16:00のみ利用可）\n③ウィークエンド会員：月額 5,800円（土日祝日のみ利用可）\n\n【営業時間】\n平日：7:00〜23:00\n土日祝：9:00〜21:00\n\n【入会金】通常 10,000円\n※今月中に入会の方は入会金無料！\n※②③のプランでプールを利用する場合、別途 月額1,000円\n※全プラン、初回体験レッスン無料（予約制）",
+    "question": "平日の 昼間 だけ 利用 したい 佐藤さん（会社員）が、プールも 使いたい 場合、月額は いくらに なるか。",
+    "correct": "7,500円",
+    "wrong": [
+      "6,500円",
+      "9,800円",
+      "10,800円"
+    ],
+    "english": "Fitness Club \"Active\" member recruitment... Q: If Sato wants to use only weekday daytime and also the pool, how much per month?",
+    "originalExplanation": "The cost is ¥7,500. This includes the Daytime membership (¥6,500) plus the mandatory ¥1,000 pool add-on fee for daytime members."
+  },
+  {
+    "id": "n3_r7_08",
+    "file": "questions_n3_reading_info",
+    "passage": "💪 フィットネスクラブ「アクティブ」会員募集 💪\n\n【プラン】\n①フルタイム会員：月額 9,800円（営業時間中いつでも利用可）\n②デイタイム会員：月額 6,500円（平日 10:00〜16:00のみ利用可）\n③ウィークエンド会員：月額 5,800円（土日祝日のみ利用可）\n\n【営業時間】\n平日：7:00〜23:00\n土日祝：9:00〜21:00\n\n【入会金】通常 10,000円\n※今月中に入会の方は入会金無料！\n※②③のプランでプールを利用する場合、別途 月額1,000円\n※全プラン、初回体験レッスン無料（予約制）",
+    "question": "今月中に フルタイム会員に 入会 する 場合、最初の 月に 払う 金額は いくらか。",
+    "correct": "9,800円",
+    "wrong": [
+      "19,800円",
+      "10,000円",
+      "10,800円"
+    ],
+    "english": "... Q: If you join as a full-time member this month, how much do you pay for the first month?",
+    "originalExplanation": "Since the ¥10,000 enrollment fee is waived for joining this month, the total cost for the first month is simply the ¥9,800 full-time membership fee."
+  },
+  {
+    "id": "n3_r7_09",
+    "file": "questions_n3_reading_info",
+    "passage": "🌸 第10回 さくら春祭り 🌸\n\n【日時】4月12日（土）・13日（日）10:00〜17:00\n※雨天の場合は4月19日（土）・20日（日）に延期\n\n【場所】さくら中央公園（さくら駅 南口から徒歩5分）\n\n【イベント内容】\n・屋台（焼きそば、たこ焼き、かき氷など）\n・ステージショー（12:00〜、14:00〜 の2回）\n・子ども向けワークショップ（折り紙、書道体験）10:00〜15:00\n・フリーマーケット　10:00〜16:00\n\n【注意事項】\n・駐車場はありません。公共交通機関をご利用ください。\n・ペットを連れてのご入場はご遠慮ください。\n・ワークショップは事前予約が必要です（定員各回20名）",
+    "question": "鈴木さんは 子どもと 犬を 連れて 春祭りへ 行きたい。可能か。",
+    "correct": "犬を連れての入場はできないので、犬は連れて行けない",
+    "wrong": [
+      "犬も子どもも一緒に入場できる",
+      "犬は入場できるが、子どもは入場できない",
+      "事前に予約すれば犬も入場できる"
+    ],
+    "english": "Sakura Spring Festival... Q: Can Suzuki go to the spring festival with a child and a dog?",
+    "originalExplanation": "No, because the rules explicitly state that customers must refrain from bringing pets into the festival area."
+  },
+  {
+    "id": "n3_r7_10",
+    "file": "questions_n3_reading_info",
+    "passage": "🌸 第10回 さくら春祭り 🌸\n\n【日時】4月12日（土）・13日（日）10:00〜17:00\n※雨天の場合は4月19日（土）・20日（日）に延期\n\n【場所】さくら中央公園（さくら駅 南口から徒歩5分）\n\n【イベント内容】\n・屋台（焼きそば、たこ焼き、かき氷など）\n・ステージショー（12:00〜、14:00〜 の2回）\n・子ども向けワークショップ（折り紙、書道体験）10:00〜15:00\n・フリーマーケット　10:00〜16:00\n\n【注意事項】\n・駐車場はありません。公共交通機関をご利用ください。\n・ペットを連れてのご入場はご遠慮ください。\n・ワークショップは事前予約が必要です（定員各回20名）",
+    "question": "4月13日に フリーマーケットを 見て から ステージショーを 見たい。可能か。",
+    "correct": "可能。フリーマーケットは16:00まで、ステージショーは14:00からなので両方見られる",
+    "wrong": [
+      "不可能。フリーマーケットとステージショーは同じ時間に行われるから",
+      "不可能。フリーマーケットは土曜日だけなので13日は開催されない",
+      "可能だが、フリーマーケットは事前予約が必要だ"
+    ],
+    "english": "... Q: Can you visit the flea market and then watch the stage show on April 13?",
+    "originalExplanation": "Yes, because the flea market is open until 16:00, and there is a second stage show session that starts at 14:00."
+  },
+  {
+    "id": "n3_r7_11",
+    "file": "questions_n3_reading_info",
+    "passage": "🏥 市民健康診断のお知らせ 🏥\n\n【対象】さくら市に住む20歳以上の方\n【期間】6月10日（火）～7月15日（火）\n【場所】さくら市保健センター（2階 検診室）\n【受付時間】午前の部（9:00〜11:30）／ 午後の部（13:30〜15:00）\n【費用】無料（40歳以上の方）、500円（20歳〜39歳の方）\n【検査内容】身長・体重・血圧・血液検査・尿検査\n※胃の検査は含まれません。希望の方は別途予約が必要です。\n※予約不要。直接会場にお越しください。",
+    "question": "35歳の 田中さんが 健康診断を 受ける 場合、費用は いくらか。",
+    "correct": "500円",
+    "wrong": [
+      "無料",
+      "1,000円",
+      "2,000円"
+    ],
+    "english": "City Health Check-up Notice... Q: How much will 35-year-old Tanaka pay?",
+    "originalExplanation": "Because Tanaka is 35 years old, she falls into the 20-39 age bracket, which requires a ¥500 fee."
+  },
+  {
+    "id": "n3_r7_12",
+    "file": "questions_n3_reading_info",
+    "passage": "🏥 市民健康診断のお知らせ 🏥\n\n【対象】さくら市に住む20歳以上の方\n【期間】6月10日（火）～7月15日（火）\n【場所】さくら市保健センター（2階 検診室）\n【受付時間】午前の部（9:00〜11:30）／ 午後の部（13:30〜15:00）\n【費用】無料（40歳以上の方）、500円（20歳〜39歳の方）\n【検査内容】身長・体重・血圧・血液検査・尿検査\n※胃の検査は含まれません。希望の方は別途予約が必要です。\n※予約不要。直接会場にお越しください。",
+    "question": "胃の 検査も 受けたい 場合、どう すれば いいか。",
+    "correct": "別途予約が必要",
+    "wrong": [
+      "当日直接申し込めば受けられる",
+      "胃の検査はどこでも受けられない",
+      "健康診断に含まれているので何もしなくていい"
+    ],
+    "english": "... Q: What should you do if you also want a stomach examination?",
+    "originalExplanation": "The notice clarifies that stomach examinations are not included in the standard check-up, so you must make a separate reservation if you want one."
+  },
+  {
+    "id": "n3_r7_13",
+    "file": "questions_n3_reading_info",
+    "passage": "🚌 くだもの日帰りバスツアー 🚌\n\n『日光の紅葉と温泉を楽しむ旅』\n\n【日程】10月20日（土）\n【集合】さくら駅北口 7:30（出発 8:00）\n【行程】さくら駅 → 日光東照宮 → 明智平 → 中禅寺温泉（入浴・昼食）→ さくら駅（18:30頃着）\n【料金】大人 6,800円／子ども（12歳以下）4,500円\n  ※昼食代・温泉代含む\n【定員】40名（最少催行人数 20名）\n【申込期限】10月10日（水）まで\n※キャンセルは3日前まで無料。それ以降は50%のキャンセル料がかかります。",
+    "question": "大人 2人と 子ども 1人で 参加 する 場合、合計 いくら かかるか。",
+    "correct": "18,100円",
+    "wrong": [
+      "20,400円",
+      "13,600円",
+      "15,800円"
+    ],
+    "english": "Fruit Picking Day Trip Bus Tour... Q: How much for 2 adults and 1 child?",
+    "originalExplanation": "The total is calculated by adding the adult fee of ¥6,800 twice (¥13,600) and the child fee of ¥4,500 once, bringing the sum to ¥18,100."
+  },
+  {
+    "id": "n3_r7_14",
+    "file": "questions_n3_reading_info",
+    "passage": "🚌 くだもの日帰りバスツアー 🚌\n\n『日光の紅葉と温泉を楽しむ旅』\n\n【日程】10月20日（土）\n【集合】さくら駅北口 7:30（出発 8:00）\n【行程】さくら駅 → 日光東照宮 → 明智平 → 中禅寺温泉（入浴・昼食）→ さくら駅（18:30頃着）\n【料金】大人 6,800円／子ども（12歳以下）4,500円\n  ※昼食代・温泉代含む\n【定員】40名（最少催行人数 20名）\n【申込期限】10月10日（水）まで\n※キャンセルは3日前まで無料。それ以降は50%のキャンセル料がかかります。",
+    "question": "10月18日に キャンセル した 場合、キャンセル料は かかるか。",
+    "correct": "かかる。ツアー3日前（10/17）を過ぎているので、50%のキャンセル料が必要",
+    "wrong": [
+      "かからない。キャンセルはいつでも無料だから",
+      "かからない。申込期限前だから",
+      "かかる。全額（100%）のキャンセル料が必要"
+    ],
+    "english": "... Q: Will there be a cancellation fee if you cancel on October 18?",
+    "originalExplanation": "Yes, because free cancellations are only allowed up to 3 days before the tour (October 17th). Therefore, cancelling on October 18th incurs a 50% fee."
+  },
+  {
+    "id": "n3_r7_15",
+    "file": "questions_n3_reading_info",
+    "passage": "🏠 入居者募集 サンライトハイツ 201号室 🏠\n\n【間取り】2DK（洋室6帖・和室4.5帖・ダイニングキッチン）\n【家賃】68,000円／月\n【管理費】5,000円／月\n【敷金】2か月分／【礼金】1か月分\n【最寄駅】みどり駅 徒歩8分\n【設備】エアコン・バス・トイレ別・オートロック・宅配ボックス\n【条件】ペット不可・2人入居可・楽器演奏不可\n【入居可能日】5月1日から\n※保証人が必要です。保証会社の利用も可（別途費用）",
+    "question": "この アパートに 入居 する のに、最初に 必要な 金額は 合計 いくらか。",
+    "correct": "277,000円",
+    "wrong": [
+      "204,000円",
+      "136,000円",
+      "209,000円"
+    ],
+    "english": "Apartment for Rent: Sunlight Heights Room 201... Q: What is the total initial cost to move in?",
+    "originalExplanation": "The total is ¥277,000. This consists of the first month's rent (¥68,000) and management fee (¥5,000), plus a security deposit of 2 months' rent (¥136,000) and key money of 1 month's rent (¥68,000)."
+  },
+  {
+    "id": "n3_r7_16",
+    "file": "questions_n3_reading_info",
+    "passage": "🏠 入居者募集 サンライトハイツ 201号室 🏠\n\n【間取り】2DK（洋室6帖・和室4.5帖・ダイニングキッチン）\n【家賃】68,000円／月\n【管理費】5,000円／月\n【敷金】2か月分／【礼金】1か月分\n【最寄駅】みどり駅 徒歩8分\n【設備】エアコン・バス・トイレ別・オートロック・宅配ボックス\n【条件】ペット不可・2人入居可・楽器演奏不可\n【入居可能日】5月1日から\n※保証人が必要です。保証会社の利用も可（別途費用）",
+    "question": "猫を 飼っている 人は この アパートに 住めるか。",
+    "correct": "住めない。ペット不可だから",
+    "wrong": [
+      "住める。ペットは自由だから",
+      "住めるが、別料金がかかる",
+      "管理会社に相談すれば住める"
+    ],
+    "english": "... Q: Can someone with a cat live in this apartment?",
+    "originalExplanation": "No, because the apartment conditions explicitly state \"No pets allowed\" (ペット不可)."
+  },
+  {
+    "id": "n3_r7_17",
+    "file": "questions_n3_reading_info",
+    "passage": "🌍 さくら国際語学学校 レベル別コース案内 🌍\n\n【英会話コース】\n・グループレッスン（最大4名）：月額12,000円（週1回、50分）\n・マンツーマンレッスン：月額25,000円（週1回、50分）\n\n【中国語コース】\n・グループレッスン（最大6名）：月額10,000円（週1回、50分）\n\n【共通】\n・入学金：10,000円（全コース共通）\n・教材費：別途（レベルにより2,000円〜5,000円）\n・無料体験レッスン：各コース1回（要予約）\n※マンツーマンコースに限り、レッスン日時の変更可（前日までに連絡）",
+    "question": "英語を 個人で 習いたいが、仕事の 都合で 毎週 同じ 時間に 通えない。どの コースが 適しているか。",
+    "correct": "マンツーマンレッスン。レッスン日時の変更ができるから",
+    "wrong": [
+      "グループレッスン。日程を自由に変えられるから",
+      "中国語コース。少人数で柔軟だから",
+      "どのコースでも日時変更できる"
+    ],
+    "english": "Sakura International Language School Course Guide... Q: Which course suits someone who cant attend at the same time every week?",
+    "originalExplanation": "The one-on-one lesson is the best choice, as the guide notes that only one-on-one courses allow students to change their lesson date and time."
+  },
+  {
+    "id": "n3_r7_18",
+    "file": "questions_n3_reading_info",
+    "passage": "🌍 さくら国際語学学校 レベル別コース案内 🌍\n\n【英会話コース】\n・グループレッスン（最大4名）：月額12,000円（週1回、50分）\n・マンツーマンレッスン：月額25,000円（週1回、50分）\n\n【中国語コース】\n・グループレッスン（最大6名）：月額10,000円（週1回、50分）\n\n【共通】\n・入学金：10,000円（全コース共通）\n・教材費：別途（レベルにより2,000円〜5,000円）\n・無料体験レッスン：各コース1回（要予約）\n※マンツーマンコースに限り、レッスン日時の変更可（前日までに連絡）",
+    "question": "英会話グループレッスンに 入学 する とき、最初の 月に 最低 でも いくら かかるか。",
+    "correct": "24,000円",
+    "wrong": [
+      "12,000円",
+      "22,000円",
+      "27,000円"
+    ],
+    "english": "... Q: What is the minimum cost for the first month of English group lessons?",
+    "originalExplanation": "The minimum cost is ¥24,000. This includes the one-off enrollment fee (¥10,000), the first month's fee for group lessons (¥12,000), and the minimum possible textbook fee (¥2,000)."
+  },
+  {
+    "id": "n3_r7_19",
+    "file": "questions_n3_reading_info",
+    "passage": "♻️ さくら市 ゴミ収集カレンダー ♻️\n\n【燃えるゴミ】毎週月曜日・木曜日（8:30までに出してください）\n【燃えないゴミ】毎週火曜日\n【プラスチック】第一・第三水曜日\n【缶・ビン】第二・第四水曜日\n【紙・段ボール】毎週金曜日\n【粗大ゴミ】事前申込制（電話で予約）\n  ※料金：一点につき500円のシールを貼ってください\n【注意】\n・収集日が祝日の場合も通常通り収集します\n・年末年始（12/31〜1/3）は収集お休みです",
+    "question": "ペットボトルを 捨てたい 場合、いつ 出せば いいか。",
+    "correct": "第1・第3水曜日（プラスチックの日）",
+    "wrong": [
+      "毎週火曜日（燃えないゴミの日）",
+      "毎週金曜日（紙・段ボールの日）",
+      "第2・第4水曜日（缶・ビンの日）"
+    ],
+    "english": "Sakura City Garbage Collection Calendar... Q: When should you put out PET bottles?",
+    "originalExplanation": "PET bottles are discarded on \"Plastic\" days, which are the 1st and 3rd Wednesdays of every month."
+  },
+  {
+    "id": "n3_r7_20",
+    "file": "questions_n3_reading_info",
+    "passage": "♻️ さくら市 ゴミ収集カレンダー ♻️\n\n【燃えるゴミ】毎週月曜日・木曜日（8:30までに出してください）\n【燃えないゴミ】毎週火曜日\n【プラスチック】第一・第三水曜日\n【缶・ビン】第二・第四水曜日\n【紙・段ボール】毎週金曜日\n【粗大ゴミ】事前申込制（電話で予約）\n  ※料金：一点につき500円のシールを貼ってください\n【注意】\n・収集日が祝日の場合も通常通り収集します\n・年末年始（12/31〜1/3）は収集お休みです",
+    "question": "古い ソファーを 捨てたい 場合、どう すれば いいか。",
+    "correct": "電話で予約し、500円のシールを貼って出す",
+    "wrong": [
+      "毎週火曜日に燃えないゴミとして出す",
+      "毎週月曜日に燃えるゴミとして出す",
+      "無料でいつでも出すことができる"
+    ],
+    "english": "... Q: How should you dispose of an old sofa?",
+    "originalExplanation": "An old sofa is bulky waste (粗大ゴミ). To dispose of it, you must make a prior reservation by phone and attach a ¥500 bulky waste sticker to the item."
+  },
+  {
+    "id": "mock1_r_01",
+    "file": "mock1_reading",
+    "passage": "最近、スマートフォンの画面を見ながら歩く人が増えている。これは周りの人にぶつかる危険があるだけでなく、階段から落ちるなどの大きな事故につながることもある。歩くときはスマートフォンをカバンにしまってほしい。",
+    "question": "筆者が一番言いたいことは何か。",
+    "correct": "歩くときはスマートフォンを見ないでほしい。",
+    "wrong": [
+      "スマートフォンを使う人はもっと増えるべきだ。",
+      "スマートフォンを使うと大きな事故が起きる。",
+      "周りの人にぶつからないように歩くべきだ。"
+    ],
+    "english": "What does the author want to say the most?",
+    "originalExplanation": "筆者は「歩くときはスマートフォンをカバンにしまってほしい（＝見ないでほしい）」と主張しています。"
+  },
+  {
+    "id": "mock1_r_02",
+    "file": "mock1_reading",
+    "passage": "山田様\n明日の会議ですが、午後2時から午後3時に変更になりました。場所は第1会議室で変わりありません。よろしくお願いいたします。 \n佐藤",
+    "question": "明日の会議について、正しいものはどれか。",
+    "correct": "時間は変わったが、場所は変わらない。",
+    "wrong": [
+      "時間も場所も変わった。",
+      "時間は変わらないが、場所が変わった。",
+      "時間も場所も変わらない。"
+    ],
+    "english": "Which is correct about tomorrow's meeting?",
+    "originalExplanation": "時間は午後3時に変更（変わった）、場所は第1会議室で変わりありません（変わらない）と書かれています。"
+  },
+  {
+    "id": "mock1_r_03",
+    "file": "mock1_reading",
+    "passage": "昔の人は夜になると寝て、朝になると起きる生活をしていた。しかし、電気が発明されてから、夜遅くまで起きている人が多くなった。便利になった一方で、睡眠不足で疲れている人も増えているようだ。",
+    "question": "電気が発明されてから、どうなったか。",
+    "correct": "夜遅くまで起きている人が増えた。",
+    "wrong": [
+      "夜になるとすぐ寝る人が増えた。",
+      "朝早く起きる人が増えた。",
+      "疲れない人が増えた。"
+    ],
+    "english": "What happened after electricity was invented?",
+    "originalExplanation": "「電気が発明されてから、夜遅くまで起きている人が多くなった」と明記されています。"
+  },
+  {
+    "id": "mock1_r_04",
+    "file": "mock1_reading",
+    "passage": "ペットを飼うアパートが増えている。一人暮らしの寂しさを癒すために犬や猫を飼う人が多いからだ。しかし、鳴き声やにおいの問題で隣の人とトラブルになるケースも少なくない。",
+    "question": "アパートでペットを飼うことについて、どんな問題があるか。",
+    "correct": "隣の人とトラブルになることがある。",
+    "wrong": [
+      "一人暮らしの人が寂しくなる。",
+      "犬や猫が病気になりやすい。",
+      "アパートの家賃が高くなる。"
+    ],
+    "english": "What kind of problem is there regarding keeping pets in an apartment?",
+    "originalExplanation": "「鳴き声やにおいの問題で隣の人とトラブルになるケースも少なくない」と述べられています。"
+  },
+  {
+    "id": "mock1_r_05",
+    "file": "mock1_reading",
+    "passage": "　私は先日、初めて一人で海外旅行に行きました。言葉が通じない国で、最初はとても不安でした。空港に着いた時、バスの乗り場が分からなくて困っていると、親切な女の人が声をかけてくれました。彼女は英語があまり話せませんでしたが、ジェスチャーで一生懸命教えてくれました。\n　そのおかげで、無事にホテルに着くことができました。旅行中、道に迷ったり、注文した料理と違うものが出てきたりと、色々なトラブルがありましたが、その度に地元の人たちが助けてくれました。\n　言葉が通じなくても、心が通じ合えばコミュニケーションはできるのだと気づきました。この旅行は私にとって、とても大切な経験になりました。",
+    "question": "筆者が空港で困っていたとき、どうやって解決したか。",
+    "correct": "親切な女性がジェスチャーで教えてくれた。",
+    "wrong": [
+      "英語が話せる男性が助けてくれた。",
+      "自分で地図を見てバス停を探した。",
+      "ホテルの人が迎えに来てくれた。"
+    ],
+    "english": "How did the author solve the problem at the airport?",
+    "originalExplanation": "「親切な女の人が…ジェスチャーで一生懸命教えてくれました」とあります。"
+  },
+  {
+    "id": "mock1_r_06",
+    "file": "mock1_reading",
+    "passage": "　私は先日、初めて一人で海外旅行に行きました。言葉が通じない国で、最初はとても不安でした。空港に着いた時、バスの乗り場が分からなくて困っていると、親切な女の人が声をかけてくれました。彼女は英語があまり話せませんでしたが、ジェスチャーで一生懸命教えてくれました。\n　そのおかげで、無事にホテルに着くことができました。旅行中、道に迷ったり、注文した料理と違うものが出てきたりと、色々なトラブルがありましたが、その度に地元の人たちが助けてくれました。\n　言葉が通じなくても、心が通じ合えばコミュニケーションはできるのだと気づきました。この旅行は私にとって、とても大切な経験になりました。",
+    "question": "旅行中、筆者はどんなトラブルを経験したか。",
+    "correct": "道に迷ったり、違う料理が出てきたりした。",
+    "wrong": [
+      "財布を落としてしまった。",
+      "ホテルが見つからなくて野宿した。",
+      "帰りの飛行機に乗り遅れた。"
+    ],
+    "english": "What kind of troubles did the author experience during the trip?",
+    "originalExplanation": "「旅行中、道に迷ったり、注文した料理と違うものが出てきたりと、色々なトラブルがありました」と書かれています。"
+  },
+  {
+    "id": "mock1_r_07",
+    "file": "mock1_reading",
+    "passage": "　私は先日、初めて一人で海外旅行に行きました。言葉が通じない国で、最初はとても不安でした。空港に着いた時、バスの乗り場が分からなくて困っていると、親切な女の人が声をかけてくれました。彼女は英語があまり話せませんでしたが、ジェスチャーで一生懸命教えてくれました。\n　そのおかげで、無事にホテルに着くことができました。旅行中、道に迷ったり、注文した料理と違うものが出てきたりと、色々なトラブルがありましたが、その度に地元の人たちが助けてくれました。\n　言葉が通じなくても、心が通じ合えばコミュニケーションはできるのだと気づきました。この旅行は私にとって、とても大切な経験になりました。",
+    "question": "この旅行を通して、筆者が一番気づいたことは何か。",
+    "correct": "言葉が通じなくてもコミュニケーションはできるということ。",
+    "wrong": [
+      "一人で海外旅行をするのは危険だということ。",
+      "海外に行く前に英語を勉強するべきだということ。",
+      "トラブルがない旅行はつまらないということ。"
+    ],
+    "english": "What did the author realize the most through this trip?",
+    "originalExplanation": "最終段落に「言葉が通じなくても、心が通じ合えばコミュニケーションはできるのだと気づきました」とあります。"
+  },
+  {
+    "id": "mock1_r_08",
+    "file": "mock1_reading",
+    "passage": "　日本の多くの会社では、毎年春に新しい社員が入社します。新入社員は最初の数週間、研修を受けます。この研修では、仕事のやり方だけでなく、名刺の渡し方や電話の受け方など、社会人としてのマナーも学びます。\n　最近は、パソコンやインターネットの使い方も研修の重要な一部になっています。情報漏洩（じょうほうろうえい：情報が外に漏れること）を防ぐためのセキュリティ教育に時間をかける会社が増えています。\n　研修が終わると、それぞれの部署に配属され、実際の仕事を始めます。しかし、最初は誰でも失敗するものです。大切なのは、失敗から学び、次に生かすことです。",
+    "question": "新入社員の研修では何を学ぶか。",
+    "correct": "仕事のやり方や社会人としてのマナー。",
+    "wrong": [
+      "会社の歴史と社長の趣味。",
+      "お茶の淹れ方や掃除の仕方だけ。",
+      "英語や外国語の話し方。"
+    ],
+    "english": "What do new employees learn in their training?",
+    "originalExplanation": "「仕事のやり方だけでなく、名刺の渡し方や電話の受け方など、社会人としてのマナーも学びます」とあります。"
+  },
+  {
+    "id": "mock1_r_09",
+    "file": "mock1_reading",
+    "passage": "　日本の多くの会社では、毎年春に新しい社員が入社します。新入社員は最初の数週間、研修を受けます。この研修では、仕事のやり方だけでなく、名刺の渡し方や電話の受け方など、社会人としてのマナーも学びます。\n　最近は、パソコンやインターネットの使い方も研修の重要な一部になっています。情報漏洩（じょうほうろうえい：情報が外に漏れること）を防ぐためのセキュリティ教育に時間をかける会社が増えています。\n　研修が終わると、それぞれの部署に配属され、実際の仕事を始めます。しかし、最初は誰でも失敗するものです。大切なのは、失敗から学び、次に生かすことです。",
+    "question": "最近の研修で時間をかける会社が増えているのはどんな教育か。",
+    "correct": "情報の漏洩を防ぐための教育。",
+    "wrong": [
+      "パソコンを早く打つための教育。",
+      "新しいインターネットを作る教育。",
+      "電話をたくさんかける教育。"
+    ],
+    "english": "What kind of education are more companies spending time on in recent trainings?",
+    "originalExplanation": "「情報漏洩を防ぐためのセキュリティ教育に時間をかける会社が増えています」とあります。"
+  },
+  {
+    "id": "mock1_r_10",
+    "file": "mock1_reading",
+    "passage": "　日本の多くの会社では、毎年春に新しい社員が入社します。新入社員は最初の数週間、研修を受けます。この研修では、仕事のやり方だけでなく、名刺の渡し方や電話の受け方など、社会人としてのマナーも学びます。\n　最近は、パソコンやインターネットの使い方も研修の重要な一部になっています。情報漏洩（じょうほうろうえい：情報が外に漏れること）を防ぐためのセキュリティ教育に時間をかける会社が増えています。\n　研修が終わると、それぞれの部署に配属され、実際の仕事を始めます。しかし、最初は誰でも失敗するものです。大切なのは、失敗から学び、次に生かすことです。",
+    "question": "筆者は、仕事で一番大切なことは何だと言っているか。",
+    "correct": "失敗から学んで次に生かすこと。",
+    "wrong": [
+      "研修で教えられた通りにやること。",
+      "絶対に失敗しないように注意すること。",
+      "早く自分の部署の仕事に慣れること。"
+    ],
+    "english": "What does the author say is the most important thing in work?",
+    "originalExplanation": "「大切なのは、失敗から学び、次に生かすことです」とあります。"
+  },
+  {
+    "id": "mock1_r_11",
+    "file": "mock1_reading",
+    "passage": "　「エコバッグ」を持ち歩く人が増えています。スーパーやコンビニで買い物をしたとき、プラスチックのレジ袋をもらわずに、自分のバッグに品物を入れるためです。日本でもレジ袋が有料になり、環境問題への意識が高まりました。\n　しかし、エコバッグが本当に環境に良いのかどうかについては、さまざまな意見があります。ある研究によると、綿（コットン）で作られたエコバッグは、製造する過程で大量の水やエネルギーを使います。そのため、プラスチックのレジ袋と同じくらい環境に優しくなるためには、何百回も繰り返し使わなければならないと言われています。\n　また、エコバッグの中に肉や魚の汁がこぼれたりすると、菌が繁殖して不衛生になることもあります。定期的に洗わなければなりませんが、洗うためにも水や洗剤が必要です。\n　もちろん、プラスチックごみを減らすことは海や動物を守るために重要です。しかし、「エコバッグを持っていればそれだけで環境に良い」と考えるのは少し早いかもしれません。大切なのは、一つのものを大切に、長く使い続けることではないでしょうか。",
+    "question": "日本でエコバッグを持ち歩く人が増えた理由として、本文に書かれていることは何か。",
+    "correct": "レジ袋が有料になり、環境問題への意識が高まったから。",
+    "wrong": [
+      "エコバッグのデザインがかっこよくなったから。",
+      "スーパーでエコバッグが無料で配られているから。",
+      "プラスチックのレジ袋が店からなくなったから。"
+    ],
+    "english": "According to the text, what is the reason more people carry eco-bags in Japan?",
+    "originalExplanation": "「日本でもレジ袋が有料になり、環境問題への意識が高まりました」と理由が書かれています。"
+  },
+  {
+    "id": "mock1_r_12",
+    "file": "mock1_reading",
+    "passage": "　「エコバッグ」を持ち歩く人が増えています。スーパーやコンビニで買い物をしたとき、プラスチックのレジ袋をもらわずに、自分のバッグに品物を入れるためです。日本でもレジ袋が有料になり、環境問題への意識が高まりました。\n　しかし、エコバッグが本当に環境に良いのかどうかについては、さまざまな意見があります。ある研究によると、綿（コットン）で作られたエコバッグは、製造する過程で大量の水やエネルギーを使います。そのため、プラスチックのレジ袋と同じくらい環境に優しくなるためには、何百回も繰り返し使わなければならないと言われています。\n　また、エコバッグの中に肉や魚の汁がこぼれたりすると、菌が繁殖して不衛生になることもあります。定期的に洗わなければなりませんが、洗うためにも水や洗剤が必要です。\n　もちろん、プラスチックごみを減らすことは海や動物を守るために重要です。しかし、「エコバッグを持っていればそれだけで環境に良い」と考えるのは少し早いかもしれません。大切なのは、一つのものを大切に、長く使い続けることではないでしょうか。",
+    "question": "綿のエコバッグについて、ある研究は何と言っているか。",
+    "correct": "何百回も使わないと、レジ袋と同じくらい環境に優しくならない。",
+    "wrong": [
+      "プラスチックのレジ袋よりも安く作ることができる。",
+      "洗わなくても菌が繁殖しないので衛生的だ。",
+      "製造過程で水やエネルギーを全く使わない。"
+    ],
+    "english": "What does a certain study say about cotton eco-bags?",
+    "originalExplanation": "「プラスチックのレジ袋と同じくらい環境に優しくなるためには、何百回も繰り返し使わなければならないと言われています」とあります。"
+  },
+  {
+    "id": "mock1_r_13",
+    "file": "mock1_reading",
+    "passage": "　「エコバッグ」を持ち歩く人が増えています。スーパーやコンビニで買い物をしたとき、プラスチックのレジ袋をもらわずに、自分のバッグに品物を入れるためです。日本でもレジ袋が有料になり、環境問題への意識が高まりました。\n　しかし、エコバッグが本当に環境に良いのかどうかについては、さまざまな意見があります。ある研究によると、綿（コットン）で作られたエコバッグは、製造する過程で大量の水やエネルギーを使います。そのため、プラスチックのレジ袋と同じくらい環境に優しくなるためには、何百回も繰り返し使わなければならないと言われています。\n　また、エコバッグの中に肉や魚の汁がこぼれたりすると、菌が繁殖して不衛生になることもあります。定期的に洗わなければなりませんが、洗うためにも水や洗剤が必要です。\n　もちろん、プラスチックごみを減らすことは海や動物を守るために重要です。しかし、「エコバッグを持っていればそれだけで環境に良い」と考えるのは少し早いかもしれません。大切なのは、一つのものを大切に、長く使い続けることではないでしょうか。",
+    "question": "エコバッグの衛生面について、筆者はどう述べているか。",
+    "correct": "定期的に洗わないと不衛生になることがある。",
+    "wrong": [
+      "肉や魚は絶対に入れないほうがいい。",
+      "洗剤を使うとエコバッグが壊れてしまう。",
+      "プラスチック袋よりもずっと衛生的だ。"
+    ],
+    "english": "What does the author state regarding the hygiene of eco-bags?",
+    "originalExplanation": "「菌が繁殖して不衛生になることもあります。定期的に洗わなければなりませんが…」と述べられています。"
+  },
+  {
+    "id": "mock1_r_14",
+    "file": "mock1_reading",
+    "passage": "　「エコバッグ」を持ち歩く人が増えています。スーパーやコンビニで買い物をしたとき、プラスチックのレジ袋をもらわずに、自分のバッグに品物を入れるためです。日本でもレジ袋が有料になり、環境問題への意識が高まりました。\n　しかし、エコバッグが本当に環境に良いのかどうかについては、さまざまな意見があります。ある研究によると、綿（コットン）で作られたエコバッグは、製造する過程で大量の水やエネルギーを使います。そのため、プラスチックのレジ袋と同じくらい環境に優しくなるためには、何百回も繰り返し使わなければならないと言われています。\n　また、エコバッグの中に肉や魚の汁がこぼれたりすると、菌が繁殖して不衛生になることもあります。定期的に洗わなければなりませんが、洗うためにも水や洗剤が必要です。\n　もちろん、プラスチックごみを減らすことは海や動物を守るために重要です。しかし、「エコバッグを持っていればそれだけで環境に良い」と考えるのは少し早いかもしれません。大切なのは、一つのものを大切に、長く使い続けることではないでしょうか。",
+    "question": "この文章で筆者が一番伝えたいことは何か。",
+    "correct": "一つのものを長く使い続けることが大切だということ。",
+    "wrong": [
+      "エコバッグを使うのは今すぐやめるべきだということ。",
+      "プラスチックのレジ袋の方が環境に良いということ。",
+      "エコバッグは毎日洗わなければならないということ。"
+    ],
+    "english": "What is the main point the author wants to convey in this text?",
+    "originalExplanation": "最終文「大切なのは、一つのものを大切に、長く使い続けることではないでしょうか」が筆者の主な主張です。"
+  },
+  {
+    "id": "mock1_r_15",
+    "file": "mock1_reading",
+    "passage": "【市民センター 料理教室のご案内】\n・日時：10月15日（日）午前10時〜午後1時\n・場所：市民センター 2階 調理室\n・定員：20名（先着順）\n・参加費：1,500円（材料費込み）\n・持ち物：エプロン、三角巾、手拭きタオル\n・申し込み方法：10月1日までに、電話または直接センターの窓口でお申し込みください。",
+    "question": "この料理教室に参加したい場合、どうすればいいか。",
+    "correct": "10月1日までに、電話か窓口で申し込む。",
+    "wrong": [
+      "10月15日に、直接市民センターへ行く。",
+      "10月1日までに、インターネットで申し込む。",
+      "1,500円を銀行で振り込んでから申し込む。"
+    ],
+    "english": "If you want to participate in this cooking class, what should you do?",
+    "originalExplanation": "申し込み方法に「10月1日までに、電話または直接センターの窓口でお申し込みください」とあります。"
+  },
+  {
+    "id": "mock1_r_16",
+    "file": "mock1_reading",
+    "passage": "【市民センター 料理教室のご案内】\n・日時：10月15日（日）午前10時〜午後1時\n・場所：市民センター 2階 調理室\n・定員：20名（先着順）\n・参加費：1,500円（材料費込み）\n・持ち物：エプロン、三角巾、手拭きタオル\n・申し込み方法：10月1日までに、電話または直接センターの窓口でお申し込みください。",
+    "question": "当日は何を持っていかなければならないか。",
+    "correct": "エプロンと三角巾と手拭きタオル。",
+    "wrong": [
+      "エプロンと1,500円の材料。",
+      "エプロンと自分の作った料理。",
+      "三角巾と料理の本。"
+    ],
+    "english": "What must be brought on the day of the class?",
+    "originalExplanation": "持ち物に「エプロン、三角巾、手拭きタオル」と書かれています。"
+  }
+]

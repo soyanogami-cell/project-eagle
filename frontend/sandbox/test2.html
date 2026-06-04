@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="./index.css">
+</head>
+<body style="background: #FFF; color: #000; padding: 20px;">
+  <div class="pixel-eagle-container large" style="border: 2px solid red;">
+    <div class="pixel-eagle large"></div>
+  </div>
+  <pre id="output" style="white-space: pre-wrap; word-break: break-all; margin-top: 100px; border: 1px solid #CCC; padding: 10px;"></pre>
+  <script>
+     window.onload = () => {
+         const el = document.querySelector('.pixel-eagle');
+         const st = getComputedStyle(el);
+         document.getElementById('output').innerText = "BOX SHADOW IS:\n" + st.boxShadow;
+     };
+  </script>
+</body>
+</html>

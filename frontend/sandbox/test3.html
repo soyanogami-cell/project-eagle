@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="./index.css">
+</head>
+<body style="background: #FFF; color: #000; padding: 20px;">
+  <div class="pixel-eagle-container large" style="border: 2px solid green;">
+    <div class="pixel-eagle large"></div>
+  </div>
+  <script>
+    const el = document.querySelector('.pixel-eagle');
+    // Set a tiny subset of the shadow manually to test rendering visibility
+    el.style.boxShadow = "24px 6px 0 0 #382B26, 27px 6px 0 0 #382B26, 30px 6px 0 0 red, 33px 6px 0 0 blue";
+  </script>
+</body>
+</html>

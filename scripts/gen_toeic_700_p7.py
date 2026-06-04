@@ -1,0 +1,121 @@
+"""
+TOEIC 700 Part 7 Generator — Gemini 2.5 Pro REST API
+Generates 15 passages × 2 questions = 30 questions
+"""
+import os, sys, json, time, urllib.request, urllib.error
+from dotenv import load_dotenv
+
+sys.stdout.reconfigure(line_buffering=True) if hasattr(sys.stdout, 'reconfigure') else None
+load_dotenv(os.path.join(os.path.dirname(__file__), '..', '.env'))
+API_KEY = os.getenv("GEMINI_RUBY_API_KEY")
+if not API_KEY:
+    print("❌ GEMINI_RUBY_API_KEY not found"); sys.exit(1)
+
+MODEL = "gemini-2.5-pro"
+API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={API_KEY}"
+OUT_DIR = os.path.join(os.path.dirname(__file__), '..', 'frontend', 'src', 'data', 'courses', 'toeic_reading')
+
+SAMPLE_P7 = '''{
+    "id": "toeic_600_p7_001", "type": "toeic_part7",
+    "passage": "To: Sales Team\\nFrom: Amanda Brooks\\nDate: October 4\\nSubject: Room Change\\n\\nPlease be aware that tomorrow's quarterly sales meeting has been moved from Room A to the Grand Boardroom on the 3rd floor.",
+    "questions": [
+        { "q_id": "q1", "question": "What is the main purpose of the email?", "options": ["To announce a new product", "To change a meeting location", "To request an equipment repair", "To postpone a sales meeting"], "correct": "To change a meeting location", "evidence_highlight": "moved from Room A to the Grand Boardroom", "hint": "💡 メールの件名と本文の1文目を見ましょう。", "explanation": "本文の「moved from Room A to the Grand Boardroom」が正解の「change a meeting location」にパラフレーズされています。" },
+        { "q_id": "q2", "question": "What is most likely true about the meeting?", "options": ["It will be held on October 5.", "It is a monthly event.", "It will begin in the afternoon.", "It was originally planned for the 3rd floor."], "correct": "It will be held on October 5.", "evidence_highlight": "Date: October 4\\n... tomorrow's quarterly sales meeting", "hint": "💡 送信日と「tomorrow's」を組み合わせましょう。", "explanation": "メールの送信日が October 4 で、 tomorrow's meeting と書かれているため October 5 と推論できます。" }
+    ]
+}'''
+
+def call_api(prompt, label, retries=3):
+    body = json.dumps({
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"temperature": 0.6, "responseMimeType": "application/json", "maxOutputTokens": 65536}
+    }).encode('utf-8')
+    for attempt in range(retries):
+        try:
+            print(f"  📡 {label} (attempt {attempt+1})...")
+            req = urllib.request.Request(API_URL, data=body, headers={"Content-Type": "application/json"}, method="POST")
+            with urllib.request.urlopen(req, timeout=600) as resp:
+                result = json.loads(resp.read().decode('utf-8'))
+            text = result["candidates"][0]["content"]["parts"][0]["text"]
+            data = json.loads(text)
+            if isinstance(data, list) and len(data) > 0:
+                print(f"  ✅ {len(data)} passages generated")
+                return data
+            print("  ⚠️ Empty response")
+        except Exception as e:
+            print(f"  ❌ {str(e)[:200]}")
+            if attempt < retries - 1:
+                time.sleep(10)
+    return []
+
+def build_prompt(batch_type, themes, start_id, count):
+    passage_type_desc = {
+        "single": "シングルパッセージ（ビジネスメール、社内連絡、広告、レビュー、お知らせ）。各パッセージは100〜200語。各パッセージに2問。",
+        "double": "ダブルパッセージ（2つの関連文書）。文書1と文書2を「===」で区切る。各パッセージに2問。1問目は1文書目のみで解ける問題、2問目は2つの文書を照合（クロスリファレンス）しないと解けない問題。",
+    }
+    return f"""あなたはTOEIC Part 7（読解）問題の作成専門家です。
+TOEIC 700点目標レベルのPart 7問題を{count}パッセージ生成してください。
+
+## パッセージタイプ
+{passage_type_desc[batch_type]}
+
+## レベル定義（700点）
+- 600点レベルより難しいが、800点レベルより簡単
+- パラフレーズ（言い換え）を正確に見抜く力が必要
+- 推論問題（inference）は2つの情報を組み合わせる
+- NOT問題は4択のうち3つを本文から素早く消去
+- ダブルパッセージでは2文書間のクロスリファレンスが必須
+
+## テーマ
+{themes}
+
+## 出力フォーマット（JSON配列）
+以下のサンプルと完全に同じ構造:
+{SAMPLE_P7}
+
+## 重要ルール
+1. explanationは必ず日本語で書く。なぜ正解か・なぜ不正解かを述べる
+2. hintは日本語で書く
+3. evidence_highlightはpassage内に実際に存在するテキスト
+4. 正解の選択肢は本文のパラフレーズ（同じ単語を使わない）
+5. IDは toeic_700_p7_{start_id:03d} 〜 toeic_700_p7_{start_id+count-1:03d}
+6. typeは必ず "toeic_part7"
+7. 各パッセージに必ず2問（q1, q2）
+
+必ず{count}パッセージ返してください。"""
+
+def main():
+    print("=" * 60)
+    print(f"🚀 TOEIC 700 Part 7 Generator ({MODEL})")
+    print("=" * 60)
+
+    batches = [
+        ("single", "人事異動のお知らせ、研修案内、オフィス移転、社内イベント、備品発注", 1, 5),
+        ("single", "製品保証の案内、カスタマーサポート、配送通知、レストランレビュー、求人広告", 6, 5),
+        ("single", "テキストメッセージ（チャット）、空港アナウンス、銀行のお知らせ、セミナー案内", 11, 2),
+        ("double", "サポートデスクへの問い合わせと返信、イベント案内と欠席連絡、求人と応募メール", 13, 3),
+    ]
+
+    all_passages = []
+    for batch_type, themes, start_id, count in batches:
+        data = call_api(build_prompt(batch_type, themes, start_id, count), f"P{start_id}-{start_id+count-1} ({batch_type})")
+        all_passages.extend(data)
+        time.sleep(5)
+
+    if not all_passages:
+        print("❌ No data generated"); sys.exit(1)
+
+    outpath = os.path.join(OUT_DIR, 'level_700_p7.js')
+    with open(outpath, 'w', encoding='utf-8') as f:
+        f.write(f"// TOEIC 700 Part 7 — Auto-generated by Gemini 2.5 Pro\n")
+        f.write(f"// {time.strftime('%Y-%m-%d %H:%M:%S')}\n")
+        total_q = sum(len(p.get('questions', [])) for p in all_passages)
+        f.write(f"// {len(all_passages)} passages, {total_q} questions\n\n")
+        f.write("export const part7_unit1 = ")
+        f.write(json.dumps(all_passages, ensure_ascii=False, indent=4))
+        f.write(";\n")
+
+    print(f"\n💾 {os.path.basename(outpath)}")
+    print(f"🎉 {len(all_passages)} passages, {total_q} questions written!")
+
+if __name__ == "__main__":
+    main()
